@@ -1,0 +1,16 @@
+[workspace]
+resolver = "2"
+members = [
+  "crates/nexus-contracts",
+  "crates/nexus-runtime",
+  "crates/nexus-jt",
+  "crates/nexus-engine",
+  "crates/nexus-knowledge",
+  "crates/nexus-web",
+  "crates/nexus-network",
+  "crates/nexus-app",
+]
+
+[profile.release]
+lto = true
+codegen-units = 1
