@@ -1,0 +1,35 @@
+14 Oo tn Wor ie Mehl iy) | aoe o-e wocce - o
+Co pio © Nemunesthaeness © hamesuhtmt (A ramurondarcys Xi Mermais Diagram el Mermaid lagram = @ shapers @ vance
+| Q@ vem BCS seen 2B penned» © scion > Domne > Deana > Pseroecton
+eo Syst
+72 wnction crete(canva
+p penne 3 Sa
+HPEUMESTI. 136 uplondadashes = meshes -p( (ett 1) =>
+| gp Zmmmomoma 157 coat tape» heptgnt(arscporitlon} {1 saps. pt(es.pntians) |] spondmhs
+—— is | | cet regres etre | she | a rea 7
+i. cone = sesh or mesh 8.9,0,0,,0.8,0.,39
+a 5 meme acquisition;s 162 ‘for (const (positions, shape] of shapes) if (tkapt.has(positions)) (
+] |= memerdiecomeyjs 163 ‘shape.butfers.foréach(b => gl.deleteduffer(b))}
+J Remeeoeetem ek ahttetvertnere pe
+i= Bip
+Ee 1 | ablated,
+ecncengnemmm gg) entviewt
+[= memwpamnhs ire —_functon frome) (
+eersooeral ae
+fe nome pemnterh 172 Sf (Irammdng) returns
+FE. i” viewport (@,0,canvas dt, canvas hekght);
+ee inn | plclercolotervessecoryloler(h-CO VER ST]. DPn PERT)
+—— | ewe
+= te | al i
+|e amc Te glamforaatrisafy (vtec false
+os 179 Af (wploadedmeshes. length) {
+(const item of uploadedteshes) {
+> atone = "nr se) continuay
+; ef sbindvrtexarray (Sten v0)
+rau | Etter atm at
+* decotecnts ia fret feslectoaectapeshtn. a(t | tem mney,
+1 demayeetp 15 Upper sefuees ta Sera SS -salvottett-2.-4h: cleo Aaa a
+epee || eee ya | tek car(), unaeced 7 1 Someta 7 0 ictal, te
+amass ed {if (ites. indexed) gl.drawélosents(gl.TRIANGLES, iten.count, iten.indextype, ©)
+mesh testis ny else gl.dramsrrays(gl. TRIANGLES, @, iten.count);
+tre | OL

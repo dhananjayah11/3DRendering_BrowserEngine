@@ -1,0 +1,40 @@
+se
+3@ Fie EGR Selection View Go Run Terminal Help © > ners-release-044.94f-104-container.1912 _ an = O-e eooge - a9 x
+v memes SAS RAMACOnt. 1 OG] GQ core D crates >nenus-app > sre > @ mains at
+Q ven o_ Mmaind { ad
+va 90 Let mut log = std::fs::Filer:create(data. join(“engine.log")).ok()3
+2 = 1 Af let Some(file) = dmut log { let _ = writelni(file, “Nexus Engine {}", envi("CARGO_PKG_VERSION")); }
+92 if let Err(error) = start(@mut log, data) {
+“a
+> UR eee emetrte) = ee ig fet _ = wetennfte, “roan rer) )
+© buldss 95 std: tprocess: rexit(1); e
+‘i —— : : Ee
+ nems-contracts La
+oe
+‘= 59 ofcfatest)] r
+eas 100 = nod tests {
+(© Cargotom! 101 use super: :origin;
+Y nenss-engine 102
+vec 103 ‘a(test] fn the_browser_reports() {
+poll ear, a8 deref(), Soma y
+© agents | Geeeeanieeipaac cas_daret(), aCReifalasamey:
+ome wee | for bad in 5 eta L Le cert cal(orign(bad), ene, “Qbad)")s ap.
+5 poses 107 } a
+0 ptmmns 108} ’
+a oe
+SB emis
+‘© Cangotoml
+vom
+vane
+© pdumpss
+vac
+© compress.
+Ons .
+© packets
+© pmiss
+© ceaderss
+© scones
+(© shapes:
+vas
+,
+—— ee eee

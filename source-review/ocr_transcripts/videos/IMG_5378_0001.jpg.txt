@@ -1,0 +1,40 @@
+a SS SS
+.
+29 em Seecton View Go aml Ha © > peste 248: 104-t 8 re Ore 1
+o~ oT am mci TTR © ate
+LOB CO) wrote eee Opin
+= 3 doe aE a sey os nu wma sn ass
+> = ph rc umctatin ( i iu ‘
+— 11 The 0 systen's 14, stich the sever ies too,
+<meta, 22 pb At string,
+©! Sao Db nama stg,
+bee M4 | 111 Star and ed point of every Line, ;
+B 35 |b Linas vecetaa,
+x” 6 | 11 Tee points for every triangle ofthe tents and areseade,
+a 37 |p trlanglant vcetasne
+a 1s | 11) Toe four corre acid the ter, inorder. tapty thot tts
+19 | pb frames veces,
+— a? 4
+gre 22 const MAKLFLOATS! usize = 30_900_000;
+shaper 23 const ASSOCIATION: usize = 20; :
+ry 24 Const aR esize = 78)
+© cuoten = a
+cosa 28 tye Polat = [055 9
+& 2 Mrct tc (cs time, wif, yt 2}
+mms! IY jiruct tity ( origin Point, cross: Polat, up: Palm, texta: vcctext>, cut saotation )
+— 2911 Wiargle strips with 2 or 3 cumbers per point.
+© replays »” ‘Struct shape { sizer usize, strips: Veecusize>, ondert weccusize>, patnts: vecef32> )
+one 2 (Pte At mn) > mace» (
+oats 3" een racoutteyhy
+g 34 | Let v= (6s.n).map(L| f32()) collects enascvece_999()25
+Pes 25 | wdvter()( De ais Flatt), “aad we coment),
+smommes met
+Be ww)
+ems 38 fm Ante(rs aut handr) > nescncenizo> {
+Brey 22 let n= escout(eyts
+oame 2 nem) nao} wabaarstry_fron(e.t32()?).or else(|_| fal1("aad PME rumber"))).callect()
+Somme 4S fn sertatrs Qn tet) -+ tence (ae = rem faa) ana) scalct() )
+—— 3 ( polnt(es Raut Reader) -> ResePoint> ( ok((r.f32()?, F.f32()2, °.£320)7)) )
+ome ‘St moputeses tt hater, it Fmd igh rt, rn) > teed» ¢
+e@ (© Cargotoon “ for _ in @..r.count(se)? (
+se yo i Serenata? {

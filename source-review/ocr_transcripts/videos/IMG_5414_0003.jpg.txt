@@ -1,0 +1,45 @@
+.
+
+24 FR Gm Semcon View Go un Temi Hep © > remain A tin 2 ove
+
+o~ = ONemvebanen © humesent el Meal ogame eae © pars 7 cotati
+em CQ tet) decoders >. =:
+
+Q ven 2 Sotet maser requtrenodaranert)s
+. 2 const zlib = require(“noderziib");
+
+rms 3 global adndow = 05
+
+= 4 Fequine("./reference/nesus-{t-decoder. js");
+pox 3 const (decode, internals) » window emertDecdery
+=
+te scecaiger 7 const text = auffer.from("2T scene graph “.repeat(S00) + nath.Pr),
+
+m {iz 5 Eepatcomst Level of Lo, 4, 91) assert deopstrictequl(auffer.rom(St-flataz1b(oee UnteterayZlth-defatespectent, { lew)
+eticrearcies: 12 Msert-deepstrictequl (ouffer.froa(Jt-inflateziib(new Vintaieray(alib.deflatesyme(taxt, { etree >
+cargos: 31 const read = (hex, major) => {
+© congotont 22 | const F = new Jt.Reader (new uintaarray (Buffer fromhex.replace(/ /ts **)» “hex)))4
+~ decnderadapteree 13 raafor = majors
+jounaicas 34 const values = Array.from(jt.packet(e))s
+vase 33 | srtstrictequl(p, randy “packet aut comma exactly ts byes)
+
+return
+
+essence. 1
+$ MMMLEMENTATON. 15, assert .dcepstrictEqual(read("0000e0ee", 10), [1) i
+B AOAERSTARO 19 assert. doepstrictéqual (read( “82000000 Go 4808800 eso00000 FFFFFFFF", 10), [5, -11)3
+© moccooennon. ; 2 // 3 9 fixed-width bit-length packet: 6-bit xdths for min and ma, then the range coded values.
+on: 21 assert. deepstrictequal (read("e7000000 @1 22000000 44432606 e0GG0820", 9), [6, 5, 6, 5, 5» 8, 3])i
+4 22 assert. throws(() => read(“FFFFFF7F 00 ae0ee000", 10));
+f 23 assert.throws(() => read("e2000000 00 e0000000", 10), /eadec 9/)3
+vie 2 canst hater = v => {const 0 = nary; steer frnvrson $V) pends retar
+Saceaet 26 assert. throws(() => decode beader("B.1")), /3T BL.i 4s not supported/)5
+2 menses 27 assert.throws(() => decode(oen vintaheray(200)), feat a 3T file/)3
+5 28 assert. throws(() => decode header(“10.5")));
+
+29 console. log("ecoder tests passed");
+
+E
+© amend
+1 meshaensy
+|S mnlpensange

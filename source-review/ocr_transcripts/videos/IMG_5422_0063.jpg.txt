@@ -1,0 +1,33 @@
+al Re ——
+dapter-ex_ aes sonst ready = (async () => {
+md 3296 avait wasm_bindgen({ module_or_path: Uintaarray.from(atob(Wsh), © => cacharcodent(@)) )5
+1287 const gl = ‘canvas.getContext (“webgl2", { antialias: ‘true, alpha: true })s
+a ES Sel) tow ne Error(*this browser offers no weboL2">;
+aa ee Ceveen ‘a
+con: “05
+wenhtoread MRT ‘canvas.uidth = Hath.round(canvas.clientwidth © devicePixelnatioy;
+DERROA- 1202 scamvas height = ath round(canvas.clientHeight * devicePixelRatioys
+Mesum. 1293 engine. resize(canvas.width, canvas.height);
+Smo. 1298 nein
+1295
+1296 ZRe once! File opened before the first observation is Fitted to the right shape.
+27 ‘size();
+r 1298 new Resizedbserver(size) .observe(canvas);
+299 0s
+1300 “eady.catch(error => { Status.textcontent = “Nexus could not start: “ + error.messages });
+mse 2301
+aes 1382 async function open(file) {
+1303 if (Ifile) return;
+oe 3308 await ready; I
+— 3305 status.textcontent = “Reading ${File.name)_5
+1395 const bytes = new Uintaarray(avait file-arrayeutfer())s
+tests 1307 // Lets the message appear before decoding, which holds up the page.
+te jt 1308 await new Promise(done => setTimeout(done, 3¢));
+nd 33909 try {
+const shou = 350N.parse(engine.open(bytes));
++ A prerlipemdimgs <$ifile.nane): 37 $(stom.version), $shown.parts) parts, ${ show. trlangles-tatacalesringé)} telamglen, sabes
+i} 1312 + (shown warnings. length ? ~ ~ ${shown.warnings.join("; oF 2)
+1313. paiat()s
+ed ee een evoe)s
+aoc 1318}
+paddns | 7 §

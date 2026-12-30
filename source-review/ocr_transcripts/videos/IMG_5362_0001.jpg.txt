@@ -1,0 +1,42 @@
+e —
+%@ Fle Edit Selection View Go Run
+‘Terminal
+() Help © > | nerus-release-049,t-104-container.1912 a = oo O-~e
+= ac... ... . ao woa0e - 5 x
+Y nemus-release-0.4.9-2-10.4-cont... E
+Ql as Baca Tamme ateics a> @ tar 40 m | @ shape
+Lforbtd(unsafe_code)]
+ve 2 alderi ome Paria, 5) =f
+P| |) coe 3 ae ee ES
+vec 4 Tmvalidteput(String), Unauthorized, Notteplesented(A'static str), nuntiae(string) )
+P le me u pub trait Renderer {
+OC tuts Anitialize(daut self) -> resulte(), exustrror>s
+is3] ° e fn resize(Qmut self, width: u32, heights u32) -
+Cargotom! 8 fn render(@mut self) =» result? ) => Result<(), Nexusérror>s
+on 3 ,* nil ()y Nexustrror>s ;
+n
+12 @[derive(Oebug, clone, partialeg)
+13 pub struct Scenetode { 4
+Y nemus-engine “ | ub id: string,
+oe bd pub parent: optionestring>,
+© agentss 46 pub transform: [£32; 16],
+ens 27 | pub visible: bool, :
+rps =
+© rendererss j
+1 viewers bp
+‘© Cangotomt "2,
+¥ examples
+© Réumpes
+vse
+© compresses
+Ons .
+© packets
+© pass
+© seaderss
+© cconers
+© shapers
+» tests
+[=] © cecodess
+> Outing
+By nmetne
+x @oho Wicelt Somee Ue EU tae @O

@@ -1,0 +1,41 @@
+.
+—- SS
+cet > Oconee eee ES eee eee aL ays . x ORES r
+° Optom
+= mS em E
+Loe = eee ee
+af = ee: > aR -
+vow 230 | pub fm romddeut se, factors £32) {
+v= = ) ‘self.comera.distance = (self.camera.distance * ‘ector) .clamp(self.camera.radion * 0.01, self.camra.radius * 50.0)5
+ea
+=
+baemead 34 | tn dem(Qeetty pets boot
+| cagatont = tet a = feta; a
+<cmes {project st, vie st, model at, color st, flat at, opacity at} « telfuuniformy
+a = 2c rehecton, vine) = Sifcamrnstrec(et spciys
+Ome unsafe =
+o> Blavtewport(o, 6, self.size.e, self.size.1 .
+some] S| | ee cre
+vamvenge  it ‘clear color0.e, 0.9, 8.0, 8.9);
+F vad | Glimmers =
+— 43 | | | 17'0F faces inthe son place the Last one 1s seen, at inthe Default view, t
+one a £1. depth, Fnc(glow: steams, =
+5 as cle sR re | gh sern sare) =
+[ead tas se progran Sone (self-progran) =
+rs {Launiforn aris 4 f2_slice(projection at. ref(), fase, tprojectlan)s —=
+—a. or (leuniform matrix 4 f32_slice(view at.as_ref(), false, Wvhen)s" —
+—, or ihsfora 3 fs2(opecity_at-a ref), 3.0); .—
+© cagotond so | Tet mst ee through = vectenms =
+vt rt 11 rmbered 30 the order of targets, =
+E; oa ‘et mt mimber = 0.035 =]
+— re et mat eat = I] (mber =I; Let = mabeto Je bytes) Ib fa: sfrone) / 28.95 (Bes MaDe Made 220) —
+Creme {or (part, file) in stfavisibe() {
+va ss Jet hovered ~ Ipk 8 matches (telftverd, somickads Prt (le, place)) Sf ile — parte place = pertspce);
+Ccompens se ee glee = ee I oe ew Kaige j
+on 17 aay pores sare foe ltt sled 2s fear St Mie 1 wl ==)
+aia = at edge = flleedges.on ref().flter(I} self-ees 8h ple); ‘ |
+° = lee ofan =i Mahigh (set (0, -0.))) ete {lat (4, 2.8) ) :
+men let offaet = if highlight som(-2.0, -0.0) LI (8 1.9))
+onmes ro Af det Smart) = oe (ghana rea EP) nem ott acer, ats} (aie
+© wen o {bind vertex array(Some(fle.v00))5 fe
+ES, a braving rity x

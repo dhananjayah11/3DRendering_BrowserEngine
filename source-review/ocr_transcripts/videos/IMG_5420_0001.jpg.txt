@@ -1,0 +1,34 @@
+.
+70 FGM Secon View Goin Taina! Hep > panne db oom e-e wooge -
+o= ~ OMenvettames 0 hamestund masts Xf MeraldOagem— emald gm Otis noms
+RBCS meee =
+vem 2 Geist = require(‘noderassert/strict*);
+SS 2 global.sindow = (35
+Jo Vsecnderadapmres. 3 require(../extension/nenis-scenejs°);
+© nevouend 4 const scene = nde HemscenescresteQs
+p= 5 const 1 = [1,0,0,0, 0,1,0,0, 0,0,3,8, 8,0,0,1);
+. 6 const T = [1,0,0,0, 0,1,0,0, 0,0,1,0, 4,5,6,1]5
+een 7 const result» scene. load
+FR Smo est amen
+(© nA FEST. 2 {id:‘root", transform:t, identity: (uid: ‘root’}, name: *Assembly"},
+© moecoveson. 10 |—_{idsce-1", parents root, transform, Adentity:(occurrencelidocc-2", Stemnevistonlids"Ston-A}, maes"Brachat“}e
+© mewumesum. 1144s "oce-2", parent: ‘root, transfora:T, identity: (eeeurrencaid:‘ece-2", temevstonild:"iter- 4"), mames"eracheP
+Swmoowsomo. 2 |
+pers Bo meshes: [
+“ {ids"mesh-1", noderd: ‘occ-1", positions:new Flost32Array((@,0,0,1,0,0,0,1,0])},
+Bias as {id:'mesh-2', nodetd:"occ-2", positions:new Float32Array((@,0,0,1,0,0,0,1,0])}
+— = [0
+| means 7
+Fup 18 assert.oqual(result.nodecount,2); assert oqual(resutt.meshcount,2); assert qual (result. cccurrencacount2)3
+sae 19° sasertequl(scene.getnesh(‘mesh-1").worldtransforal22},4);
+20 Senert.equal(scenegetnesh("aesh-1") entity occurrence, “ote-1°);
+a 21 assert equal (scene.condidates(‘occ-1")(0].nodeld,occ-2")s -
+JS engansaatcp 22 assert. throws(()=>scene. load( {nodes:[ (id: "a" ,parent:“b*), (id: *b* parent: ‘a*}},meshes:(])),/eycle/);,
+aoe 23 conpole. log("Nexus scene graph/identity fixture: PASS");
+It messes ey
+7 eigen
+poi sample
+ScADMEsed
+—)
+© shenchad
+© sun pce

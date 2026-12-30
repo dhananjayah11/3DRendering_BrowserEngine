@@ -1,0 +1,9 @@
+/Users/dhananjayahire/Downloads/Nexus-0.5.3-complete-source-review/core/crates/nexus-app/target/release/build/cocoa-foundation/7e9b99438f514d46/out/cocoa_foundation-7e9b99438f514d46.d: /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-foundation-0.2.1/src/lib.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-foundation-0.2.1/src/base.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-foundation-0.2.1/src/foundation.rs
+
+/Users/dhananjayahire/Downloads/Nexus-0.5.3-complete-source-review/core/crates/nexus-app/target/release/build/cocoa-foundation/7e9b99438f514d46/out/libcocoa_foundation-7e9b99438f514d46.rlib: /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-foundation-0.2.1/src/lib.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-foundation-0.2.1/src/base.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-foundation-0.2.1/src/foundation.rs
+
+/Users/dhananjayahire/Downloads/Nexus-0.5.3-complete-source-review/core/crates/nexus-app/target/release/build/cocoa-foundation/7e9b99438f514d46/out/libcocoa_foundation-7e9b99438f514d46.rmeta: /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-foundation-0.2.1/src/lib.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-foundation-0.2.1/src/base.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-foundation-0.2.1/src/foundation.rs
+
+/Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-foundation-0.2.1/src/lib.rs:
+/Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-foundation-0.2.1/src/base.rs:
+/Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-foundation-0.2.1/src/foundation.rs:

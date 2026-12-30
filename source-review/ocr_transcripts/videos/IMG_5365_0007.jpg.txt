@@ -1,0 +1,40 @@
+aa ee SPSS TECRSENUA.D- 10.4-container 1912 _ ie iia a2 ,
+a VemmnreeneQaS RQ. core > crates >nemus-engine > sre > @ agents “r ; a
+vor 37 Wfderive(Debug, Clone, Default,
+= a "a '» Partialeq))
+P| Bs 3» 411 he name of each characteristic, such as “pcis6*.
+—s ry names: Vec<string>, -
+> ver a 111 The names of the characteristics and of their parts. A
+Oman a labels: Hashset<string>,
+@ butts a 1/1 Yds that the page's own objects for them carry.
+8 canaa aa ids: HashSetestring>, ,
+V eamn-commects ¢ +
+“= 47 afderive(vefault)} 3
+= = struct Names { by name: HashMap<String, Vec<String>>, by_uid: HashMep<string, String> }
+Y nenus-engine 5@  #[derive(Default))
+var ‘51 pub struct Agent { 1 -
+s2 map: NetworkMap,
+— mz 33 james: Option<Names>, 5
+sa tickets: HashMap<string, String>,
+pagess ss files: HashMap<string, File>, i]
+‘performances 36 /// Files switched on by an eye, in the order they were asked for. c
+rendererss. 7 batch: vec<string>,
+viewerjs ss open_lines: HashSet<string>, *
+© Cangotom! ) selected: Vec<String>, . 7
+Ct 1/1 By annotation id. :
+a eo characteristics: Hashtap<string, Characteristic>, :
+Y examples selected_annotations: HashSet<string>,
+© Rdumpss a //I The last state of each characteristic's own eye, by the id of the page's object. : ’
+Vac o characteristic_eyes: HashMap<String, bool>, ,
+Canpms 6 //] The user has used one of those eyes, so they decide; until then annotations come with their part.
+one a characteristic_eyes_used: bool, g
+© pacets < os maori string>,
+a ie a
+© pmiss o a Son
+© seadecss 70 clicked: Hashtap<string, String>, >
+© sconess na Oe i es _——
+pau n hhalf_open: Hashset: Zz
+oz B /// wether this page's rows do name Lines that the map knows. —
+exacts bool, ‘
+@ £ 5 Ws The user chose the Default Viewers only their om action brings Nexus back, =
+> Outline a Mantaeseds thant

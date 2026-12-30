@@ -1,0 +1,36 @@
+s
+[Sm Scecton View Go mn Temi uy) © > | seme eeease 0493¢-104-contine 1912 ____1e=J@ BOOMe - 6 x
+—— — © News test hamess © hamesshtmi @ Mermaid Diagram «Mermaid Diegram | @ shapers | © venderecss pages X 7
+vem BBCH cove .ermes >nemsengine > arc > 3 pages >_ —_
+cc = ey — =]
+vamew 31 ss ga ge | TE St rg arg ranger ss : =
+». Baz Simms) wands gush( Sita ametations) ta); ——_
+a 323 Clauing Stain leading); =
+= BA wh( Sftninmwentiile} comet be read"); ==
+Oman 3S aoe 2 an as att NON = Peds he the me whe, ert Sta” >g =
+‘© Cagotoms 316 See? Seatch to meme = “Saleh to Defeat wiewer"s ——#
+Y eons comtacs 37 Sate aE Set dlendomed ? Refadt Wier: warts Sein, “) Jp; S=
+van 38 Eerar(tmin guutiden)); 4 ’
+© Cagotomt pan x
+~Y nens-engine ES, ry
+‘= 323 ait @, tuttter: -2 9;
+| agmess 324 sPrepagation);
+jens = Fo meee Ye, Me, ent fe fmt of Pe, ty =
+a at
+— a edna, cent > +
+(Omens ‘Sh poistersd ;
+S emai = st-clicatx, y= eumt_clicsty, mowed: @, batten: esect-tutton }); 3
+byte = erm”, event => ( ae
+33 —=
+- eamples ae SS
+336 aatm, dy = event_clieaty - lastys
+Sf dompes nae ne ca ut calte) + math tty) Ws
+an = Pager goercporror Ms ise exgine-panitu * devicerintitatio, dy * devicePinstnatio);
+© compresses 337
+Oms od a
+vest => ~
+on SS cea, =
+© veaderss oa Math round event offseth * devicerinslRatio), Math-round(event affect? * devicerinsItatio))); =
+oa oa ema 3s
+e lest button =
+BAS 6 ercamcel”, () -> { lasttwtton = -35 5

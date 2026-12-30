@@ -1,0 +1,38 @@
+tae Gann erate ia icine lickin Cre
+Lacan = Sneweahenen © han Mariage Mera pnn— apan © enn
+vee) C@  con>rowe yreuragee >t @ meen
+we St re First vertex and count. “frame’ holds the comers around its text.
+ier SE i2s 02), tetangless (132, 152), frame: (132, 132), corners: veceva>, aint V2, maxi V3
+Sood %
+va 2 7
+Omins ‘8 fewer: scale and shift of the lens in x and y, and the view in aillinetres. a
+Oban bs 325 4), whew: [325 16) }
+© Congetont
+1 se {in the plcture. The rest 4s 5 om camera,
+Vnmcmmmce «FEM emything in the plctre, The rest 48th egies can camera, wach
+Be. 93+ £22, distance: £32, radius: £32, center: vB, target: V3, default_viewer: Optioncoefaultviewer, follewing: bool )
+oe
+(© Cargotomt s [Rade N LE east tentacle tal Ceca ok aaah es
+vege 56 (F805 a8}) > [65 26) {stterarray stron oA] (OAD omp(Rl fe * 41K A] * BLL 74 4 KD. sIm)
+vee =
+ba *°
+bend 10 cht HOME.1, distance: 1.0, radius: 1.0, center: (0.0; 3}, target: (0.0; 3], default_viewer: tone, following: false }
+hewn 101
+pudomancems 102 V3) (
+103) = (self.yau.sin_cos(), self.pitch.sin_cos());
+fa ace 10 oy, -3p* 5, @P), [ep * oy, @* 5, #9)
+105
+bebe 06 £32) -> (£325 36}, [1325 16)) (
+ent 07h Sself.default_viewer ( I
+~ amps soe lowdng <> (s-lens, vie,
+© somes 309
+wa io setetastsOs ‘
+‘ecmpens «Stl. target, 2, sf tistance);
+oun Ae ole tele Hol, 10], 0.0, xt] yale 2A}, @.8, a{2], yal, 212}, 0.8, -dttes eed» 400s er)» dake ede 280)
+© pacts Pa
+Opies as
+an ee, self.conter)(2}3
+pepe: 2 ration * 3.3) mn(eal radi © 0H)
+pe, iis Feradios © 13).mnn(far / 50000); ;
+¥ 1) Foo, lens{2}, 0.0, 0.0, lene{2}, lans{s], (for + ner) * dy -1.0, 0.0, 0.0, 2.0 * far * ear * 4, @.6], view)
+y cadens =

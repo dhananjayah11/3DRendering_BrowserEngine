@@ -1,0 +1,41 @@
+= =
+a Fie Gm Sun Vow 2 ine) Wmial nN ¢3 ‘newus-release-04.9-}-10.4-container.1912 Ove googe = "a
+D Explorer © Menus est harness © hammessihtm! A Mermaid Diagram el Mermald Diagram (@shapers — O renderecrs 8 pagaye %
+vom.%8&CS Sry > cites > nerus-engine > sre > 48 pages >. . - —
+2 ae 363 MctearragenarttSstener(“pnteraove", event = ( ; =
+vous 368 AF (event.buttons || Iwatched(event} =
+> ¥ nemnapp 369 const at = pixel(event), vent?) "eturn hoverover(), ae
+> ia = =a = setTimeout(() => { iF (showing aa engine.hover(...at)) paint()s }, 60)5
+mains 2 , =
+372 window addeventiistener(“wheel", event => { if (engine aa event touched (performance.now()
+" = cal ‘ Obi Sh Asbefaultviewen ‘target)) { engine. 95 hoveravertys } hy :
+~ 374 if (press.moved " Iwatched(event)) return;
+© senus-contracts 375 Press.moved = trues t
+oo rtd hoverover(); i
+ens 77 act (engine.clicked(.. +Pixel(event)));
+‘© Cargotom! 378 3, true); ’
+~ 379 canvas..addeventistener(' '» event => event .preventDefault());
+van 380 canvas addeventSstener(webelcontens fers © => act(engine.restored(context())));
+381
+ens 383 Jet sent = “", timer = @, settling = 0;
+384 function report() {
+ padlesnaaaiiaas 385 timer = 9;
+. 386 if (lengine) return;
+tenderers
+= || aoe
+emma 388 const eyes = []5
+‘© Cargotom) 389 for (const eye of document .querySelectorAll(EVE)) {
+- oem 398 const icon = negate lnomaiad
+- examples J Lines without a 3T a disabled eye,
+© Réumpss ia if (lajesgetnrsrn tiden|Partiallysho)$/.tes(tcon | eve.classuist contains(“aw-ep-indicatortldden)) continues
+if -getBoundingClientRect().height) continues
+= A pelspearirg us uidoF (eye), t: textsBeside(eye), b: tableId(eye.closest(TABLE)), 1: icon })3
+compress.cs
+ems <d ae - Bere a He) es
+© packets const message = ISON.stringify({ page, eyes });
+© pmiss ad 4F (message I== sent) { sent = message; act(engine.report(message)); }
+c= ves Zonet son = () => {HF (Ilan) thea + setrinwt(rprt, ey 5
+401
+© supen sindow,addevent1 istener("pointerdown”, event => {
+ee. ms Sf (engine || Sevent.istrusted || I (event. target instanceof Element)) return:
+© decodess aan Dei an at test este sere) fo

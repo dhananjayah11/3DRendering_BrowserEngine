@@ -1,0 +1,33 @@
+“rp BO |For eye in Use Fever { ;
+231 | let = eye.uid. \ s e i ? “
+as | bee anes Petrone a Self characteristics values().any(le] ¢.15(4))) else { conti
+rs = if Self .characteristic_eyes.insert(uid.clone(), pen) .unurap_or(false) == open { continues y
+atom! sy Seif.characteristic_eyes_used = true;
+contracts PES } *Push(Oot :Draw) ; 7
+23 ‘out .extend(self.sync_eyes()); 1
+: 238 out
+engine =
+24a 17h cts on a click at once; the page changes the icon only after its own viewer 1s done. iF
+a = pub fo eye_clicked(@aut self, eye: @value) -> veccdo> { I
+= self, “u").as_s a to else { return vec!
+| ERR am tema) et it
+js 2as Jet mext = match icon {
+ommancess 286, “indicatorshown" => “indicatoritidden*, ;
+— 27 “indicatorHidden” => “indicatorshown", .
+= 208 1/ as in the Default Viewer: shows what is missing, or hides all if nothing is. :
+209 “indicatorPartiallyshown” => { a cae
+— 20 | | self.half_open. insert (line.clone()); : ey) |
+za if self.map.states_under(Qiline).0 { “indicatorshoun™ } else { “indicatorttidden" } : {
+ples 252 V
+prs 253 | — = return veci[], :
+28 b
+255 | 4 Clicked again before the page has caught up: leave it to the icon. .
+a 256 | 4 self.clicked.remove(Gline).is some() { return vecl{]; } ;
+257 self -clicked.insert(line.clone(), icon.to_owned()); ;
+— 258 self.eye_seen.insert(line.clone(), next.to_owned()); :
+1d 259 self.set_lines(vec![line], next == “indicatorshoun")
+eras mer} ‘ a
+a Ps 11) The page has had its time. An icon that has not changed by now means that it refused the click. be
+263 pub fn clicks over(&mut self) -> Vec<Do> { |
+264 self clicked,clear();
+= 265 Jet mut out = self.sync_eyes(); a

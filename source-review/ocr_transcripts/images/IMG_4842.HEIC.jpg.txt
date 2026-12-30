@@ -1,0 +1,50 @@
+J File Edit Selection View Go Run Terminal Help © > __ hexus-release-0.4.9-jt-10.4-container_1912 Ct -~ @
+he Explorer ~~ @& Nexus test harness > harness.html tol Mermaid Diagram ol Mermaid Diagram ® shape.rs ®@ librs %
+Vv eam... CQ _ core D crates > nexus-engine > sre > @ lib.rs 5 : 5
+Q ee i 7/1 The engine inside the page. [“agent*] decides, [“renderer’] draws, and “page.js° only connects
+ee 2 //\ them to the page. It is one WebAssembly file, used by the page and by its decoding threads.
+Y qrates 3
+fs \ mexus-app 4 pub mod apent;
+Y sre S pub mod performance;
+a © mainss 6 pub mod renderer;
+— ~ — ; #[cfg(target_arch = "wasm32”)]
+arget_arch = "wa
+= 9 mod page {
+See 10 use std::collections::{HashMap, HashSet};
+om 12
+® Ubss 12 use nexus_jt::Model;
+@ Cargotoml 13 use serde_json::{json, Value};
+\ nexus-engine 14 use wasm_bindgen: : prelude: :*;
+p a5
+e 16 use crate: :agent::{file_name, url_encode, Agent, Do, Placed};
+ca — 17 use crate: :performance: :{PerformanceAgent, Shown};
+fibss oa 18 use crate::renderer::{Picked, Renderer};
+45 pagejs 19
+'® performances 20 /// Meshes kept on the graphics card, and decoded meshes waiting to be shown, each.
+® rendererss 21 const MEMORY_LIMIT: usize = 1_000 000 000;
+haamres = #[wasm_bindgen]
+wasm_bindgen
+~ —~ 24 extern "C” {
+er 25 #[wasm_bindgen(js_namespace = performance) |
+© examples 26 fn now() -> £64;
+® jt_dumpss 27 }
+Y sic 28
+@ compressss 29 /// Used on background threads. The result is a compact copylof the meshes for [ Engine: :decoded™ }.
+® Sibss 30 #[wasm_bindgen]
+@ 31 pub fn decode(bytes: &[u8]) -> Result<Vec<us>, JsError> {
+A — 32 let model = nexus_jt::decode_with_threads(bytes, 1).map_err(|e| JsError: sneu(&e.to_string()))2>
+panes 33 0k(nexus_knowledge: :encode_saved(&model) )
+® seaderss 34 }
+®@ scenes 35
+® shapes 36 #[wasm_bindgen]
+Y tests 37 pub struct Engine {
+®& decode 38 agent; Agent,
+© ad 39 renderers Renderer,
+? Outing 49 performances PerformanceAgent,
+$33 > Timeline 44 /// Decoded, but not needed on the graphics card yet,
+/ A? monelss HashMensstring Madals
+* Oho Ln 89, Col 19
+c | "BD be Be: 7. Fa, B..- > wee. ce -_ > — - —— _ —-\
+- a e caemcmeratie etter cea en 2 - Am Sire Bic mo , ee oe RRA RE ime call te ee etna eel
+el i (eT
+lt) He Hea He TT Yi. Qe

@@ -1,0 +1,36 @@
+= —
+* Edit Selection View Go Run Terminal Help © > | nesus-rlease-049-jt-104-containe 1912 SG | E) eoone
+Explorer ~~ @ Nenustesthamess © hamesshtm! Mermaid Diagram al Mermaid Diagram (Open Crenrass —  pagap X
+vee. & CQ Soe” THES > nemus-engine > sre > 48 pagejs > .
+ven = : =
+Y crates 222 i ~--~ Files. The browser adds the user's own sign-in, 7 fn
+Y neus-app 203 sync function download(file) { ——
+Y we 208 dounloadingt+; —
+Onan =| net from = performance. now); {
+207 Fret Cesponse = await pageretch.call(window, new URL(File.url, document baseunt), { credentials: “saue-origin” }); —=
+‘© Cargotom! 208 | | 4 (lresponse.ok) throw new Error(“the server answered ${response.status}")3 ‘ ss
+ menus-contracts 209 const buffer = await response.arrayuffer()s ——
+vse 210 Pequested(file.url, from, true); ————
+enn 2a | 3f {istring.fromcharcode(...new vintaArray(buffer, @, Hath.ain(e, huffer.bytetength))).startsttth(“Version ")) throw new Error(“not a JY file © =
+Carga 22 srrayeaLfile-wanted ? “unshift™ : “push"]({ key: file.key, butter })s :
+3 a3 decodenext(); 4
+a 2a } catch (error) .
+Pict 2s J/ The address is left out because it carries a ticket.
+© agentes 216 failed(new Error("download: ${error.message)-)); —=
+Ome 27 act(engine.missing(File.key))3 ==
+28 } finally { downloading--; downloadiext(); } some]
+re zm | paisa domloodiext() { while (domloading < 5 && files.length) dounload(files.shift()); } -
+221
+pe 222 Jf ---- Picture, over the Default Viewer. =|
+Cargotomt const layer = document createElenent("div"), canvas = document createclenent(“canvas"), bar « document .createtlenent ("div"); =
+Say a ee docamant.createtlesenn(sopar), ines = document createElenent("div"), button = document .createtlenent{-buttor');
+a aa | ae a Default Viewer (1) and its view cube (100).
+© itumpes ze | Kpee canes coer) secon mete tee 6. "20", display: “none”, pointertvents: “none” })3
+oe ae eject netocmes si, poten aie, inet et, th “ae help: “io Tnctos “oes, itera: “ate a
+Compas zo | aqucaniguaian Taeaas “eosolute’, rights “epn", bottom: “spc, zindex: "101", display: “Fler”, fleirectiont “ealum’s gop. cape”
+Ons button.type = “button”; .
+© pmiss 232 const edgesButton = legen
+Sa » pe -carorcttprr marry paler Why Carel eepennutton-textcontent = engine.toggle_edges() ? “Edges V1 "edges palatQ2 2):
+scones edgesputton elavane(*aaince™
+© shapers Zua\ | pecs assipendaierseejisr't puasciaeaes “auto”, font: “1px sans-serif” });
+» tests aoe | piece ae mies eae ee

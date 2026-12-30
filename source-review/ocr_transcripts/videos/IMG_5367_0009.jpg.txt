@@ -1,0 +1,42 @@
+Tee
+e
+~Q Fle Edt Selection View Go Run Terminal Help > | nexus release-0495t-104-conaine. 1912 sae eo ‘
+Go ~ © Nenstethamess © hamesshin! a Memaid Diagram sd NemaidDugram © shapers renders pagal X
+Q vee. & CG — core crates > nexus-engine > sre > 48 pages >... =
+= “a | send = on
+= Serre trees fe «
+fe = = }s { once: true }); = = = —
+Y nemus-app 56 | | return send.apply(this, args); bear
+ve 7 |b a
+P © mann 58 | const pageFetch = window. fetch; ae |
+onus || sadist = Fonction a ; {
+| | const from = performance. answer = pageFetch. apply (this, 4
+& (© Cageacnt a | ‘came ieiitieies'F = : Siig =
+ semus-contracts 62 | | | const body = oun(r.url) @& istext(r.headers.get(“content-type")) ? await r.clone().text() + nulls ———
+vec 6 |_| requested(r.url, from, hasTickets(body)); aa
+ens o || | reciedtnts es
+© Cargotom! | Wecateh(() => (5 ———
+, 6 | return answer; ——
+—<a =e : =
+S =
+agents oe // ---- The Default Viewer: when it draws, and its camera. Its calls are passed on unchanged. ——
+toss 7@ let defaultviewerSince = 0, defaultviewerClears = false, projection = null, view = null; ——
+71 | const cameras = new Weakset(); ==>
+‘perfommancess n const isDefaultviewer = canvas => canvas instanceof HTMLCanvasElement && Ilayer.contains(canvas) && I Icanvas.closest(VIEMER) @& t/navcubefpich/i. =
+RB const defaultviewerCanvas = () => [...document.querySelectorAll(*${VIEWER} canvas” )].find(isdefaultviewer); es
+oe 74 function defaultviewerworks(clears) { |
+viewers 5 defaultviewerClears ||= clears; ==
+© Cargotom! 76 if (defaultviewerSince) return;
+- ocusp 7 defaultviewerSince = performance.now(); = 7
+~ examples 7 // after its whole frame, but still before the browser shows it, so both pictures turn together.
+Réumpss queuetticrotask(() => { L
+Bet z Cane HS = parca), ee ee e t
+defaultviewersince =
+bebe 4 defedteviamrclesrs = faloes =
+Ons 23 if (lengine) returns
+© paces 2 engine.default_viewer_worked(worked) s
+° if (Jdre) returns
+ome 4 Sf (engine.default_viewer_drew(now)) showrines()s =
+One 7 Sf (projection && view && engine.follow(projection, view)) { =
+oa » if “aoding) ( canceLAnimationfrane(frane)s frame = 05 érau()s } :
+van pent a

@@ -1,0 +1,44 @@
+a
+*Q Fle Edt Selection View Go Run Terminal Help © > | emus release-049 t-104-containe 1912 eve wOOMe - o x
+Co Explorer, © Neus testhamess © hamnesshtml -«@ moines X ell Mermaid Diagram el Mermaid Diagram @ shapers © @ renderers o-
+emu release-0AS--104-cont. ;
+Q Bie CS cre oie Donereape oc) Omen | - =
+- 3 = ;
+Y comes aa =
+Y .aa 42 fn start(log: Raut Optioncstd::fs:tFile>, data: Pathouf) -> Result<(), Box<dyn Errors> { ——
+wa “3 Jet address = start_address();
+a “ let site = origin(daddress).ok_or(“the start address must begin with http:// or https://*)?s
+os 4s let events = EventLoopuildert :<string>: :with_user_event() .build()s
+B os 46 let messages = events.create_proxy(); =—
+‘© Cargosoml a7 let window = Window@uilder: :new().with title (TITLE) .with_maximized(true).build(Gevents)?; ‘Sa
+Y nemus-contracts 43 Let mut context = Webcontext::new(Some (data. join(“web")))3
+vere 49 let builder = Webviewuilder::new_with_web_context (Raut context)
+oan 30 «with_url (address)
+é et swith_devtools(false)
+— 52 ‘with_initialization_script(ENGINE.replacen(*_srTe_", &site, 1))
+Y menusengine 3 swith Ape handler(sove [request] {
+vec 3a 4 origin(Qrequest.upi().to_string()).28_ref() == Some(Asite) { let _ = messages.send event (requast.body().clone())s
+© agentes 3s ys
+ens 56 #[cfg(not(target_os = “Linux"))]
+a 7 Let view = builder build(Qtuindow)?; oe
+Pe 38 #[cfg(target_os = “Linux")) :
+ote 9 let view = ( Peo)
+8 renderers © use taot splat form: sunix: swindowextunixs ie?
+1S sewers 1 tMebviewBuilderextUnixs :
+© Cosgosomi 2 pullder.build_gtk(idndow.deFeult_vbox().ok_or(*the \dindow has no content area")2)?
+aa o b
+os
+> examples 6 let mut log = log.take();
+© psumpss 6 et mut shown = String! inew()3
+aed o7 events.run(sove rome 2 Lal
+‘compress.ss let _keep = (view, Scontext);
+S= = Flow = ControlFlow: :waits
+© packets s catch ever indoevent ( event: Windowevent: icloseRequested, .. ) => “flow = controiFlow::6xit,
+Opis n Events sUserevent (text) => {
+‘serde. json: Value = serde_json: :froa_str(&text) .unrap_or_defeult()}
+saa is Jet message, soree(problen"].0s_ser()-np(|pl forastl("preblent (p))).or_elsa(|| mesage("status"]-09 steQ.em
+e = Jet Some(line) = Line.filter(|1| *1 I= shown) else { return }s
+on “status").is_stri .
+Sa % 1 a sa nt sapty() ( THTLEsto_cmned() ) else { foraati(*(TzTL) = (Uine}*) 122
+e@ © decotess 2 } sf
+"2 Be. sr eee ie eee tee ep epeeanitChhe, “hinel”)s }

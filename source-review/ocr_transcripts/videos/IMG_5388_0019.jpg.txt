@@ -1,0 +1,38 @@
+NE OAS R104 container 1912 =
+_j Eas ~ © Meee harmes 0 hamid ‘Mermaid agra Ae oa
+888 omens <uniiom Cen On x
+oe eberioup
+| 2 crates tt sce ont Ln) bt ¢
+vomen do Uf Maes tnsert(uttoomed(), dae ==
+© Reompes x Se
+See =
+Seong 1 Removes 4 line and whatever ts
+ome 25 removed sey eat an) “3 Sen
+© pms zero ltElf Les. contans keyate) {return falsey )
+Opin 207 for Md in self.subtree(aldy
+ease 2a fon Semklion S61 nes remove Qt) else ( continue }y
+$ 29 scree nce (A, cece ssl dim tt (mre) 3
+— 250 self.romoved.insert(s4, (utd.to omed(), line);
+— zr)
+tea 252° self.index » Hones
+© decotess 23 true
+© cogatont bead
+5 25
+a oe 1 tae Lines tot ptt tae out cuter, wth st at sd 1 sve sme ety
+‘cae 257 / the line, not its files.
+ead 258 restore(deut self, uid: str) -> tool (
+ae 259 4f self-Lines.contains key(uid) ( return falses ) -
+ome wer daca lt Woes, String)> = self removed: iter) Filter (rt, ))] reat = Hd) meCHChd, Cs 1 Gsm,
+aaa 261 Ads.sort()s
+capa 262 et any = Hds.45_eapty();
+263 for CG Sd) in tds (
+———— S| Ist some((, Line)) « self.renoved.renove(Qid) else { continie };
+~ a 265 Af self Lines. contains key(Qia) { contines; )
+em oe ‘self. Lines.snsert(id, Une ( seq: self.seq, hidden: false, «Line ))s
+¥ sone 257 eelf.seq += 33
+pes me)
+# 209 $6 aay ( sah Andex » tones )
+Pepa! 7 ay P
+aan 3
+es Tp) Vs aes foes ld hwo copay else ie es tn, nn we ec eg
+Pye 273 / tae lines follow what the user has already

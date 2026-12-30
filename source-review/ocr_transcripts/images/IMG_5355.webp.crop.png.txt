@@ -1,0 +1,43 @@
+rminal Help €& > nexus-release-0.4.9-jt-10.4-container_1912 G- @
+--  ® Nexus test harness > harness.html @ mainss X oll Mermaid Diagram ol Mermaid Diagram ® shapers
+GG __ core > crates > nexus-app > src > @ mains
+42 fn start(log: &mut Option<std::fs::File>, data: PathBuf) -> Result<(), Box<dyn Errors> {
+ag let builder = WebViewBuilder::new_with_web_context(&mut context)
+52 __ wwith_initialization_script(ENGINE.replacen("_SITE_“, &site, 1))
+53. ~———swwith_ipe_handler(move |request| {
+| 54 | | if origin(&request.uri().to_string()).as_ref() == Some(&site) { let _ = messages-sen
+Ss | | Ws
+56 =i (<a&s:s«éiR (CF (not (target_os = “linux"))]
+s7 let view = builder .build(&window) ?;
+58 «=—ssis«se#[cFg(target_os = “linux")]
+59 let view = {
+62 | | use taos:platform: :unix: :WindowExtUnix;
+61 use wry: :WebViewBuilderExtUnix;
+62 builder.build_gtk(window.default_vbox().ok_or(“the window has no content area")?)?
+6 | } I
+64
+65 let mut log = log.take();
+66 let mut shown = String::new();
+67 events.run(move Jevent, _, flow] {
+68 let _keep = (&view, &context);
+69 *flow = ControlFlow: :Wait;
+72 match event {
+71 Event: :WindowEvent { event: WindowEvent::CloseRequested, .. } => *flow = ControlFlow::£
+72 Event: :UserEvent(text) => {
+73 let message: serde_json::Value = serde_json::from_str(&text) .unwrap_or_defaukt();
+74 let line = message[“problem"].as_str().map(|p| format! (“problem: {p}")).or_else(¢ ff |
+IS let Some(line) = line.filter(|1| *l I= shown) else { return };
+76 if message["status"].is_string() {
+77 window.set_title(&if line.is_empty() { TITLE.to_owned() } else { format!(“€TETRE
+78
+79 - let some(file) = &mut log { let _ = writelni(file, “{line}"); }
+80 shown = line;
+81 }
+82 ~~” {}
+83 }
+24 »
+ef
+86
+87 fn maint) {
+88 let date = data_folder();
+89 let « stdssfsiscreate dir _all(&data);

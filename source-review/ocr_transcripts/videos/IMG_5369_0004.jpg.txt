@@ -1,0 +1,34 @@
+We
+2@ Fie EGR Selection View Go Run Terminal Help © > [ news-rlease-cnstsoacontanet2  stsi“‘CS™C og 4
+a ~ Sheen Ohanainh el Memaisoignn a Meriscugam | Op © em
+vem BEC core eames >nems-engine > se > © performances E
+co |e a aay .
+p V cues 48 “
+we 49/1] ~hours:minutes:seconds:milliseconds*
+= 5® pub fn clock(ms: f64) -> string {
+2 e a | let ms = ms.max(@.0).round() as u64; |
+oes 32 ‘format! ("{:02}:{:02}:{:02}:{:03}", ms / 3 600 000, ms / 60000 % 60, ms / 1000 % 60, ms % 1000) il
+Oba s }
+B ‘© Cargotomt sa
+Vaan 55 impl Click {
+we 56 |  /// Time during which at least one request was under way, until both pictures were complete.
+s7 fn netuork(Aself, only files: bool) -> f64 {
+=< ss Jet end = if self.loading { f64::Max } else { self.nexus.into_iter().chain(self.default_viewer).fold(self.at, 64:zmax) Js
+‘© Cogotent so | | Jet mut requests = ne
+¥ neas-engine o | requests.sort_by(|a, b| a.0.total_« 0) 5
+vec a | let (mut total, mut covered) = (0.0, self.at);
+agua 62 for (from, to, _) in requests.into_iter().filter(|r| r.2 || lonly files) {
+aa e | let (from, to) = (from.max(covered), to.min(end));
+6s if to > from { total += to - from; covered = to; }
+pages os }
+6 total
+renderers 7 }
+3S viewerjs oe } I
+‘© Casgotom! oe
+- aca bs eres sa ope cisciesiaat wi, no #04) (
+—_— n self.nen_shapes = false;
+© p.dumpss B (self nenus_work, self.default_viewer_work) = (0.0, 0.0)3
+iad ™ self clicks.push(Click { at: now, ..Clicks:default() })5
+© compressss id ,
+Obs 76 is
+Ope 77° | [1 Yee gotater moved over the viewr, =

@@ -1,0 +1,5 @@
+cargo:rerun-if-changed=build.rs
+cargo:rerun-if-changed=../nexus-engine/src
+cargo:rerun-if-changed=../nexus-jt/src
+cargo:rerun-if-changed=../nexus-contracts/src
+cargo:rerun-if-env-changed=WASM_BINDGEN

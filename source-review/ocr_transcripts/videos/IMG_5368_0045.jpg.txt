@@ -1,0 +1,41 @@
+s
+9 Fie E& Setecon View Go. man Tein Hal ‘© > | renus-rleae-048;8-104- container 1912 CO-e BOode - %
+‘=o Si ee:
+vem.B&CO Sry > crates > nexus-engine > sre > J pagejs >. = .
+aT ae 290 function act(answer) { shad :
+v 320 if (todo.paint) Paint();
+° ‘Crates 321 ?
+: ¥ nea-app Sy om
+vec 323 const last = { x: @, y: 9, Moved: ©, button: <1
+> © mains ies Eitat eat = event <> event.stoperopagation()s>
+Oats 3235 for (const type of [*pointerdow*, “pointermove", “potnterup", “nousedown", “mousemove", “nouseup", "click", “dblelick", “wheel, “contextmens”})
+a Sapa 325 _buttton.addeventtistenen(*click", () > ‘act(engine.toggle_view())); |
+ae 327 Canvas .addeventListener("contextmenu", event => event. preventDefault());
+328 Canvas .addeventListener(“pointerdown", event => { j
+vee 329 eb: setPointercapture (event .pointertd)s j
+ens 330 bject.assign(last, { x: event.clientx, y: event client, moved: ©, button: event button }) :
+° 3)
+vena 332 canvas .addeventtistener(“pointermove’ syevent => {
+ve 333 if (last.button < @) return;
+334 cinemas, {at em ats Se ME tia caay « wali Ds
+i= 335 » { x! event. ¥: event.clienty, moved: last.moved + Hath. + Hath. abs dy)
+© tas 336 er a a ae ta a
+337 Paint();
+(© pettormancess 338 });
+rendeserss canvas .addeventlistener(’ “pointerup", event => {
+|= tems rd const click = last.button === © a last.moved < 4;
+‘button = -1;
+© Conpotond 55 ir gals 2ct(engine.clicked( Rath. roundevent.offoetx * devicePixelRatio), Math.round(event.offsety © devicePixelRation));
+a 33
+© complies canvas.addeventListener(“pointercancel”, © = { last.button = “4s
+© pdumpss a SSavas-addeventt istener(“dblclick", () => { engine.reset_view(); paint()s ))3
+- wc 346 canvas. addeventListener(“uheel”, event => {
+Camu 347 vent preventoefault(); ° am
+Cts Ses. | ampeccaeaapou ae pena oo Math.min(360, turned)) * 0.0015)
+© packetes pa paint()s
+© paises 351 J { passives false });
+© readers
+© scones 2» 1) sibhle the Defoult Viewer has the mouse, the engine only watches.
+e 254 const press = { x: @, yt @, moved: true };
+v — 255 Jet resting = 0, selectedsefore = new Set(); PO
+oa 356 = const pixel © event => { const F = canvas, aaticundinarlientness,

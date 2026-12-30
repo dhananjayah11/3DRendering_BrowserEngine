@@ -1,0 +1,36 @@
+om om Ste
+View Go un Terminal Help © > | peur 0485 04-52 ove
+‘bed © rmuntesthamen © hamennd scone
+waSece - E omni Xd MemaldDegram od Aerrald Dagon stapes veenid
+QQ ven wd Ont
+ae function e@eacthows(uids) (
+fo teceretipmre. 1) TRNRROMRND ES oes taf, :
+— ee cere wed serrate a |
+P ecm 12 Piha} 9. nt mit
+a aE feet je
+aurea Go on tebe se i tran ras
+* moccoomso 177 com atti a geet a aan ss
+Srgramesoon M8 HE (aad Hae iH
+: ee
+as ‘
+‘0 manietizon twa Hioclicks ser would, S0 that Easy Plan selects self.
+fo meemaminp ite feclenabectmeseahcan te arte dagpyens es
+Remmmprcme BY ‘const oambe +i new-Seetuidssegp(uid => parts raneofuld)3)5
+fe mengereem 30 | | Ft Sena umm cians rcs
+® tat | | anplglemietorenearetenheechacmerteniniomehii. 2) i: sor cow tx ay ttle}
+|S memrengnewot ig Af; (Lelesents. Length) console. inFet "| z 71-7)) 18, not open dn. any table”)
+(C meamengctant 09 |. Thel Fest table’ (Assembly) n{olthedul4sts0-Atrkegpsothe selectionnaf coay Aamllakdcoply ane.
+—— tae | | fecibepestiote ctreeemniewnadtt 2 1 keer te se }
+pameeneseacey) BBG celdeent; sctobitntovien frblocks;oeare#tT:))i
+| none jataje 192 CeetrecsleemnteriontneteettD win cng, cas vc v: rectsto Cea
+= 193 Ser tL peeetrrentie etic ian ie: lamer Soe oe
+smepredes iS tcone spointerdowj=Paoesedowe"jtpeinterap’,<Zaonbaop"sTclAeR"})2, client¥s rect tap + rectobelght / 2 }
+———— | a ‘celenantidispatche vent new (typs, stantsiith("pointer®)r2pPointentvent, :"nbackEvent)(type, at)
+| memwantipatts 56 | |} clenont.dispatchevent (new (type.startskith("pointer*) 2 Pointerevent : mousetvent) type, a8))3
+Sommvmntemp = 197)
+f= ae ‘oveerPick(event) (
+action even
+{= memeecectone ee iecastchbtvocnensererepice(event.client, event.cLientY);
+| momaess 208 ‘Aff hii Inttdeoorceteyeretien}ientx, event client);
+ao ae ee eam peer lieor(it comes) © (1
+ maotenife aa S¢1ahsohoggti) )selectinTree(ulde)s

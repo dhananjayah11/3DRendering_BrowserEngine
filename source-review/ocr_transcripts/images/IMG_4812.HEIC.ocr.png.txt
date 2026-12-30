@@ -1,0 +1,24 @@
+w Go Run Terminal Help é >  Hnexus-release-0.4,9-jt-104-contair
+~~ harmess.html a) Mermaid Diagram oo) Mermaid |
+weeCSB core > crates > nexus-app > @ build.rs
+15 fn main) {
+2 Cf
+21 let status = Command: :new(env: :var_os
+22 ~args(["build", “--release”, “--t
+23 .current_dir(crates. parent () .unwr
+24 // Options for this computer’s pr
+25 ~env_remove("RUSTFLAGS”) .env_remio
+! 26 .status().expect("cargo runs”) ;
+27 assert! (status.success(), “the engine
+28
+29 let bound = out.join(“bound");
+30 wasm_bindgen_cli_support: :Bindgen: :ne
+31 -input_path(out. join("wasm/wasm32
+1 32 | -no_modules(true) .unwrap() .typesc
+38 let glue = fs::read_to_string(bound. j
+| 34 let wasm = base64(&fs: :read(bound. joi
+1. 35 let page = fs::read_to_string(crates.
+| 36 let text = serde_json::to_string(&glu
+37 // SITE | is filled in when the 7
+| 38 fs::write(out.join("engine.js"), fora
+| 39 | "(() => {{\nif (window.top !== wi

@@ -1,0 +1,9 @@
+[package]
+name = "nexus-jt"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Independent, bounds-checked JT 10.5 container reader for Nexus"
+
+[lib]
+path = "src/lib.rs"

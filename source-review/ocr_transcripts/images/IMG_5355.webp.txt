@@ -1,0 +1,44 @@
+jit Selection View Go Run Terminal Help € > _ henus-release-0.4.9-jt-10.4-container_1912 G-@ mwooge - a
+oret ++ @ Nexus test harness ®> harness.html ® mainss X dl Mermaid Diagram al Mermaid Diagram ® shapers @ renderer.rs
+rexuis-release-0.4.9-jt-10.4-cont... (@ & C O core > crates > nexus-app > src > ® main.ts
+42 fn start(log: &mut Optionestd::fs::File>, data: PathBuf) -> Result<(), Box<dyn Errors> { [aa
+Goh a9 let builder = WebViewBuilder: :new_with_web_context(&mut context) fee
+7) — . = imaese
+bi! 32 | swith_initialization_script(ENGINE.replacen("_SITE_“, &site, 1)) "esos
+Mid 33 | .with_ipe_handler(move |request| { p=
+¥ ste : sa | | if origin(&request .uri().to_string()).as_ref() == Some(&site) { let _ = messages-send_event (request .body().clone()); yz
+{© mainss me = | | lb =
+® builds 56 4s ML cFg(not(target_os = “linux"))] (aie
+® Cargo.toml s7 let view = builder. build(&window)?; Sea
+© nexus-contracts 38 | #[cfg(target_os = “linux")] ee
+S ss) let view = {
+oS 60 | | use tao: :platform: :unix: :Windowextunixs
+Otis 61 = |_use wry: :WebViewBuilderextunix;
+® Cargo.toml 62 builder .build_gtk(window.default_vbox().ok_or(“the window has no content area”)?)?
+\ nexus-engine es! | 5
+v sc 64
+@ agentrs 65 let mut log = log.take();
+® librs 66 let mut shown = String::new();
+é o7 events.run(move Jevent, _, flow| {
+= er 68 let _keep = (&view, &context);
+© performances 69 | *flow = ControlFlow: :wait;
+® rendererss 7 match event {
+3S viewerjs m1 Event: :windowEvent { event: WindowEvent::CloseRequested, .. } => *flow = ControlFlow::Exit,
+® Cargooml 72 Event: :UserEvent(text) => {
+we s 73 | let message: serde_json::Value = serde_json::from_str(&text) .unwrap_or_default();
+7 let line = message["problem"].as_str().map(|p| format!(“problem: {p}")).or_else([[ message[“status“}.as_str().ma
+eens 15 let Some(line) = line.filter(|1| *1 I= shown) else { return };
+© jt.dumpss 76 if message("status”].is_string() {
+sre 7 window.set_title(&if line.is_empty() { TITLE.to_owned() } else { formath(“{TETeE} ~ {Line}") })s
+® compressss 7B }
+®@ libss 79 4f let Some(file) = &mut log { let _ = writelni(file, “{line}"); }
+@ packets 20 , shown = lines
+: a1
+83
+@ scenes 84
+@ shapes a 4} ”
+© tests 86
+@ ® decodes 27 fn maint) (
+> Outline 88 let data = data_folder();
+& 89 let _ » stdssfossereate_dir_all(Adata)}
+x @oAo i tn Colt Spacess4 UTES LF () Rust B O

@@ -1,0 +1,45 @@
+SSS SESS "=
+20 FER Seecton View Go fm Tenia ep & | aah o-e wocae -
+oo ~ She rettames © hanes) mee phh Xo Med ogame Mama Open Sande
+Vem BBC D — extension > news j-pipetinnjs > D <tuncsion> > © validetedsesh
+
+Q vee 1 © i
+
+p fxemomm 2 |)
+Smewamecun 51 | function valideteneahes(aeshes) (
+
+Sra. 22 if (Udeeay Astray(aesen) || meshes Length oe 6) throu a Eror("Decader returned no meshes")
+< exeron 23, return eshes.sapvalidatenosh;
+1 coments. u ,
+
+Boman x function dacodetipart array dager) (
+some function (arrayatter, cantettyp, dacoberhdoter
+
+] ee —_ Te (iatndon nemmnatspare) throw new trror(henaoultipart to lula)
+| [i amme-decoweryle oT Af (Idecoderadapter || typeof decoderadapter decode Imx “function”) {
+Zs i amme-engine-trom_. » {) Sra oat vere 27 decater etapeer'35 SAGES AG SS eee Snares raed
+[B ammeengnewot = 40
+lo memmengnctent 41_—|-| Const multipart = sido. omuatipart.porse(arroyouffer,contenttype)s
+reap || co set «walt ctr carl mh
+4 |_| AF (laeray.tsarray(seses) || meses Length om 0
+rms | | crow nu ever( 7 eoceer retrnal we masher?)
+= 4
+46 | return valldateneshes(neshes)s
+
+———aare) I
+Samet
+Ls aanoeiaee 49 | sdindow NenusrTPApeline = object.freeze(( decoderultipart, validatemash, validateheshes })5
+c » 0s
+8 rene selections “i
+
+- Saal
+
+= > malewence
+
+| 7 moses
+
+/ fous
+
+: 2 dcomaysesip
+
+eal aguas

@@ -1,0 +1,35 @@
+.
+20 em saecon
+Wer on Tema! Help «> pane oma ove wocae -
+o— =O Mmatethame © hammond Mermaid otra Maman ape ema XW mnt
+Vem] CO teu) # coderienss >
+Q vee Fi 1 vc =
+x 2 Const sib = remuret 7
+r= 3 global xing = 03
+> dag 4 Require /reference/nenst-J-decoder. $e"),
+eo 3 canst (dente otras ft) = wine fmusonendrs
+> me
+Z 7 const text = buffer from(“3T scene graph *repeat(s00) + ath.27)3
+oer 8 for (const Level of [0, 4, 9])anaertdeopstricttqual(uffer. fron .tnflater(one Untaarray(elb.deflatesyec(tnt, ( leek D> Snes
+atcrenmpn —«f_ sttodepstricteqal (outfer font eaterlbowUintatray ath eaten, {stata 2ib-comtants Fe Phe ede
+F conasece 21 const read = (hex, major) => (
+© cagetont 22 Const Fs ne fated untateray outer frenthen.replcel ty), Mer,
+= decderetepr omajor = majors
+3 14 Const values = Arrayfro(Jtpocket(e))3
+SS 15 assertstricteqal (ep, vend, pocket mast consume exactly its cam bytes”)s
+36 | return values
+Saomeme jy,
+© mimaactmmon-— 18 _assert.deepstrictequal(read(“o00000", 28), (1)s
+© wsaarmstsmo. 19 assert denpstrictequal(rend("eamo0e0 00 4060000 es80000 FFFFFFF™, 10), (3, -1)3
+ peorcopmmoa. | 2 1/379 flandeaidehbit-lengeh packet: 6-b1t ths for ln and ax, then the range coded values.
+c2 mi 22 assert. deopstrictequal(read("070000 61 2000000 aszine eoommns", 9), [6, 5, 8, 5, 3 8 31h
+3 22 assert. throws(() => read(“FFFFFFF 00 soeeeon", 20),
+MmOOWS OO.) sasert throw () => Fead("0200000 69 e0000E0", 30), /eadec 81);
+> seenton »
+vie 25 const header = v => { const b = new Uintanrray(20)s bse(Quffer-fronCversion $v) 31° .padendQa)))3 retire Bes
+{aha 26 aeert.throws(() => decode(beader("8.°)), 790.3 48 not supported/)y
+R 2 eee) > seen seman Hh
+peared 23 asert.tinbws(() => decode ender(“20.5°))5
+, 2 console. log "decoder tests posed”);
+»
+% doco

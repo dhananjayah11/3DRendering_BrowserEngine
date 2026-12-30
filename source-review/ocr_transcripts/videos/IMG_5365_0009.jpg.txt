@@ -1,0 +1,33 @@
+s-release-OASjr. core > crates > nexus-engine > sre > ® agents :
+4 * perry Ue Man Ue Be; In the order they were asked tor, 7
+ates 5] batch: ont tametenhags h
+REXUS-APP se ‘open_lines: ‘.
+se S| select Yecetring, i :
+B mains + 447 By annotation id,
+“ae s characteristice: Characteristic», ,
+
+selected_annotations;
+— a U{/ the las state ofeach charectritic's om ay, by the 1d of the page's object.
+— 6a characteristic_eyes: Hashtapestring, bool», ql
+se 6s 11 The user has used one of those eyes, a0 they decide) until then annotations cone with their part.
+B bss 6 characteristic eyes_used: bool,
+Cargotoml o eyes: Vecceye>,
+i ss Vos cnet tat, gl the icon that the page still shows for them,
+i 7 clicked: Naahanestringy String>, I
+pees n {Ul smlt-annn ee cht @ moment ago, r
+
+les z open: HashSet <string>,
+S pagejs bs 111 Vihether ne this page's rows do name lines that the map knows,
+a = “ The we ¢ chose the Default Viewer; only their own action brings Nexus back, ’
+% dismissed: ty
+ee | 4 =
+a. * 4 Page: Option<string>,
+"examples 80 fn texte(vs value) -> VeceString> { v,as_array(),into_iter(),flatten() filter_map(|t] {104500 ap( E7118 Same AO aREED F, :
+fe 2 fo brbepemgages bn! Lael be Option<string> {
+——i in (na wee (Weer wih. capuetty(raten(), 0)
+= hee MH!) then( || ransget(t + 2+04 + 3)) flatten’) %
+Sor 2 e ‘att fa ra 7 eg |r 4
+readers a . ram(4}))3
+
+pa 2 Serie healed) C3 ake (3.0
+© specs ae i

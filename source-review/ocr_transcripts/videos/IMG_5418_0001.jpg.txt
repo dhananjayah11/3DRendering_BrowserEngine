@@ -1,0 +1,35 @@
+Ce
+6 = om sete Won She ial na €'5 aoa pee o-e woooe - «
+o bel © Nem test ames © hemmesuhten % maahoaace X Mermaid Clogram sl Newmald Diagram Ota — O entermry
+
+vee BBC Heed 5 menionge >
+Q vee 1 Const assert = requlre( noderassert/steict") =
+veal 2 balan = (hy ;
+ars 1 Cote idee seiner ay
+> nto 3 const positions» Floytazirray.of(00,0, 4,8,6, @ri))
+Psa $ sesert.throva(() => validate( (positions, Jndices: uintieaeray.of(0,1,3))), /out of range/)s
+0 semcJatojson, 2 Sitertethrows(() => validete((posttions, indices: ulnta2array.of(1,2)}), /tncamplate/ye
+® toomee sssert.throws(() => validate( (positions: posttions.map(() => infinity)}}, one Finktey)s
+‘9 assert. throws(() => validate( (positions, normals: ‘Floats2array.of(1))), /normals/);
+Ronson 30 console. log("hesh rejection tests: PASS*))
+F cagatece a
+© caotont
+a
+(© README md
+vee
+© sscomecnme 04.
+ amouoanon—
+© srseesmstn0_
+© sroccooen son. :
+1 rame-somu
+© mows oon
+> cent
+|? tee
+mamas
+Fonz r
+» decodecsenp
+7 Giaconweny test cs
+5 engenanse
+© amend
+—
+| Pipers

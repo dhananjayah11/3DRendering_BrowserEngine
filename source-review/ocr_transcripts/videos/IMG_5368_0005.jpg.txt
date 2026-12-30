@@ -1,0 +1,35 @@
+__e
+@
+a ee
+BSCE ‘core > crates > nexus-engine > src > 38 pagejs > .. ;
+= carly = [hs "Ants tthe page receive anyuy. This has to be in place before the page start. «ff
+=O
+ae: 32 gine = null;
+wr 3B nel > Cy | reece In Ceri” bay (1 (nga) scCegn repent); ele ety pits)
+7 oF istent = type os Yon eran Rte ly document basen) origin =e loction-origing } eats {opus alee
+anus 3s istext = type > /son|*textV/plain/i.test(type |] “");
+aa 36 ZERIRE {he page asks for counts as network, except its regular look for messages.
+37 uasTickets = body => /(\.[%2e)jt/i.test(body || “");
+ed 38 ~equested = (url, from, forFiles) => {
+oo 39 lengine || lown(url) || JootiFication|collaboration|unread/i.test(url)) return;
+ad 40 se-requested(from, performance.now(), forFiles);
+tbs 41 Fimes();
+argo.tom! a2
+send = * send;
+= from = performance.now();
+agentes ‘= -addevent1 istener(“loadend", () => {
+fibss aout
+EEE «48 if (toun(this.responseurt)) return; J
+—, 2 “json” = 3S0N.stringify(this.response)3
+renderers =a] aa se Alomce aa 11 thssrespenetype “et tris gctspnetadercnten-pe")) ty he renee
+ithis.responsetype z
+— 52 requested(this.responseuRL, from, hasTickets(body))s ;
+Cargo.tomi 53 ~eceived(body);
+us jt Sa catch (error) { failed(error); }
+=xamples 55 ence: true });
+dumps 56 7» send.apply(this, args);
+ad 7 A
+58 sagefetch = window.fetch; L,
+oe Gees omtrca) 0 Satink\y Malersigh Comma sgee 2 Sait ricioneO ‘txt ¢ ml} 7
+a 62 yuested(r-url, from, hasTickets(body))s
+scorer a Secianp ce Ni

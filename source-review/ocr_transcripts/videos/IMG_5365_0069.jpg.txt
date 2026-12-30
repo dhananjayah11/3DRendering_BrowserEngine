@@ -1,0 +1,42 @@
+= Se 0 EE eee
+V nemusretease-O4SRX.. core > crates > nexus-engine > src > ® agentirs “A
+Q vere 3 SS »{ :
+387 test) fn characteristics_and_their_ennotations, each_other(
+Y cates 612 re salar aii oneeennaee ee 3, walsar-yen: ther nobody has used hide
+| Veer 63 ‘@.page_report (Beyes(@[own(“alphaalpha", false), own("betabeta", false), own("gammagamna”, true)]))s
+Pane prepetCtpentfonlphng; any
+e® eis a.page_s i 5 D
+rye 616 assert_eql (a.annotations().len(), 2, “a row that is scrolled away keeps its state”); a
+B ° 617 —|__«age_neport (Reyes(&[own(“alphaalpha”, false), own(“gammagamma", false)}))3
+eo 618 = assert! (a.annotations().is_empty()); P
+Y nemus-contracts as}
+vse pars a
+ens 621 [test] fn emptied_graphics_card_is filled_again() { ‘ 2
+‘© Cargo.tom! 622 | —s let mut a = loaded(); i
+¥ mems-engioe 623 a.page_report (Beyes(@[eye(Bproduct(“engine”), true)]));
+a 624 let d= a.fetch_again(|k| k == key("ring")); " oe ie
+625 assert_eql (downloads(&d), [(key(“ring”).as_str(), true)
+ST cas | assert eal(ancrom(), [eey(piston")})3 I ;
+tbs 7}
+4S pagess o28
+© pettormancess 629 -—#[ test] fn addresses_are_encoded_once() {
+© sendorerss 630 assert_eql (file_name(“XScvol&SciX20b. jt"), “A bjt");
+my 631 | assert_eq! (url_encode(“a&cbtc*), “aX2sseb%2Bc") ;
+—_— 632 :
+© Copstend 633 [test] fn default_viewer_stays_until_the_user_acts() {
+vamp 634 let mut a = loaded();
+examples 635 a. page. eagles [eye(&product(“engine"), true)]))3 r
+© in.dumpss 636 a. toggle % 4
+wae 637 a.response(&structure(&(product(“bolt"), &product ("engine"), “Bolt”, Some(“bolt"))}));
+° 638 assert! (a.draun().is_empty()); -
+oan 639 a. toggle view(); os
+600 assert! (la.drawn().is_empty())s
+© packetss oa}
+© pmiss 642
+© seaderss 643 [test] fn failed_download_is tried_again() {
+© scones 64a let mut a= puerta >
+shapes 645 a. file_missing(&key(’ 3
+bs Aan; 646 Jet d = a.page_report (Beyes(&[eye(&product(“ring"), true)}));
+@ vy pA 5 assert_eq! (downloads(&d), [(key("ring").as_str(), true)});
+> Outing 649 =
+S| = GO Oltest! fn tickets are fund inside text(\ f

@@ -1,0 +1,43 @@
+; ; rr
+I File Edit Selection View Go Run Terminal Help € 5 _Renus-telease-0494t-10.4-container_1912 a ee ae : 6g Ps ¢ "2 Oo 9 ae
+[ bn} Explorer ® Nexus test harness © harnesshtml all) Mermaid Diagram al Mermaid Diagram = @ shape.rs @ libre % = ® renderers a
+Vv nexu. (& FE GG core D crates > nexus-knowledge > sre > ® lib.rs
+Q yn 39/77 What Was measured tor one tile, ‘i
+40 S{derive(Debug, Clone, Partialeg, Eq, Default) ] =
+te) vier 41 pub struct Profile { =
+v nexus-jt a2 pub last_used_ms: u6a, a
+> Y tests aa pub saved_bytes: u64, ——
+® decoders 45 pub triangles: u64, ——_
+ae @ Cargotoml 46 pub decode_us: u6é4, ——
+eS knowled a7 /// Most recent time to read the saved copy; zero until first reused. a
+48 pub load_us: ué4, ————
+Y examples a9 /// Contents the decoder does not read yet, such as ~17x3° for three segments of type 17. == sy
+© replayss 50 pub unread: String, TS
+ae © ands 53 #[derive(Debug, Clone, Copy, PartialEq, Eq)] ———_
+© Cargotoml -_ oS es
+35 : ———_
+Y nexus-nebwork 56 pub struct Store { dir: PathBuf, options: Options, files: HashMap<u128, Profile>, paths: HashMap<String, u123> } a
+\ sic 57 :
+® libss 58 /// The stable part of a download ticket: the volume path, without the signature that changes on every request. aa
+© tests 59 pub fn path _key(ticket: &str) -> Option<Sstring> {
+60 | let raw = ticket.as_bytes();
+oma 61 let (mut text, mut i) = (Vec::with_capacity(raw.len()), ©);
+& Cargotomi | hil
+= emule ¢ : [i] == b'%").then(|| raw.get(i + 1..i + 3)).flatten()
+Y nexus-tuntime = (raw == b*%"). . ee °
+Y sic x re and aencinl std::str::from_utf8(h).ok()).and_then(|h| u8::from_str_radix(h, 16).0k());
+| h i]))s
+® libss a text.push(escaped.unwrap_or(raw[i
+@ Cupnaced 65 , i 4= if escaped.is_some() { 3 } else { 1 }5
+Y nexus-web co | ~sCdet text = String: :from_utf8(text) .ok()?5
+Y sic | ofind(’\\")?..]3
+69 let key = &text[text * .to_stri
+@ libss 79 (key-len() > 1 && ikey.contains(char::is_control)).then(|| key.to_string())
+i  Cargotoml 71
+| > target 72 : ime: snow() duration_since(UNIX_EPOCH).map_or(®, |d| d.as_millis() as u64) }
+| > build-engineps! 73 $n now_ms() -> u64 { Systenil. i
+= Cargolock 74
+se “e imp fara f (dir; imp] IntocPathBuf>, options: Options) -> ior:Result<self> {
+ee aoe er 738 fssscreate_dir_a ths: HashMapsinew() }3
+gcarmd 79 let mut 6 » Self { dir, options, files: bacreer bnerza Pe tnticotlt Spaes4 UTFS UF () Rust & O
+Gas fs eqmmmmnssnendnindextatsnsnendetonstning(sadanaii¢INDEs)) Unita eanestei 0) aaa

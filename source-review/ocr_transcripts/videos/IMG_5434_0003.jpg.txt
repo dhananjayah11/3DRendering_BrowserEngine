@@ -1,0 +1,35 @@
+.
+10 em meee Vo oe he nl ap © > nae 49 9104 id o-e aocce
+o~ , SSS Sy » a « < MamaiCugen — Ope mens eee
+Q “reece Ty Teh S -tncto > Con > Semen Srernapene io
+vee ES
+‘Se rocoomi. — E oe eeeeeanaCes 9p» source) (
+P siveom| 2 ‘row nw Eeror(asg || “Shader compilation faites
+Summowoma. 8)
+> ental!
+= come |
+8 bo. 2) Bes Bier:
+= I »%
+=— « ino Sac Soman
+aaa = -Lnkoropras()y ‘
+Pee 5 || S (el. petrroprasarameter(n,g1at2m stans)) {
+<a = 4 OP Mew Errarel.setropretnftog(p) Il “Progran Mak fat”),
+15 nomen Fearn
+ls sens peaag. 56 | Function mila (
+Fg 37 | | const © » new Flowtszteray(s6)s
+eeepc = || trae coca ete Pesretievs)
+| = eke tar ar Mle attr ates aftr Porwapaiae aes,
+ao)
+ery «2 | Fonction perspactive(fory sapect, near, far) {
+semrmieconjs | const fea/nath-tan{fov), weed/ oeeetery,
+le BAN et Flosaera esp, 88,8,0,0,8,0, fren fy 0,8, 9),
+a 6
+~ ood | function lokAt(eye, center, up) ( 7
+-/ > lence © | | conat nremee{const math bypot(n)aretora vinta) ft
+2 moses S| Sk Soweto sy>Lols}0(2}-a(2}0(8} 012) 0(0]-afe) os} ate}¥2-aL2) 4p
+7" Fan 8 | | const sbe(a,b)>a.m99((e,S)ere {415
+pro, || Se zrmalatee center), erro), erates
+Pps ‘return new Float32Array |
+n x10) y10),210),0, x(3}y131,218),0, x12, y121,212},0,
+Pecans 2 -x10}*eye{o)-x{2}*eye[4}-x{2}*eye(2],
+cee | | | Steoreetetnatercitt stacey,

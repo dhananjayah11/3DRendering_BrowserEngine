@@ -1,0 +1,41 @@
+. J a,
+4m
+fot Scion View Go tan emia He spate — <<
+oo = © Neue bares —O hues 1 names Xa eal =
+Roe % ed. Memad Dag Mead gam stapes es a
+Cy os CIC Rea eee eee
+3 72 function crste(canvas) (
+ee a
+> (© wmmows oro be @l.uniformtatrixafy(viewoc, false,view))
+Y etension = if Acgemgrmpepend £
+j= uplosdedteshes) {
+g fo im 1 (hiadensources.es(iten-sorcety)) contines
+0 motetpon am {.bindverteneray(iten-vo)s
+—ealinp ns {nt forwatrine fades Stn. traf)
+pomareccne | r4 ‘onstAsselectdnslectedeshid. har Sten ig) itn 1dmeelactedteshads
+lscmmeyicenie) 105 1 Stage parts share surfaces; pull the selected one forward 40 its highlight 4s solid.
+abemmbawehon | ME Gomteren(ertecy Lies P27 kee eh neta ae 7 es ae oh ees eS
+et ro (ares ce 2 Stn isaac 7 a5 1 stemcolera), ietelecta 78 + Semana Se
+nem -engine)s 199 else gl.drawarrays(gl.TRIAMGLES, @, item.count); ve
+aareginemem 100 >
+(5 meme manje ee
+5 ny |
+emmepeme | im | |r Crema Il operas eg) etry als
+ioe length) return
+[= memesmsivachs 305 const racthcame.pttoudingciertnect(), pout. flor((centtrect..eft)*anes th Mathcad) pecans gt a
+196 Af (pxeo| |py<0] |po-=canvas width| |py>canvas.height) return null;
+nem scene je 197 const foegl.createfranebuffer(), texngl.createTexture(), depth=gl.createnenderbuffer();
+| memw-selecions «198 {gl.bindTexture(g).TEXTURE_20,tex); gl. teximage20(g).TEXTURE_20,0,¢1.RGOA®, canvas. dt canvas elght,0,61.AGRA, GI ARSGNED STE) tex
+le 19 {EL -binduenderbutfer (gL RENDERGUFFER, depth); gl renderbut Ferstorage(@l.ROEROUFFER,@].DEPTH_ConPCNEN24, cameos. ddthcamashelgh
+y Lise we | | Bivtopert(ovyconseaddth,ces-hlght)) genble()-oorn Test) Q-cleweae(e/ee/)) Q.clarigi ca Sen i re
+2 {L.useprogran(pickPrograa); ¢l.uniforsatrixtfv piclewploc, false, casera() viewrojection);
+rato: 202 ‘uploadedneshes. for€ach((iten,{)=>{ iF hiddensources.has(itea. sourcetey))returnsconst ideteasgl.und foretf(pichenbortoc, (dass) 25, ((Sboa)5
+7 manatee 2 const pixelenew Uintaarray(4);. gl.readpixels(pxjpy,4,2,81-R6RA,g].UNSIOHED BYTE pixel); gl-bindFrencbuffer(gl.fRAenurreR ull): ghateletete
+Fam 204 ‘Const. indexpixel[0]+(pixel(1}¢<8}+(pixel(2}<c16)-15 return index>0lindexcuploadedteshes. Length 2uploadedeshen( inden) mala
+Se hection steeimotnt rst oaht elected. cae
+celectedshtdceshtdewsl Pl 2 selectedeahtt-u ute (se
+% comnts Sy —_‘encton select ds) (anlctnaesharuljeecteaehts clear) fr(cnst 1 of ial )selactaeasn artnet
+a 200 return {
+Led a,
+2 mene zo setneshes,
+Oe e=<4 Ieaie=s

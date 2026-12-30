@@ -1,0 +1,38 @@
+————i— mel Hele E> | amarannne BAS f-104-comner. 1912 O-e wooge -
++) _ = (© hamesabent 8 contents X al Mermaid Diagram ed Mermaid e ©
+=e pe Ce Comme Cet
+O.| cas 2 O20
+pp vein ont le rs
+© msonind 2 | 7imerenuaea
+> co aor mack th na mer iy tr eto rings Ms ek.
+ace = |
+Pac = 1 applyitidden = () => ( 1F (renderer 8 parts) renderer. setiidden(parts.hiddenrites())s 3s
+Semmens | [Me oretrones tm sdnoe | terres If poe wey ae
+er (oeacsaeey Io sane 1 teoeane ff ana, bm ere
+smavamesuon 3 || fe (purtsreateet-at-b)) reir Mere
+Semeowscena. 3/7 parts that have starved ore 7 lie ote ees opm, or are edo cn there
+mel 32 | | Clare fetned = partasfissonaee{rsspetine}) itr (hy 9 ilicastch-hs(hey) i harentaie melas
+GERD Getmartntny showin seam
+0) manitest ron od scheduletyesync();
+fe S|
+S
+—— 7 ‘// Easy Plan keeps the Line of each tree or table row on the row element, where only the page's:
+[jfoameges 38 ‘1/ own scripts can see it. nexus-jt-auto.js copies its uid to an attribute when asked; the event
+| meempeece 1 Sette ttre pater ret,
+| macmgeems cont oe “arte
+SS Sit rete c (> docu. tlpatehovet (ns trent romero")
+SS Rictice motels
+Cat uid lent clovest(t?.gethtribtedata-nons-ud";
+[Samepoase “a ‘return uid @8 parts.nameOf(uid) I= undefined ? uid + nulls
+merece
+omepemara:| a
+[immcmamene 1) seth this page's ros do ame Lines thet the map koe.
+meen a rT
+8 nems-scone ss al
+” ‘const TABLE = *.a«-sple-table, [role="grid"], [role="treegrid™], table, .ui-grid's
+paseo na const tableIds = new Wealttap();
+|}? omnes 52 let lastTable = 0;
+- ems 3 function tableid(elesent) (
+vy fate eble = elon closest (OSE)
+ppt Sie ciate) return 03
+i 502% ~“ 4¢ (itablelds.hes(table)) tablelds.set(table, ++lastTable);

@@ -1,0 +1,36 @@
+.
+20-7 em seecen Ww Go mn Temi iy > | bi ama o-e wooge -
+o= ~ Cremer — Ohman amy XM Mima gam mad gas ns moms
+vem BBC —entersion > 8 nemurscenejs >
+Q ves 1 © ¢
+fA 5“ fanctlen miglyos0) (
+Y Siena 2 feiLeet cnsiecasces) for(let rapreasres) ofetavejoale]*Ofera}ealaer}*ofer4ea}oolove]*O(ce6e2] ool tae Pees
+°
+p Smmeomono. 5)
+extension ov function identity()(retuen new: ‘Floata2Array((1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1))3)
+(= come 3 | fimctioncresteQ){
+Gosse., [S iia ei
+oawceanagy| 2 ||| Aectis comment
+rs |) | see ore oe erecwe rear
+Imammvengmetom. 1g nat locelcn Sant 1 “terrain i cent “
+[mnenwengmewet 17 Finftautrixcloca}) throw ne tror(lmalld transfers for £0738
+Lc mmmeendmatans a dessa (A, parentnprertnl Pull string pret) tranaform lca, visible. thlel=nfalse Sento det (men nm
+ae » |/)
+20 || function resolwaorl4(i, visitingeer Set) (
+pane te a ‘const menodes.get(String(id)); if(In) throw new Error(“Unknowm scene node ${i4)")3
+Pir 2 Af (@.world) return n.worlds
+rene jt pipeine ys B Af(visiting.has(n.id)) throw new Error(Scene graph cycle at ${n.id)");,
+5 isting. os0)s
+c= IS aiaenaaeneneiiimnine
+msmmtemp || wis ingudeete(nta)s return nrlah
+cd )
+2s Function lood(data) { T
+Fasccewtant » nodes.clear(); Prmecccoyi tity
+. pain const m of (dat. nads||()) addoda()s
+vi 2 || fortmat of seals) (prs Is. A(prnt) tres ne rer Wig pare get rst
+an A 5 pod eae preserestt ty t a
+= oF (ant.
+, Pee x "et ett?) $m ant) thon sr earth a eters sing mln Sea
+sper % noshes.set(String(.1d),(.-.0,nodeld, worldTransfore:todes.get(Code!4) word, entity eodes. get (ended) -entityDDs
+» dewiamenty )
+» daompuents 3 turn dlaprosties()

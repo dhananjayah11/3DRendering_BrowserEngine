@@ -1,0 +1,47 @@
+Edit Selection View Go Run Terminal Help €5 hexus-release-0.4,9-jt-10.4-container_1912 Ge 0 eog
+Explorer « ® Nexus test harness ® harness.html © maines % all Mermaid Diagram «) Mermaid Diagram ® shapers ® renderer.rs
+vi) .4.9-jt-10.4-cont.. CS Q__ core D crates > nexus-app > sre > @ main.ts
+
+Te ie 1 //\ The Window around the engine, tt Opens Easy Plan in the system‘s browser engine (WebView2 on
+
+~ Co 2 //\ Windows, WebKit on Linux and macOS) with the Nexus engine built into the page.
+
+Y crates 3 WI [cfe_attr(windows, windows_subsystem = “windows")]
+V nexus-app a
+Y ste S use stdsserror::Error;
+\®@ mainss aD 6 use stdt:ios:write;
+® builds ; 7 use stds:path: :PathBuf;
+8
+ Cayet 9 use tao::event::{Event, WindowEvent};
+“het cen 1@ use taot sevent_loop: :{ControlFlow, EventLoopBuilder};
+Y ste 11 use tao: :window: sWindowBuilder;
+® libs 12 use wry::{WebContext, WebViewBuilder};
+® Cargo.toml 2B
+Y nexus-engine 14 const DEFAULT_SITE: &str = “http://10.22.134.58:3000/";
+en 15 const TITLE: &str = "Nexus Engine";
+16 ~=const ENGINE: &str = include_str!(concat! (env! (“OUT_DIR"), “/engine.js"));
+® agentrs v
+® libss as ff] “http: //host:port™ as browsers report it, or “None” for anything but a plain web address.
+48 pagejs 19 fn origin(url: &str) -> pption<string> {
+® performances 2 «| let (scheme, rest) = url.trim().split_once("://")?;
+® rendererss 21 let scheme = scheme.to_ascii_lowercase();
+55 viewers 22 let host = rest.split(['/', '2', ‘#', "\\"]) «next()?.to_ascii_lowercase();
+23 let default = match scheme.as_str() { “http" => ":8e", “https™ => "2443", _ => returm None };
+)Conatone 24 let host = host.strip_suffix(default).unwrap_or(&host) 3
+Y ness 25 let plain = |c: char| c.is_ascii_alphanumeric() || “-.:[]_".contains(e);
+© examples 26 (Shost.is_empty() && host.chars().all(plain)).then(|| format! (“{scheme}://{hast}"))
+@ jt_dumpss 27 i}
+var — ae /// The First argument, or the first line of ~site.txt™ beside the program.
+ewe of id let saved a Henge! to, string(std: senv rcurrent_exe() ok()2.with file name(“site. txt")).ok()
+© pecketss 32 sand_then(|t| t.trin_start_natches(*\u(feff}*) .Lines() map(strssteim).find¢ hap tis enpty¢)).map(strsto_ouned));
+© pmiss 33 stds senvssargs() nth(1).or_else(saved) .unwrap_or_else(|| DEFAULT SITE. to. ouned())
+@ readesss a |
+eben 4 fn data folder() -> pathbuf {
+® shapess 26 £
+7 * stds senvitvar_os(name) .map(Pathaufes from) 3 =
+Oe A roomed hl | |-var*908: DATA por)}.on etcec tt Some(van¢"HOMe")?.join(™ lecal/share")))
+) OD 29 sunwrapF 2199 std1 renvi itemp_dip) Join(*NexusEngine">
+> Outline 40 Y
+41
+ee sae ” eee near ara
+x

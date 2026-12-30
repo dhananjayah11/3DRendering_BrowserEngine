@@ -1,0 +1,34 @@
+_~ _ =u:
+cc ttc en Sa iat
+nem. 6 CQ core Derates > nexus-engine > src > 38 pagejs >. = n
+a
+ber x LU pace _ decisions are made in Rust. “GLUE, “WASM™ and “wasm_bindgen” come rs.
+— 2 | const VIEMER = “sawstructureViewer", EVE = *.aw-epTables-inagecellsvg[iconid]";
+— S| const ROW = ‘.aw-splm-tableRow, [role="row"], tr, .ui-grid-row’
+wo $ const TABLE = ‘.aw-spla-table, [role="grid"], [role="treegrid"], table, .ui-grid's
+Suis 7 const tables = new WeakMap();
+© Cargosoml . let lastTable = 0;
+—aae 2© | const tablerd = table => {
+ja n if (Itable) return 03
+ens 2 if (Itables.has(table)) tables.set(table, ++lastTable);
+© Cargotom! B return tables. get(table);
+- u bh I
+SE Sa ay ¢
+16 | const uid = element .closest(".aw-splu-tableRow")?.vmo?.uids
+=a a7 return typeof uid === “string” ? uid : null;
+z ae leaves = row => [...row.querySelectorAll("*")].filter(e => le.childElementcount && e.textcontent.trim());
+‘performances 20 | // A table with fixed colums keeps the eye and the name in separate row elements at one height.
+aa function textsBeside(element) {
+mp s const box = element.getBoundingClientRect(), y = box.top + box.height / 2
+2B const table = element.closest(TABLE) || element.closest(ROw)?.parentElement;
+hte 2 if (Itable) return []5 i
+~ examples 4 selitar(ra -> {Const = rowigetooendlagcSantaech()s caters eligi @6\rstalgit < 20 &8 y > v.tap Ga ee
+© jt.dumpss a flatMap(leaves).slice(®, 20).map(e => e.textContent.trim()); '
+eas 2 YF
+plier 3 // ---> Setssork: the engine reads what the page receives anyway. This has to be in place before the page starts.
+‘Som 24 magia
+a 32 et engine = null; -
+‘const received = Af (typeof body === “string” && body) { if (engine) act(engine.response(bady)); else early.push(tedy)2 } Ie
+saa = pci propre eg peo eh Sysop remar car ) origin === location.origins } catch { return falseg } Ds
+$ ra WM Semana tee babs Pires i counts as network, except its regular look for messages.
+Osun 7 ‘const hasTickets = body => /(\.|%2e)jt/i.test(body || "");

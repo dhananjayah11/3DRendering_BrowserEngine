@@ -1,0 +1,36 @@
+III —
+74 Em Saucon View Go fn Tema Hep © > rama releane-049-9-104-container 1912 o-e Beoge -
+o— ~ Onemvetane © hameted st ena XM trail Copan | emaloopa pan | Simo i
+vem OR CQ emn> sammy
+oe Key P
+ane xa clon nome (a,
+P Se Te Z
+aid ae ‘iportcapturedsttranafernesponse() {
+. a Af (Uetestattranfercatre) troy no tort befalt Vin 7 traefer response cpr et Sn Fc St et
+= conmamene! Casts Soames 3s
+re 1 ome :
+@ sence < ftref = unt .createobectun (blob);
+: as ‘dowland = "noun-vesr}-trante.atiart;
+meccoomam. 5 sdoalon
+Sanaa) a; ‘SetTimeout(() => URL.revokeobjectuRL (a.href), 30000);
+SF wmmows- OM. ise return { bytes: latest2tTransfercepture.buffer.bytetength, parts: lateststtransfercapture.perts. length, E
+| amen o ote “ha utorand mitpart respnse saved ate sremlaapretiieg) ely sn pacts capa fle ye ge Je
+420 bh
+Pa Setectoceurrance(lé)( return selection slectidenttyuld, “ws Js
+ean, Py Glassslecteng {section cass
+Se oadscene{sceneoata) i
+—ocecmey ama ‘const info = scene.load(scenepata);
+| ceme-coginetrem 425, ‘const meshes = (scenedata.seshes || U eager pel ret boro ac Lal
+cee) telecionrepstereses(wsbes)}camantylesantersverts = "o's renderer.start(} clout Aon = fang
+camp | Feturn (cela, redrercemtryEcut renerr gemeyut
+orecom an fessingldny(ery) {tan sence
+5 meme ji mtols P= ‘async importrile(file) (
+panera Const tequird «ait wing. mcglation rete H4)3 .
+ccoed = it (ecesreddetectan. forse Ime") tro nou ror epee 37; detect acquire. tet erm Pt |
+jaa | tr hse tte, sere aes
+1S nemes tenderer js pad
+Poe, ree ere ee
+a ‘this. showdt (window. Mexushult ipart .assenblesytenanges latest ItTrensfercapture.parts), “Default \clemr trensfer")s.
+e—— = eae
+a ‘async shoat(buffer, Fileiane) {
+pet bh "tt [lenttnn) thrent nae Grver(*The 3T engine bes tat ctartad”);

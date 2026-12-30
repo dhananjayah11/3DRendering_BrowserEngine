@@ -1,0 +1,33 @@
+_—EEaaaas © > pet A090 ei o-e Boome - «
+o~ > Shmaveene © hameniend ef Memald Ohya e emalddhgen OC shpen yegs X | masa
+Q VERBS 8 tom
+
+sam const assert = requlre(‘nodeiassert/strict") eT
+wee 2 glebal.aindow = (3 : =
+z i Payee *s origin: "Netps://exmple. test’
+POS 2 Beal pte geen mam e's »
+> ste 3 | (names "hetpsi//exomple.test/apl/eode Pcket=SECRT' ),
+Pome © (name: “https: //exaple.test/assets/app.js° },
+ee 2 | (name: “https: //other.test/Filas/part.jestragunt )
+B  scamans 2 1h
+FS 9 require(’../extension/nenis-discovery.js");
+pasereeees! 30 _require(’../ertension/nonis-acquisition. je");
+Some 31 (async () => (
+© cagotont 12 |" const result = await windov.NomDtscovery.discover()s
+decoderadepterer. 13_—_assert(resultscandidates.sona(e => xeld => ‘usersfile))3
+© ncsontins 44 | assert(result-cbservednesources. same => xpath == */eph/esdl"))s
+ous 35. |_assert(1350n.stringfy(result) includes SECRET");
+36 const Jt = window Wenmahcquisttion.detectformat‘sumple.jt, new uintoray((25231))4
+SP AmomTECMINEOA. 7 sertaequl(Jt-formt, "Ds
+S mmupaomanow— 4g const. step = window NomsAcqulsition.detectFormat(‘semple.stp', 1 Textencoter() encode ‘150-10903-215')):
+% msonemstmo. 19 assert.equal(step. format, “step')s
+= sroccoomnon. | 20 console. log("honus discovery/format Fixture: PASS");
+oa 21 ))Qucateh(e => { console.crror(e)s process.exitcade = 45 ))s
+$ 2
+> setendon
+|> ence
+| sents
+|e om I
+decoders
+© amend
+| mesg

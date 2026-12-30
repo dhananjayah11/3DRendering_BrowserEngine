@@ -1,0 +1,43 @@
+s
+pa = T 7
+a= ~ [heats | ONmeatnd— @ cpu x
+Y nemmrelease-249:2104-cont. § & CQ ‘core > crates > nexus-app > © Cargo.tom! ae
+a —
+Q vee 2 name = “nexus-app" i
+| lice 3 version = “e,1.0"
+a 4 edition = "2021"
+Ke 3 Mcense = “arr
+P eo nan 6 “escription = “werus Engine: a window that opens tasy Plan with the engine bullt into Sts paget g
+© bute 7
+8 8 [{bin}]
+9 name = “nexus-engine”
+Ne 10 path = “sre/main.rs* f
+ve a 7
+Onn 12 (dependencies)
+© Cargotom! B os
+“ =
+cao 1 wy = "0.50"
+vee &
+Oman 7 ee _——|
+ems 18 serde_json = "1" . . .
+3S pagejs 19 wasm-bindgen-cli-support = “=0.2.131" Se ;
+© performances |
+© renderers
+35 viewers |
+© Cangostomt
+Y neaejt
+Y examples
+© dumps
+ae
+© compresses
+ens 4
+© packets
+Opis
+© readers
+© sconess
+(© shapers
+» toss
+ry © decoders
+> Outing
+Briton Pere
+* @oho

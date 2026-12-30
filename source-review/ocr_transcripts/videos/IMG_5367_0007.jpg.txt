@@ -1,0 +1,42 @@
+IIIf Ee
+id
+3 Fle Eat Selection View Go Run Terminal Help © > | nenus-release-049-t-104-container.1912 ave _ 8
+C= ~ © Nous testhamess © hamesshim! a Mermsid Diagram ll Mermaid Diagram @ shopers renderers 1 pages X
+Q vem-%& CS Sy? mn eee a Pee, VNU Ay UvcumNRennNNNA/ 11 Agait ARO MunULMNINAN Agaily J Cues | Lenin selmeey 4 I
+vcore 3 | const isText = type => /Json|text\/plain/i-test(type || “")3 ‘
+Veun 36 | // Everything the page asks for counts as network, except its regular look for messages.
+yp $ = 37 | const hasTickets = body => /(\.[%2e)jt/i.test(body |] “")s
+= = if (engine 1t toot }) I (Meiitscetion cok nreesonj wrest test(url)) returns
+39 ur] af
+> Oumn 40 engine.requested(from, performance.now(), forFiles);
+© builds a showTimes(); t
+& © Cargotom! a2 hb
+V anueeianall 43 const send = XMLHttpRequest. prototype. send; i _ =
+vex 4a MMLHttpRequest..prototype.send = function (...args) { § =
+oan as ‘const from = performance.now(); 1 =
+46 this. addeventListener(“loadend", () => { =
+‘© Cargotom! “a7 | try { =
+Y nemus-engine 48 if (low(this.responseuRL)) retubn; =
+vse 49 | | et body = nulls g—-
+e apace so Af (this.responsetype === “json") body = JSON.stringify(this.response) ; SS
+© hes sa else if ((Ithis.responsetype || this.responsetype === “text") && isText(this.getResponseteader(“content-type"))) body = as
+s2 requested(this.responseuRL, from, hasTickets(body)); =
+33 received(body); | =
+os } catch (error) { failed(error); } =
+renderers 5 Yo { once: true })5 a
+3S ewerjs 56 return send.apply(this, args); ———
+© Cargotom) 7 3 —
+vate mo |e pageFetch = window.fetch; —
+v, ed window.fetch = function (...args) { 7
+omer es const from = performance.now(), answer = pageFetch.apply(this, args)s
+© néumpss a ‘annie, then(aaync rt => { =
+baad 62 const body = own(r.url) && isText(r.headers.get(*content-type”)) ? await r.clone().text() + nulls ==
+© compress.ss oe requested(r.url, from, hasTickets(body));
+pps Pe o> 0)
+6 ))-catch(() = (3
+saa 6 return answers
+Omi be h es
+Oxon ao J/ ---- The Default Viewer: when it draws, and its camera. Its calls are passed on unchanged.
+© stapes es let defaultviewersince = ©, defaultviewerClears = false, projection = null, view = null;
+» sess n const cameras = new WeakSet(); . prenece leva ap -7n er r
+aa Y cost 7h | Const Cameras © Ke EONS

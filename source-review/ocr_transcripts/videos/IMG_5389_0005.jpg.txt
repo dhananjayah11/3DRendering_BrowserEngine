@@ -1,0 +1,39 @@
+| 0 seein ew Gon Wel tp |e tokens SMS
+o~ 7 © Nenuwethamess © hamesuhint emai Diagram a Mead Dagum —@ a Come x I
+a ome
+=... = ao
+Q vere 47 _ fn chldren_are_ noun without another request() {
+vom St asbert eq (aap. hen #1108(), (hey("pston*)})5
+BH — nemmtnontntge «52s Be vishble(Afproduct(engine"}], true)s
+Rmntnnn S| sate hte en) emp
+= =
+2
+© Cogatomt se) det aut map = cars
+mem eto 52 assert (aap Leara(bresponse(Q{Line(Aproduct(“piston"), tprouct("bady"), “Piston”, “relster"))))3
+vo assert (under (aut map, product(“engine") fs, empty()}3
+oa 61 | mp. set_visible(Afproduct(engine")], false);
+Bess: 62 assert (map.hidden_Files().is_eapty(), “te old assesbly no longer controls St);
+em ease Mbteatgrosct dy), alse,
+64 | assert_eal(mphidden Files(), (hey(“body"), key(“ptston")])5
+© Cagatoat a)
+none etine 6
+= 7 attest]
+ous ‘68 fn consumed port_stays_in_the product_and_jolns_the operation() {
+@ © |” Yet aut map = car(s
+— 7 et used = process("used")s I
+— 71 | Let mut saved = save(A{change(torocess ("opt"), “Wfgaconsumed paterial", “addedTonelation”, &used)});
+v= 72 saved{"Servicebata") = response(&{Line(Qused, ‘Sprocess("opi"), “Piston”, “rPisten")]){“serviceDsta”].clone()s
+ome 72 mapaleara(tsaved);
+© congotont 74 assert eal (under(daut map, process(“opt")), [key("piston")], “the file 1s found through the shared revision”);
+om 75 assert_eql(under(Reut map, product(“engine")), [key("plston")])3
+Es 7% assert! (aap. Lnes_of (key("piston"))-1en(), 2)3
+psd ”
+pons visible(&{process(“opt")], False);
+Lo J | Seerkslcomprhtdon len), (Wyte), “the profit ne felon th operation's ey) }
+0 nec esoon
+pecs || ie ee
+> taatengonges ——«2_—=—smaprdnarn(Asave( chnge(Gorocess(“pi"), "Wfgeconsimed material", “reovedrrntelation, tine),
+2 ‘Change process(“opa"), "Mfgoconsumed material", “adéedTotelation", used))))3,
+— 24 assert (under (Raut map, process(“opt”))-15_enpty()3
+sre 85 aasert eq (under(deut map, process("op2")), (key("plston")))5 .
+ decoderstapare maw dgarn(Asove(A change(Eprocess(“op2"), “Wfgeconsuned_saterial”, “renovedrrostelation”, Gused)}))3

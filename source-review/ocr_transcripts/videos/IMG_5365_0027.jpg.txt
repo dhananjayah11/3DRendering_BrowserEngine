@@ -1,0 +1,54 @@
+bes! | INNS = sxevetmmeayyg—— "> OpElone(String, Vecestring>)> { :
+pp = ‘ tents. iter() find_map(|t] ‘ames. by_name.get(t).map(|uids| (t.clone(), uids.clone()))) ¥
+ae
+r 206 144 Ye page's report: which object it shows and every “=
+eye icon on screen. -
+
+: a pub fo page report (Amit self, report: value) -> VeccDo> { .
+toml 208 ‘Jet mut out = vec: :new(); :
+ontracts = ‘Jet page = report ["page"].as_str().unwrap_or_default().to_ouned()s
+
+ma a 4
+
+— Page; the structure learned so far useful.
+
+sah 22 self.map.show_all(); — ie
+
+23 self.batch.clear(); z
+ngine 24 ‘self.open_lines.clear();
+
+21s self.selected.clear();
+2 zs self.selected_annotations.clear(); L
+
+aw self.characteristic_eyes.clear(); os
+is 28 ‘self..characteristic_eyes_used = false;
+
+29 self.eye_seen.clear();
+
+228 sul¢.cliad Ciiseth}
+= am ‘self.half_open.clear();
+a 2 self.dismissed = false;
+tom 23 | out. push(Do: :Draw); Be
+
+24 } 2
+es 2s self-page = Some(page);
+
+26 self.eyes = report[“eyes"].as_array().into_iter().flatten().map(le| Eye { , A
+a 27 wid: e["u"].as_str().map(str::to_ommed), texts: texts(Qe["t"]), :
+
+228 table: e["b"].as_u64().unwrap_or(@), icon: e["i"].as_str().unwrap_or_default().to_owned(),
+med 229 | P)-collect(); is
+
+230 for eye in &self.eyes { E
+tes 2a | | det Some(uid) = eye.uid.as_ref().filter(|ul self.characteristics.values() .any(|c] c.is(u))) else { continue b i
+; 232 | let open = eye.icon I= “indicatorHidden"; X
+= 233 if self.characteristic_eyes.insert(uid.clone(), open) .unwrap_or(false) == open { continue; } ‘
+
+26 self .characteristic_eyes_used = true;
+z 235 ‘out .push(002 Draw); q
+5 236 }
+
+237 out extend (self, sync_eyes());
+less 238 out
+
+239 }

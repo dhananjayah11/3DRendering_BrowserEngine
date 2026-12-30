@@ -1,0 +1,38 @@
+e
+%@ Fle Edt Selection View Go Run Terminal Help © > | nenus-release-049+-104-container 1912 Ie 80
+oOo ~ © Nem testhamess © hamesshem! al Mermaid Diagram al Mermaid Diagram O stepes — renderers ts X
+vem.B& CO ‘core > crates > nexus-engine > sre > @ lib.rs 7
+Q ve ae Seen
+=
+Ricmeea 202 pub fn missing(Qaut self, key: &str) -» string { = =
+&  eumnepp 103 . 1 self .busy.renove(key)3 =>
+ver 10a self.agent.file_aissing(key); 7 =
+> © mann 105 | | self.carry_out(vee!(]) =
+B OC buts P= eee =
+bal we | | 111 Shows one 37 file by itself, without any structure from a server. Used by the file viewer. -;
+= 109 Pub fn open(Qaut self, bytes: A[us]) -> Resultestring, 3sError> (
+— ne | const KEY: &str = “local”;
+Ons am | Jet model = nenus_jt::decode with threads(bytes, 1).map_err(e| ‘IsError: inew(Se.to_string()))2s a
+© Conpasont uz | self.renderer.upload(KeY, aodel).map_err(|e| 3strrors ineu(e))?;
+¥ mamo-engine 13 let mut at = (0.0; 16};
+. 14 for 4 in [0, 5, 20, 15] { at{i] = 1.0; }
+— 15 | | // Emptied first, so that the camera starts again for the new file.
+LJ 16 self.renderer.show(vec!{], Hashset: :new(), Hashset: :new()); = ’
+107 | let Listed = model.annotations.iter().map(|a] a.id.clone()) «collect()3 =
+35 pages 118 | $eilf.renderer.show(vec! {Placed { file: KEY.into(), place: , at, hidden: false, highlighted: false DL, Mashset::neu(), Listed);
+(performance.ss let parts, triangles) = self .renderer.counts();
+= i | cacao “version”: model.version, "parts": parts, “triangles: triangles, “annotations": self.renderer.note_count(), “waraings": axe
+JS viewerjs ae
+fo = pub fn resize(Qaut self, width: 132, height: 132) { self.renderer.resize(uidth, height); }
+~ examples
+© dumps as M1 “eye” is one entry of a report.
+Jae 127 pub fn eye clicked(&aut self, eye: &str, now: £64) -> string {
+128 self.performance.eye_clicked(now);
+er 129 Jet d = self.agent.eye_clicked(&serde_json: from str(eye) .unwrap_or_default());
+Sa 130 self.carry_out(d)
+— 131 i
+e fr clicks_over(aaut self) -> String { let d = self.agent.clicks_over()} self.carry_out(4) )
+saan Aa bers fn other_click(@mut self, now: 64) { Self.performance.other_click(now); }
+© sconess 136 pub fn touched (dat self, now: £64) { sel¥.performance.touched(now); )
+POT, 135 pub fn default _viewer_received(&nut self, now: £64) { Self, performance. default_viewer_received(aoy); }
+53 136 /// Thwe spent on rendering, in milliseconds.

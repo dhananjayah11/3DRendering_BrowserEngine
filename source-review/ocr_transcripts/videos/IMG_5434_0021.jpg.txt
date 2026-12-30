@@ -1,0 +1,38 @@
+Qe Gah Selection View Go Run Terminal Help © > ema release-049-1-104-comnsiner 1912 o-e BWoode-a
+o= ~  OMemettaess © hameehinl —  aemendrays Xe MamuldDagrem Mermaid logum —@ supass dence o
+Q vem BSCo Oe eee? Cae) Diemen > Perret
+ven se
+os Oe ORD, mins earisoanryy ooseoenter roe
+S mrwamesuma, 05 | | 1 Saves alrandy on the tu, by tr palvion say! repediad por Sac one copy, and
+< 196 | | 17 sading files des not upload the euler ones opin
+Sp Smmmeeme, i || den aemor
+a soa | fimction oplond(ent) {
+B { coment 2 const vao = gl.createvertexarray(), buffers = ()5
+| ene io | || Gans FLL1 = (Caretta) © { cnet bis gloreattuter()s buffers. phys glladutfer(tarpt, bjs libfed stat
+— uaa el. bindvertexseray(va0)3
+me FC ey a nt
+( memwenginetom Tt ivertennttriteelnter (ho, 3, ELLAOKT, false, @ 0);
+Mt memevengine-wod as, Af (wesh.normals) ( .
+amvepuaall|) ie gh rn, eh erm)
+Kean | iy eablevertonttritrray 3)
+te {Bivertentiriivoiter(, 3) LAFONT, false, 8, 0)
+a Pall =
+BS 4 (wesh.indices) #411(g1.£LOVENT AR SUFFER, wesh.indtces)s
+risers return { vao, buffers }3
+[o ccaaguage pd } setpeshes(meshes) {
+|= Fonction (tes
+ye Const tape = now Pap}
+i tpllosedneshes ~ meshes.map( (mesh, 1) => (
+t= = seater’ vapegrt{ecsh-positons) || sape.get(ses.gostins) || wlea(eshs
+— = iptsset(eeh.pontlons,shae)s
+' = ™ eshaortranfore || oehtranfor [foc Fostaaray (0,00,020,080040,0000108 |
+a od Come elas cering(acsh-ld 7 1), identity: mesh Sdeney 72 nll sourcetayt nch.courcsty 2 sly Want — a
+S moses coed De Af (Ukept.has(positions)) (
+ses = ‘for (const [posttions, shape] of shapes) Af (I
+ae “Snipes butfers.forcach(s => glcletnuffer())s
+2 ecorery seas pot —
+rr
+engine test. 166 shapes = kept
+arenes So ||| ghebindvrtecrray(odl)s
+| meshten ce 18 resetviend)s
+— #@=€=@ ltl

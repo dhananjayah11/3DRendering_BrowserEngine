@@ -1,0 +1,35 @@
+«
+14% te Sete ee hn et ee |) aC Cord gwocce - ;
+o~ > Senet © heel meatus X emg eugene” Slama
+Yemm@ CQ eenson > nem mutiparje > -
+Qi veer 1 Ost
+“s 2 ein, nent mde, start = 0) (
+P snares 2 ||)
+Swmoonscno. | Petar -ts
+Pvc s |>
+a fe 17 | Paxction bemderytreacartnttype(contnt rye) {
+’ Ce) s || cer cen - mttreenetcan ee
+Fs 5 : PA WMC
+| same acmeye 20 | Af (Inst) throw me Eror(“mlCiprt Fonda Sot tend Sete yy
+mr | reer etait Hf mca rs
+ecmmamaisa) 2
+lo meeniectent 2
+8 24 | fonction parseareayouter, contentType) {
+i 25 | S€ ((arrayeuffer instanceof arraypuffer)) {
+mmemreereem a6 threw nen Typeeror(“bepectad a heayautfr response bay")
+ismmepence ry
+Steet Sout tat - tate
+5 29 | | const bytes = nox ulneseray array ters,
+eames) a | | cnet cits eneerreaseacvary
+ae 2 const parts = (5,
+|s mememcecions 3g Net case = 8
+[oa >
+— = 3s | sie (trey ¢
+= < > const mrkertt = findbytes(iytes, marry carsr)s
+2 x 1F (mrkernt <0) breaks,
+— = let bodyatart  markarat + marker. 2engths
+ry
+~ pacers ] closing WOME boundary.
+* a {F (ypaefbomatar] = 4 0 tysftopsart« 2] = 2) bests
+pT, a 1 (otesfbodystart) — 18 Wh bytes[todyatat + 1] —= 28) badystart = 23
+Pepe TO “a

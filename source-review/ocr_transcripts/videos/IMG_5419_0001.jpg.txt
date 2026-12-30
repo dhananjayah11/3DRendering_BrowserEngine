@@ -1,0 +1,34 @@
+Ee
+74 rm tae sencton View Go Ran Temp © > nur 0489-04 contin 9 Ove @ooae - .
+a = Snmnetiames —O hametenl 1 marth X em Supam— mage en mndee
+
+vem BGC te > 5 mutipariencs >.
+boy 2 qlobal.window = ())
+= 3 Feqire(* fxttelen/ nme meg.)
+> So 3 comat boidary « Sna-tnt bundy
+em ‘ eet :
+Pome 7 | jakiteuntarr content type: appeationoctet-stresn\rcontent-tange bytes ©-2/0\A ate"
+B pen 2 ee tmuntery \rincontant-typer epplication/octet-stresa\r\ncontent anges bytes 2-5/6\-\A\rW' ,
+pean 12 *=~$(boundary)--\e\n"
+JF Cargoock 22 ).Join(™");
+~ decoder-adapteree. 14 now TextEncoder() encode (body) buffer,
+Pp 15 | "atipre/oyeerngey bounty (ear)
+ray
+— 17 assert .equal(result.parts. length, 2);
+2 CRNA 18 assert .equal (result .parts(0).contentRange, “bytes 0-2/6");
+‘* aeueemanon— 29 assert.equal(new Tonpecnter( desea eset gareaiipsnOt sane")
+@nasemmareaa.  m caertisnalfens Taroesaer ascenvont peat een, or
+‘© ToEcODm-AOA. = 21 console. log("Nexus multipart parser fixture: PASS");
+yess FA wet assembled = window.Mexustult .assemb lesytenanges( {
+2 mm 3 canerennges “byes bafes yee! nw ference) Sce(00") Js
+> enon 25 | _{ contentrange: “bytes 0-2/6", bytes: iow TextEncoder().encode(*ARC*)
+a 2%
+|? fence 27 assert .equal(new fegirnienpldimirre- segs “ARCORF")) q ° nal Atecoate 3
+5 mtotestcfs (28 assert. throws(() => window. Mexustult soem rar (contentRenge: "bytes @-2/6", Texténcoder() .oncode("e™)} I).
+[come 29 console, log("Hexus byte-range reconstruction:
+|paenteamy ™
+—a
+| enginnsests
+° ton
+mits)
+|S pu sompiek

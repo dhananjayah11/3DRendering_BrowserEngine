@@ -1,0 +1,40 @@
+s
+Fie Et Selection View Go Run Terminal Help © > | nenus-reease-0.49:t-104-container_1912 ee) Boome —-
+—————— —
+J) Seton ~~ @ Neus testhamess © hamesshtm! fd Mermaid Diagram ad! Mermaid Diagram Charen Crendaere papa x
+vee.8&C OQ Core > crates > nexus-engine > sre > 18 pagejs >. —
+oS 298 for (const list of [files, arrived]) ( =
+; Ress 299 const at = List. Findrndex< f => Fikey men key); =a
+cae 300 if (at > 0) List.unshift(...list.splice(at, 1))) =
+tian es = 3 Ee
+© tates 303 downloadext(); |
+j © Cagosoet 308 showing = todo. shown; ——
+~pmveommcs 385 _/_edgesbutton.style.display « todo.shown ? “+ “none; —
+os 306 12errstvle.display « todo.show || todo.disaissed ? *block* : “none”; S—
+32 Uayer,style.vistbility = todo.shawm ? “visible” + “hddens ——
+Sas 3a argsratthild.style.display = todo.shown || todo.disaissed ? ** + “none"; =a
+© Cargotomt 309 paceroaee ye tisplay = wade = "both AX (todo.shaw | todotantased) 3 * + “ones ;
+© aemss-engine 310 Passtouse(); I =: !
+¥ se 31 1 Cocos ah Satellites = 2 “ie: “ele, Sad trang. tecalatrag) tanger) + 5 j
+0 aguas 312 if (todo.shown && todo. annotations) sori {tod amotio) Par”) z ;
+313 if (todo. loading) words. push("loading ${todo. loading)" ); —
+2 314 if (todo.unreadable) words .push(” ${todo.unreadable} cannot be read*); <= :
+31s bon tarecortet «cea este s7Ma 25 the Default Vier” [vhs 48 the Monm vie", «toda jla(* «-)
+© performances 316 Ditton-textcontent = todo.dismissed ? “sultch to exis” : “switch to Default Views; Z
+[© sendenerss 317 window. Ipe?.posthessage(Sou.stringify({ status: todo.disalssed ? “Default Vieer™ + words. join(*, *) }))5 =
+|S sieweris if (todo.probles) failed(new Error(todo.problea)); -
+oapes m | i (foge-nams) {Af (engine.follows()) afteroefaultviewer(tode.rowe); else selecthons(todo.rows); } =
+~ zt 320 if (todo.paint) paint();
+a}
+~ examples 322
+© jRumpss 323 const last = { x: @, y: @, moved: @, Bein hb
+- const deaf = event => event. stopPropagation(); =
+oom = Petia oR Aton i ms) Petiepetantnann . on a
+rege BOREIER's 0) > ectipesiase
+bts a cae addcvantListaner(*contectasar, evest > event .preventDefault())s
+© packetas id canvas. addeventListener(*pointerdown", event => { =
+© pais = ‘canvas .setPointerCopture(event .pointerid);
+Omtan = Sbject.assign(last, { xi event.clientx, yi event.clienty, moved: 0, button: event.button })s =
+°
+Some mY ee
+Y tos 333 4f (last.button < @) return;

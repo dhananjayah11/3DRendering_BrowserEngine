@@ -1,0 +1,35 @@
+. —
+me sect el © > (etic ore
+o= ~ Sree Sea (cama ope © putas
+
+VOB] CO cow rcme dneurp rae> © peter .
+Qa aa 22 impl itse» {
+vom 2 ‘WLinline) ——eaee
+, Mfr wordnet, 44 usize) «> uaa (
+8 Tet ated 4) q
+Ss = 7 ‘match self bsget(at.cat + 4)
+o—— 2 Seto Te ae, sUAls sale ala} 1 sebforde te ( ws2ssfrom te bytes(e) ) else (
+S| == | earns stants (atin ,
+= a patron reece) api: i
+2
+— a=) \
+aris x)
+prec S| ear at oy 2
+» mw) >
+cae 2 ia 6 rtuna )
+om = oe (attra aardy) 32) | wesetrnsntaedh +3)
+(© Capoten » let v= (pair << (self.n & 31)) > (64 - 1m);
+~emmtnenteiges selfsn goin as uses,
+vom 2 |} va'or 1
+Omen =
+24 | fa dest self, wa -> necieas (
+se need(n <= 63, “Bad packet field uidth*)?,
+oan = | | ifn toa (retrn exeetfaacehiseog)s )
+Outs y let high = 1641s from(self.uaa(n - 32));
+© capetent 28 || Chih <e 32) Heat sfron(ealfuna(a2)))
+= 2 | Iu cant any 1 2) > sect (
+oS 2 Beh nee} eee (vee (4-0) 8D)
+ommn we | Ia ntatectt sey > 08 (
+© cagosons ro et (aut v, wut m) = (tet, 0))
+Sa - frre sas rrmcettaaty) eo
+em | | |

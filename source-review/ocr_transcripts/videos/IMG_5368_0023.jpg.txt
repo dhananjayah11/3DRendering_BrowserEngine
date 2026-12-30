@@ -1,0 +1,40 @@
+= View Go Run Terminal Help © > | rveus-release-049-j-104-container 1912 ___—F= eae eo —
+Explorer - —_—<—$— nr ad
+© Neus testhamess © hamesshtm! tt Mermaid Diagram ad) Mermaid Diagram | O sapers © reds pag X
+vom. 8 &C OQ ‘core > crates > nenus-engine > sre > 48 pagejs >... 7
+¥ coe = function sroummty { ’
+v const { key, buffer } = arrived. shift(); sant) —
+—a = ||| Seem : 7
+try he), ac enh aaen Seco neu Untaheray(buffer))s } catch (aren) act(engine ——, =e
+vec 198 | a¢ }-undecodable(key, String(error.sessage ({ err 7
+out 199 | ** (aashes) act(engine.decoded(key, meshes)); rey | a
+Oban 200 | } 4 ——
+‘© Cargotom! 201
+Y nesus-contracts 202 // ---~ Files. The browser adds the user's own sign-in, a
+we 202 | asyne function dounload(file) { =
+dounloadings+; ==
+enn 205 const from = performance.now(); —
+© Cargotom! 206 try { =
+Y nems-engine 207 | const response = await PageFetch.cpll (window, URL(file.url, document.baseunt), credentials: =
+va 208 if (Iresponse.ok) throw new Error(“the server answenes S{remponse.statuny")p ‘ =a =
+209 const buffer = await response.arraysutfer(’);
+ms 218 Poyrrscesignd <1 from, true);
+21 if (String, fromcharcode(...new Vintsarray(buffer, @, Math.min(a, buffer .bytetength))).startswith(“Version “)) throw
+212 arrived[file.wanted ? “unshift” : “push"]({ key: file.key, buffer }); m a —~ee
+© performances 213 decodetiext ();
+(© renderers 2 } catch (error) {
+3S viewerjs 215 1/ The address is left out because it carries a ticket. — |
+Copal = failed(new Salen fervor masege)))s =
+2 act (engine.missing(file.| ——
+Morr 218 } finally { downloading--; downloadiext(); }
+ane 219 :
+Optus 220 hctondomtentt) (ie omloating <5 flee) én tents
+‘se 221
+© compresses 222 ff ---- Picture, over the Default Viewer. —— z
+const layer = docupent.createtlenent(“div"), canvas = document.createElenent(“canvas"), bar « docunent.createElenent ("dive");
+cee PA | text = document.createtlenent("span"), times = document.createElenent("div"), button « docunent .createElenent (“butten");
+© naaw 225 ayer.Ad » “nenus-engine”;
+© pmiss 226 1 The picture lies between the canvas of the Default Viewer (1) and its view cube (100). =
+© seaderss 2, Sbject-assign(layer.style, ( position: “absolute”, inset: “e", zindex: "30", display: “none”, pointereventa: vane" }); =
+© scones 728 ehoct-assigoicamas. style, { position: “absolute”, inset: "0", width: "200K", height: “100K”, touchhetione “none, paintertvents: “auto” })s
+© shopess 229 = Object.assign(bar.style, { position: “absolute”, right: "6px", bottom: "6px", zIndex: “1a.". tien ee ee 2 banter

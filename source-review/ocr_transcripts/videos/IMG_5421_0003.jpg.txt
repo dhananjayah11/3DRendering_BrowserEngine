@@ -1,0 +1,33 @@
+Ee
+9 Fle Gam Section View Go fun Termin! Help © > | neuen 045 104-tin 12 ove socae - ¢
+5 ~ O Mewstesthamen © hamesshint A evga Xe MarldOugram sd Merman span ener
+> | Se ee
+WE, 1 the extension Fe to z
+“s : ‘es and 48 somples to this computer only, stop with ctrl. =
+y lence 1c whwnect wit : : a i
+¥ doce 5 rPrefixes.add( ‘http: //ocathost000/")
+> eee, Ronen
+2° 7 Most “Open http://localhost :s000/tests/harness html”
+en
+SmseneMstMO. 5 e (struc) (
+© OLCOOEROA. 10a = Sserver.cetcontextasyne()
+ serwmmesvou 11 Le (ot hat t(0)
+Gmoows-neno. «12-—«esponse = Suait. Result Response
+x 23 He = [10.Path]::6etrullPath((2oin-Path $root $wait.Result equest.Url.tocalPath.Telastart(‘/)))
+> emerson 44 ype = Stypes{[10.Path) ::oetextenston($File))
+~o 35 "(Stype -and Sfile.startsiith(“Sroot\") -and (Test-Path -LiteralPath $file -Pathnype Leat)) {
+> serene 36 Sbytes = [10.File]::Readalloytes($File)
+poms 1 Srecpinceteaers at ‘cace-control“o-store)
+a 19 Sresponse.outputstreaa.srite(Sbytes, ©, Sbytes.tength)
+demtwsenth bo lae { Sresponse.statuscode = 404 )
+sea 21 esponse.close()
+engines 2
+© ress By { Sserver.stop()
++ mechiets
++ mints
+F poisons
+AOE
+—"
+io
+s
+HOWTOs

@@ -1,0 +1,1 @@
+# Nexus 0.4.9 — JT 10.4 container compatibility\n\nAdds JT 10.4 container-header acceptance to the Rust `nexus-jt` crate while retaining JT 10.5 support. This is not a geometry decoder or renderer. See `docs/JT-10.4-FIRST-PROFILE.md`.\n

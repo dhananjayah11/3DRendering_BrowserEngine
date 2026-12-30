@@ -1,0 +1,41 @@
+@
+%@ File Edt Selection View Go Run Terminal Help © > | nenus-release-049,t-104-container.1912 G@-~e@ eog
+oOo ~~ @ Newser herness © hamesshtm! all Mermaid Diagram all Mermatd Diagram stapes — renderers 18 pages X
+Vem. 83 CQ core >crates >nenus-engine > sre > J pagel >.
+ie Se) RR aE toe me ty Vc Gin tem Unaque ay wenemannsncmimas i agin — sanerecnmssea agains 5 cones | sauerw casey § py
+Qian 35 | const Lstext = type => /Json|Atext\/plain/i.test (type I] "")s
+Y crates 36 | // Everything the page asks for counts as network, except its regular look for messages. 5 | 3
+> Va 37 | const hasTickets = body => /(\.[K2e)jt/i.test(body || “*)s |
+wan 38 const requested = (url, from, forfiles) => { ie |
+> < 39 |_| Af (lengine || lown(url) || /notification| collaboration|unread/i.test(url)) returns
+— ory | engine.requested(from, performance.now(), forFiles); i -
+re) © butass a showTimes()3 =
+© Cargotom! a | b ——
+Y nems-contracts 43 const send = xMLHttpRequest..prototype. sends =——
+ey 44 | swsttprequest.prototype.send = function (...args) { —
+— 45 | | const from = performance.now(); =
+‘ 46 ‘this.addeventListener(*loadend", () => { —
+bes a7 | | try —
+ nexus-engine a | if (lown(this.nesponseuRL)) retubn; —=s
+vo 49 | let body = nulls ) a
+agents 8 if (this.responsetype === “json™) body = 3SON.stringify(this.response) 5 Ez
+®ns 1 | else if ((Ithis.responsetype || this.responsetype == “text") && isText(this.getResponsetteader(“content-type"))) bady = this.responsetext; a
+52 requested(this.responseuRL, from, hasTickets(body)); =e
+3 received (body); a
+an |} catch (error) { failed(error)s } Ee
+renderecss 55 Ys (once: true })5 aE
+25 viewers 56 return send.apply(this, args); =
+© Cargosom! 7 0 _——
+ sensZt 58 | const pageretch = window. fetch; =
+aa 59 | window.fetch = function (...args) {
+e 60 const from = performance.now(), answer = pageFetch.apply(this, args);
+— a answer .then(async r => ( s
+- oc a const body = oun(r.url) && isText(r-headers.get(*content-type")) ? avait r.clone().text() : null; : -
+© compressss oe requested(r.url, from, hasTickets(body)); —
+ems os received(body); =
+© potas 6 ))-catch(() => (})s
+Opus 6 return answer; 7
+Onstnn @ \h
+© scones pd // --=> The Default Viewer: when it draws, and its camera. Its calls are passed on unchanged. =
+© topes 7 let defaultviewersince = 0, defaultviewerClears = false, projection = null, view = null; =
+- tn an =| senate wnat eens

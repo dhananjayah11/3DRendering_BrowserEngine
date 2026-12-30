@@ -1,0 +1,5 @@
+cargo:rerun-if-changed=/Users/dhananjayahire/Downloads/Nexus-0.5.3-complete-source-review/core/crates/nexus-engine
+cargo:rerun-if-changed=/Users/dhananjayahire/Downloads/Nexus-0.5.3-complete-source-review/core/crates/nexus-jt
+cargo:rerun-if-changed=/Users/dhananjayahire/Downloads/Nexus-0.5.3-complete-source-review/core/crates/nexus-knowledge
+cargo:rerun-if-changed=/Users/dhananjayahire/Downloads/Nexus-0.5.3-complete-source-review/core/crates/nexus-network
+cargo:rerun-if-changed=build.rs

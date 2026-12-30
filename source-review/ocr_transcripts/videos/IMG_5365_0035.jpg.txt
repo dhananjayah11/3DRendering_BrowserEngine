@@ -1,0 +1,36 @@
+= Jae Lo .
+336
+ins 7 Pah Fn umeanea Mer does rt rad, so trying apn ts potttne h
+aii = | Pub fn Fille unreadable (taut self, key: Astr) ( self.Files. insert (key.to_ouned(), File: tunreadable);
+aaiili 30 pa a naga itt Ste ee nx ion ree fn agua A
+3a me Ce placings waif, hays Aste) { malt ten remmegcy
+3a2
+~ 3 fn -! z
+= pub dismissed(&self) > bool { self.dismissed } v
+engine 3s 11/ Files that belong in the picture, hidden or not. Lf
+346 pub fn draun(Gself) -> veccstring> { I
+=m 2” lee vanty 2 hr mae smells 3 7
+2 3e8 Jet ready = |k: &&string| self, ~get(*k) == Some(BFile: :Ready);
+358
+ormancess 351
+levees 352 1/1 The sane Files at each of their places. Fs
+erjs 353 Pub fn placed(@aut self) -> vecePlaced> { 7
+ond 34 Jet selected = self.map.places_under(@self.selected); a
+= || omoneeeue,
+for
+re, = } for (lace, mut at, hidden) in self.map.places(&file) { : ;
+mpss p> ae // The server measures in metres, F
+259 Jot opt efliereiaeh Sones es?
+Dress. = (file.clone(), place); 7
+a hie ett tn), A a, ta + oy an yp
+wis 262 - I ;
+263 } '
+é 266 out :
+95 25 (OY
+a5 66 uf
+files with Spen eye are still on their way, and how many cannot be read. r
+= v4 PA pagar alr mans (usize, usize) { ss
+hidden = self.hidden();
+_—) a ae cout = state| self.batch.iter().filter|k| thidden.contains(*k) && Self.Files.get(*k) == sone(Qstate)) count);
+4 (coust(Files stoading), count(Files unreadable) )
+2 te eee

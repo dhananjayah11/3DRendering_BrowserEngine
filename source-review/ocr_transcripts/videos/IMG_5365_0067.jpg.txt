@@ -1,0 +1,42 @@
+> baal ~~ @ Neustesthamess © hamesshtm! all Mermaid Diagram all Mermaid Diagram = @ shapers © @ rendeverrs © agunties
+a V nemus-release- 0493s. Pear elgg PO
+aaa tests .
+v core
+387 [test] fn characteristics_and their select_each other
+p Y crates 302 weaned Cia itespeneelageiaitt. satdeomenereeee nT tae sonal =
+Y nems-epp soa 2} } }).to_string());
+vec 595 assert_eql (d, [00: :Draw]);
+> unm $96 assert_eq! (a.annotations().len(), 3, “one without a characteristic is still an annotation of the part”);
+B Ona bead assert_eq! ((a.label(first), a.label(second)), (“PC1".to_owned(), “PC2, PC3".to_owned()))5 "
+een 599 a.rom_clicked(&json!({ “us “SR: iN: schxoDimensionchx. . >
+S \ 1+ $gammagamma-item-A" }))5
+‘meus-contracts 620 assert_eq! (a.highlighted(), [second.to_ouned()].into()); =
+vec oon a.row_clicked(&jsonl({ “t": [“ecia"] }))5 2
+ean 602 assert_eq! (a.highlighted(), [first.to_owned()].into())s
+© Cargotom! heed a.rou_clicked(&json!({ “u": product(“ring”) }));
+¥ eems-engine Sad assert_eql (a-highlighted(), [key(“ring")].into());
+= 685 let Some(Do: :SelectRows(rows)) = a.annotation_clicked(second).pop() else { panicl(“rows are selected") }; x
+je mm «(OO assert_eq! ([&rows(@][“n"], &rows(1][“n"]], [“Pc2", “Pc3"])3
+ens —' Be assert_eq! (a.highlighted(), [second.to_owned()].into()); I ,
+35 pageis 29 // The page's own eyes for characteristics decide from the first time one is used.
+(© periormancess 610 let own = Jid: &str, open] eye(&format!(“SR::N: :chxONotechx. .::{id)-item-A"), open); ot
+le aie ou ‘.page_report(Beyes(&{oun(“alphaalpha”, false), own("betabeta”, false), oun(“gammagama”, false)}))3
+rs 612 assert_eq!(a.annotations().len(), 3, “closed eyes that nobody has used hide nothing");
+e ; 613 a.page_report (Beyes(&[oun(“alphaalpha", false), own("betabeta", false), own(“gammagamma", true)]));
+Cargotoml 14 assert_eq!(a.annotations(), [second.to_owned()].into());
+vamp os ‘a.page_report (Beyes(&[own(“alphaalpha”, true)]));
+© examples 616 assert_eql (a.annotations().len(), 2, “a row that is scrolled away keeps its state");
+© j.dumpss o7 a.page_report (Beyes(&[own(“alphaalpha", false), own(“gammagamma", false)}));
+vee os assert (a.annotations().is_empty())5
+© compresses pa}
+= 621 #[test] fn emptied _graphics_card_is_filled_again() {
+© packetss 622 let mut a = loaded();
+© pmiss 623 a. page_report (Beyes(&[eye(&product(“engine"), true)]))3
+© seaderss 628 let d = a.fetch_again(|k| k = key("ring"));
+psp 025 assert. eq! (domloads(&d), [(key(“ring").a8_str(), true)])3
+- ass | mer al(adra(), (hy piston Ds
+627
+a os
+@ © decodes 629 af test) fn addresses_are_encoded_once() {
+> Crating 630 assert_eql (File_name("%Scvol%scak20b. jt"), “A b.jt")s =
+a zr 631 pesert aai(url aencode("dischec"). “"aionarhitene”\;

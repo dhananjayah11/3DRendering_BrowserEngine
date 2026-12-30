@@ -1,0 +1,34 @@
+File Edt Selection View Go Run Terminal Help © > | renus-release-049t-104-container.1912 a O-e BOode -
+] Explorer ~~ © Nenustesthamess © harnessihtm! «al Mermaid Diagram | tl Mermaid Diagram (Chipes C vende | pap x |
+vem.B&CE ‘core > crates > nexus-engine > src > 38 pages >. =
+74 _deFaultviewerworks(clears) { ba
+= 79 OEE a
+— 87 projection ag ‘engine. Follow(projection, view)) { — =
+¥ Semapp 88 ssMouse(); ==
+vec 89 Genowdne) { cancelaninationtrane(frane); frame = 03 dra); } =
+e a ——
+OC tua 2 A
+© Cangatomt =
+93 tem sree a naar” (tm TAPES card An a block of sas tytes: profection, vie and position,
+~ memss-contracts 94 MERA SIZE = 144;
+vse sc, ttfaultviewersends(gl, name, [target, a, b, start = 0, Jength]) { —=
+ens 96 rget == gl.untFORM BUFFER) { if (name === “bufferdata") engine? default_viewer_received(performance.now()); returns } = |
+© Cargotom! 7 buffer ~ gl.getParaneter(g].UNIFORM_BUFFER_BINDING); :
+Nope 5 ret cme} yma) ems) caret cme anergy
+i 108 Af (cameras.has(buffer) && b instanceof Floatazarray) { 2
+— 101 { values = bsubarray(start, length ? start + length : undefined); =
+ems 102 ection = prs) IT projection 2/4 TO fromm 0A vaste > fom + 38 alms. sicafom, fon + 38) + mals jg —
+303 ection = part(@) || projection; =
+performances 104 = part(64) || view; =
+po comahs Prototype } of [window.WebGL2Renderingcontext, ‘window WebsuRenderingcontext }.filter(soolean)) |
+© Cngneons fa aaa “bufferbata", “buffersuboata”)) { 2
+- mens 109 = t original = prototype[name];
+~ examples 110 ee ee eet
+Ohana i eee canvas 88 isbefoultviener(this.canvas)) {
+ae a 09 ree = a oa) er a} ee ee {men
+© compresses pos
+Cts & args)
+3 185 turn original. spply(this,
+© pmiss 7 slicks still
+viewer draws, “nexus” drops only the Default Viewer draw commands, so its camera and
+pepe i “default” Sables ihe eaetos os) timing: it downloads and shows nothing.

@@ -1,0 +1,32 @@
+Py
+) Fe Em Secon View Goan emi Hal © > | renee 04531042 —— Ove r
+jm > 9S SREY ect stron VSS © aye x |
+\ vem B8CQ ‘core > rates > neue t > we > @ compresss ————
+vo 2
+2
+i 2 Wee cratertreaders (fal, need, nes); 1
+va 5 const rx ouTPUT: usize = 4 ce 30;
+Shan :
+= pk ZF mmpend(outs taut veccut>, data: A{us]) -> nesc()> { E
+yO petermanens g cetacean) MOTT,“ segue eps been te hse Lne2s
+© ventencss 2 eutsentend from slice( dats);
+2 ewes 10 &()
+are |S Mewes etme, sts, ts inn > mcs { =
+—— 3 Tastee gyn SE ast) oust, “aad hnckreternce compress 37 sagunt”)y =
+© compas 2 | Teetcet ten Aen cuter, “3 seg expands eyo te ake nly
+° et from = outlen() = dist os usize;
+<2 3 | eae,
+2 | else ( for tn from.fron ton (lot x= eat{t}s ex-poange
+a we) acoy
+wo)
+packets my rT
+scenes: 5 ‘struct iuffman { count: [u16; 16], symbol: veceuis> }
+|e topes cs
+tuffman {
+= = [er oon ae) ~> self {
+© decoders S Let mut count = [0.165 16];
+© cangotond 4 for 1 in lengths { count{ as usize] += 15)
+Ynenetnontaige 2p coumt{o} = 0;
+— Pl Patriot oye nena rare
+ome a et mut symbol = veci[ouis; lengths.len())s
+oa » for (s, 1) in lengths. iter().enumerate() (

@@ -1,0 +1,24 @@
+   Compiling wasm-bindgen-shared v0.2.131
+   Compiling proc-macro2 v1.0.113
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling rustversion v1.0.23
+   Compiling bumpalo v3.20.4
+   Compiling cfg-if v1.0.5
+   Compiling nexus-jt v0.1.0 (/Users/dhananjayahire/Downloads/Nexus-0.5.3-complete-source-review/core/crates/nexus-jt)
+   Compiling nexus-contracts v0.1.0 (/Users/dhananjayahire/Downloads/Nexus-0.5.3-complete-source-review/core/crates/nexus-contracts)
+   Compiling wasm-bindgen v0.2.131
+   Compiling syn v3.0.12
+   Compiling wasm-bindgen-macro-support v0.2.131
+   Compiling wasm-bindgen-macro v0.2.131
+   Compiling nexus-engine v0.5.2 (/Users/dhananjayahire/Downloads/Nexus-0.5.3-complete-source-review/core/crates/nexus-engine)
+warning: unused dependency `nexus-jt`
+  --> crates/nexus-engine/Cargo.toml:13:1
+   |
+13 | nexus-jt = { path = "../nexus-jt" }
+   | ^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `nexus-jt`
+warning: `nexus-engine` (manifest) generated 1 warning
+    Finished `release` profile [optimized] target(s) in 4.45s

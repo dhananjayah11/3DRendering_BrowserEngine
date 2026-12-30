@@ -1,0 +1,44 @@
+Terminal Help & > nexus-release-0,4.9-jt-10.4-container_1912
+&> hamess.html at) Mermaid Diagram oi) Mermaid Diagram
+core > crates > nexus-app > @ build.rs
+
+a //\ Compiles the engine to webAssembly and packs
+
+2
+
+3 use stdrspaths:{Path, PathBuf};
+
+4 use std::process::Command;
+
+S use std::fenv, fs};
+
+6
+
+7  ¥n base6a(data: &[us]) -> String {
+
+8 const SET: &[u8; 64] = b"ABCDEFGHIJKLMNOPQRS
+
+9 data. chunks(3).flat_map(|c| {
+
+10 let n = u32::from(c[@]) << 16 | u32::fro
+11 (0..4).map(move |i| if i <= c.len() { ch
+12 }).collect()
+
+23°}
+
+14
+
+15 ‘fn main() {
+
+16 let out = PathBuf::from(env: :var_os(“OUT_DIR
+17 let crates = Path: :new(env! ("CARGO MANIFEST_
+18 for name in ["nexus-engine”, “nexus-jt", “ne
+19 println! ("cargo:rerun-if-changed=build.rs”) ;
+20
+21 let status = Command: :new(env: :var_os(“CARGC
+22 eargs(["build”, "--release", “--target",
+23 .current_dir(crates.parent() .unwrap())
+24 // Options for this computer's programs
+25 »env_remove("RUSTFLAGS”) .env_remove(“CAl
+26 »status().expect("cargo runs");
+27 assert! (status.success(), “the engine does |

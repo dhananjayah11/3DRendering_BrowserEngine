@@ -1,0 +1,33 @@
+EE SESS
+%4 Fae Eat Seecton View 60
+fen Tomine! Wp > | tana Ap Nadi o-e Gocce - ;
+o~ > Shea wttanen 9 hanes X ta open | ldcipen | depts @ maaan
+th i
+ewe ‘
+eae 5 ndary"s
+> eee ‘
+>| Gee 2 | spplication/octet-strea\r\ncontent tage: bytes 0-2/\e\n\e\n,
+(0 retcfajoon 9+ appication/octet-streas\r a rine
+es ° 2 strean\r\ncontent-Range: bytes 3-5/6\r\nteln',
+2 butt engine pet rs
+F Cagatok 2
+23 part.parse(
+Si a Sbuffer,
+Saas 35 "sender
+~ docs 7 42%
+F ancumecrmeod. 18 tenthange, “bytes 0-2/6");
+d 20 ecode(result.parts[1].bytes), "DEF);
+= ll
+© owamESOM. 7, setpart. asseableoytenanges( |
+# wmoows-oerIo. 24 bytes: now TextEncoder().encode("OEF") ),
+> setondion 25 bytes: now Textencoder() -encode(“ABC") }
+ate »
+> “Aacoer”
+res 2 ae, uy {conterknange:“bytes 0-2/6" bytes:oes Textencoder() oncode("A@"))]), Fincemplate 3 respansafssing 2 tytenls
+1 manta 29 construction: PASS");
+Fam 2
+ ecoderestis
+1 ocomnysetp
++ engi
+(© honed
+Te

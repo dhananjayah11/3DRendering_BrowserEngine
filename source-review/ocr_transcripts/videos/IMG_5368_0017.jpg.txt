@@ -1,0 +1,37 @@
+Fe at Selection View Go Run Terminal Help © > | menus-elease-0A49t-104-contine. 1912 7 1S @ 8 7
+|“ © Nensteharess © harest him! ‘i Mermaid Diagram al Mermaid Diagram @shepers — W renderes 8 page x 7
+voew.%& CO core > crates > nenus-engine > sre > 48 pagejs > . eee i
+Y core = pes efaultviewersenis(el, nae, (target, a, b, start = 0, lengthy) { ;
+v coe = at = { const from = (at - a) / 43 return from © 88 values. length ? values. » 16) = mulls Js
+—— = projection = parte) || projection; a bai sliceCfroa, from + 36) ¢ mu t=
+ie dos | | 5, me S PmrBCOO) IT vhs , =
+8 mins ws | } ——
+@ tuts 107 for (const { prototype } of [window.WebGL2Renderingcontext, ‘window MebéLRenderingcontext .f11ter(soolean): .
+© Cargotomi cae || for (const name of pital “bufferdata", “buffersubpata")) { » — 2
+v const original = prototype{name];
+Sas — 110 | | | if (loriginal) continues
+prey | Prototype[name] = function (...args) {
+© ths 112 || | Af (this.canvas Ime canvas fd tnbeFaultvisar(thts.cenves)) { —
+© Cargotom! 13 || Steamers ela Fam a) efter, ne, 9 eh em (ates i
+ nemus-engine 14 I =a
+vee 15 | | return original.apply(this, args);
+|© agentes Bt Nhe a
+2 18 // Which viewer draws. “nexus” drops only the Default viewer draw commands, So its camera and clicks still —
+119 // work. “default” leaves the engine only timing: it downloads and shows nothing. pane al
+© performances 120 ‘Const MODE_KEY = “nexusEngine.mode”, LAST_KEY = “nexusEngine.last."; —4
+© renderers aaa Const MODES = { both: “Both, nexus: “Nexus only", default: “Default Viewer only” }; —
+3S viewerjs 122 const mode = Object.hasOwn(Moves, Jocalstorage.getitem(HO0E_KEY)) ? localstorage.getrtea(HO0E_KEY) : "both"; +E
+4 123 if (mode == “nexus”) :
+— 124 for (const { prototype } of [window.WebGL2Renderingcontext, ‘eindow.bebétRenderingcontext].ilter(Boolean)) &
+—s 125 onet original © oteere esi eens) “tecraysnstanced", “drostlenntaintanced”, “drecangeloents“}) {
+© examples 126 const original = prototype[name];
+© jtsumpss 127 eee erin, ‘ v
+v prototype[name] = function (...args;
+Ona i if iiacatoonoens = teats I] lsbefaultviewer(this.canvas)) return original.apply(this, args);
+Os 130 b 2
+e 131 } o¢
+jar 132 function showrines(,
+Onis 133 const Lines = 3S0M.parse(engine.tines());
+© seaderss Mines. length) returns
+© scones om ye Menges “eoue’) Lines[o] = Lines(o}.replace(/*pefault Viewer rendering: .*? \/ /, “Default Viewer rendering: off / *)3
+© shopess 136 if (wode == “default”) {

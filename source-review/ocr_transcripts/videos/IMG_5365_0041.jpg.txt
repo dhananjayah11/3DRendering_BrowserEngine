@@ -1,0 +1,37 @@
+EEN | TE
+E37, pub fn topple shen re NexUS View and the bef, lt . Nexus shows .
+= 393 Pub fo togate viewtmit self) => vecen ‘ault Viewer. Without any open eye, all it has,
+. 394 if 'self.drawn().is_enpty() { Self dismissed = trues return vec! [001 :Draw]; )
+395 | Self.dismissed = false;
+tom! 396 if Self.batch.is empty() {
+ontracts = | | peel Pen ets Hey Filter] Self.files.get(*k) a= Some(@File: :Ready)). cloned().collect();
+= | ‘ Self.map.open_all(); ie
+tom!
+an vec! [Do: :Draw;
+we, = \ (00: :Draw)
+— = highghts amotation
+rs 40a M1 A Click on a line's row its parts, on a characteristic its le
+405 pe Ta Tov clicked(Qmut self, row: Avalue) <> veccoos { q I
+. 206 let line = Self. knoun(&row[“u"].as_str().map(str: +to_owned)) ;
+> 7 if line.is none() {
+I * 208 Jet (uid, words) = (rou[“u"].as_str().unwrap_or_default(), texts(&row["t"])); a
+409 1 Sav anltasts Syn Fn(@characteristic) > bool] -> macheetestrigg ¢ b
+ie 410 | self characteristics. iter().filter(|(_, ©)| test(c))map(| (id, _)| id.clone()) .collect()
+aml an 5 :
+412 let mut found = Find(&|c| c.is(uid));
+=4 413 if found. is empty() { found = Find(@lc] words. iter().any(|w] ¢.labels.contains(w))); }
+41a || 4 Hound. is empty() { ,
+= 25 | self.selected.clear(); be
+416 } | self.selected_annotations = found;
+pases “67 return vec! [Do::Draw];
+a8 | 3 5
+z mS Le Lines = match line { Some(1) => veci[1], None => Self.named(&texts (&row[“t"])) .map(|(_, u)I 4) .umerap_or_default() hb
+: 421 if Lines.is empty() { return veci[]; } ‘
+422 self.selected = lines;
+‘ 423 self selected_annotations.clear();
+4 426 vec! [D0: :Draw)
+425 3
+ad = picture is a click beside the parts.
+lick in the “Wone” is a .
+ve fuk fs pork Sscsadtbace self, parts Option<(&str, usize)>) -> Vecedo> {
+429° qummmmnniietiantetennnstetieninnt SOO? {

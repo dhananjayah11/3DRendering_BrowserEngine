@@ -1,0 +1,37 @@
+e a.
+70 Fie Gam Secon View Go Ran Terminal Hep © > ram eeaase-049-1-104 container $912 ove BO0Gge - g
+oO ~ Sree netiers 76 ial et hamad o ‘4 Mermaid Dugrim — © spans HOW X © vanes anu
+
+vem B BOS & wow-romd > 6 Nene how tw bull an and en *
+Qa 2 © Maman haw to tutld, ran and east
+= 16602, ompennctan
+> ee y
+oe) 18 To mate (Selopr ony)
+»
+P = m1 Mastgintelled with (rustop](otzns//runtop.rs, Tested ith rte 4.10.0 on Wada,
+Corcomg ~The btmbly target rete nee sD, Tested wth rk
+B scownme f «Mies Seto cgay cts rer on frat ble pond he ras amet wr “arn
+aoa | =
+F Cmgotock = jeri
+enc! 26 | glow, web-sys | drawing with webo2 | ‘ Pare
+het Z | wasa-bindgen, wase-bindgen-cli-support (0.2.131) connecting Rust to the page
+mount 2 | Sard jon | reading Teucanter' oes |
+vo 2 | ho, wy | the test nnd nrg) |
+Smomcnmae. 3
+# nevmonanon © Sede and Python reo nda,
+ss Te Serums: a bromar with webcL2 and webtseably (crrent age or chrom). The test ndas also needs the Mlrosoft sige tact metinn.
+#nowoonsn 2
+Snowmass pas
+umoowsoma. 3
+pees, ape ey Soma
+> tests =
+2 porte cod
+San Asian ~xecutionPolicy Bypass -File core\bulld-engine.pst
+eral mecatinralcy pes ile codig-nginepa tt —ertapce nd
+a
+1 AOE OAT ‘44 the butld makes “core\target\release\neais-engine, exe”
+© README-OA Bnd > = 7 ‘file for the wab server)
+Make “namue-engine.js" (the
+foe, ae “sie. j6 mdr “cretarget\ulne\d. 1 cata «st leck tht tb rem fe ah sre
+© mnenesead 48 The build writes the script to an “engine.js" under
+© nouns °

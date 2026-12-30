@@ -1,0 +1,34 @@
+.
+mom sh ee OS eal eS [Gena ove
+o~ > Sutetere Shien | reopen gen) Op eee x
+Q vem BBC] > 5 dincoveryrnste > =
+¥ 2
+coe 2 alebalocndon « (3
+POS : ene Se ae
+> sea 3 C name os
+Psa 6 {names Br rR er
+Omen 7 Ho
+cs ne, rT
+SOE wo catutre*« rertnaton/nnae-eculattan je}:
+beso 22 (async () => {
+© capatont 32 |"const resulE = avait udndow.nemssotscovery.dtscover()s
+~ decorate. 13st (result-candidatessone(x => Hold > “user-fite?))3
+bpm S| Stewecioemstrngliyrenttyinciae(sccartys ees
+3 ,
+Shscc! 16 const jt = window.Mexusacquisition.detectrormat(‘sample.jt*, new uintaarray([2,2,3]));.
+Samm 17 assert equal (jt.format, “Jt")s
+commmmmo. ig Const step = window.NexusAcquisition.detectrormat("sample.stp", new TextEncoder() .encode *IS0-26983-213"))5
+© maassmsromo. 39 aasertequal( step.foraat, step");
+© orcoomson. 20 consdle-log("homs discovery/format Fixture: PASS")
+‘S wrwnmmsum. _21_-+))().catch(e => { console.error(e); process.exitcode = 33 })3
+(© wmeDows-DEPLO_ ~ «
+> etonton
+en
+> ance
+7 nates
+Fan ‘
+7 decode
+1 engesenss
+het
+rs
+| altipansestcis

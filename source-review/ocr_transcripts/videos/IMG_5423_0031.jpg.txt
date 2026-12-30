@@ -1,0 +1,36 @@
+.
+7 © > pot 48 50H nn 92 ove soone
+Sonal © Menus test harness © hamesuhtmi (coments X sl Mermaid Ologram sl Mermaid Dlagram O tapes we —"
+vm 8008 emmy samy), s =
+Qi ven, ea
+= t1on aout
+PS or lia hes)
+RADA md (nos
+Gos bed Pome eels = window Menus3TPLpeline, validateneshes(meshes))
+© Vea “ Lente setate(vlldte)
+: * Sem er et
+SSF Remy
+© rocoomson. 453 renderer start())
+(© 5T-PEUINE-STATUL a )p niaode * “ael*s closeutton dion» fais closauttontertcontet = "ck to Onfeut View”)
+1 wmoows ooo.
+6 ‘overodet()
+ee 47 selection leas ‘renderer. stop()) canvas.style,pointertvents = "none"; this,made =
+) i Riccar
+snanestion oo ,
+omverestions 1 For a host component 0 show oF hide 9 tree Line and Its ehldrens
+pasacaet | a fetvistbue(la, visiale { setcines{uld} visible) } ,
+lacomentcaen.| 42 »
+“oe Const elosedutton » document .creatoe lement ("button") q
+| ‘eloseautton, type = "button")
+[© mens-engiochind og ‘Closobutton. id = "nenus-close-wodel")
+S aems-engines 1 [re sinerior romped ‘to Default Viewr")
+nems-engine mas elosebutton hidden =
+ron Bd laentton dv italy 0 |
+peter, r] 1 (dismissed) wind, 905, closenoel()) else showartonodels()}
+15 nemwmtipanis ty) We eter» fon crete a)
+8 nocwsentoms 4} ‘lett type» *FLle")
+ee oe T edtetput acai « ts 2
+S amentetonp 475 ‘flletnput hidden «
+| ‘Aletoput id *renusonodel file-Lput')
+a 4 Const aportoutton + document. reateEement ("button") |
+‘~— m taportiutton, type © “button” ) 7 ie

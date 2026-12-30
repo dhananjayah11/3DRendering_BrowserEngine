@@ -1,0 +1,33 @@
+.
+14 em Siecten View Go hn teil > | caer Sl acacia o-e [ =
+o— ~ OC Mmurentmem —O hametind cman Xe Midge gan apes ne
+Vem CO erence > coment >
+Q 1 >t
+Ses st" functhon restze() (
+~ ecndaradepren. 515. || const rect = viewer getBoundingeantsct()s
+» Cae 56 | | const dpr = hath.ain(window-devicePlxelaatio 1] 15 2)5
+Sas 537 || const th» nathan, tathround(rectath © pe) f
+&\= san | | const balghe « pothcann(i, muthcroune(rart Mlghe Shae i
+crore sas | rentarersesize(ety beigh)y
+fB Sameomnn 3
+¥ masses. Sn
+[rome | mtr «oy acinar) 2
+prwamesam-—523—_|—1¢ (Idocamentgetelementy16(Cons, 1D) eount()s
+| Sacomamea| = | | smakepenos
+— te | Maloneerverinerveiocmmnt. document, { AAS) tray rin tm tts, <a
+sar | mounts
+— =a <S are) ret 1
+1m memeracpions 529, const ase = globalTIs.chrom?-runtine?.geti@.?.(") || oes URL(".", docamant.corentscrit.
+smonedecomys 530 | indow.tensstngine.open(bae).then(started => {
+tom. 331 || engine = started
+( memwanginemece. 532 | arts = started ns MTROOY_+ true }, location-origin), :
+le = errant a] the engine could not start; the Default Viewer is unaffected”, error)}s. 4
+aemwengens Sas 05 :
+jaomwengncmem 536
+2 nena ros
+———<,
+nome janes
+(= one mien
+5 cone entems 1
+1 nonwscnep 4
+ane

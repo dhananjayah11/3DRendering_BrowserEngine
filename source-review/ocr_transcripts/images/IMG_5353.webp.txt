@@ -1,0 +1,40 @@
+File Ed
+5 | it Selection View Go Run Terminal Help € > __ nexus-release-0.4.9-jt-10.
+[ a + ® Nexus test harness © hamess.htm!
+Q nexus-release-0.4.9-jt-10.4-cont... (@ 2g C GQ = % runps1
+e . Sg = pTaise
+Js
+go * nexus-rendererjs 86 while ($socket.State -eq
+r nexus-scenejs 87 $part = $socket.Rece:
+> JS nexus-selectionjs 88 | # Waiting in steps le
+* so while (-not $part.wai
+nen 90 if ($part.Result.Mess
+& <> eal . | se pede
+|) - Result
+‘5 nexus-jt-decoder,js ci aa $text = [Text.Encodin,
+auto.test.cjs 4 | $message. SetLength(0)
+& ail 95 sf ($text -notike "™
+18 decodertestc So of oe allyl Gee
+re ry sion = $target.ses
+i discovery.test.cjs 98 if ($target. target Infc
+os engine.test.s dt, Send “page enable"
+c harness.htm! = : Send "Page.addscri
+JS multiparttest.js 102 Send "Runtime. runIfwai'
+© ont aiiglall 103 if (-not $opened -and §
+© iaibidld 104 Send “Page.navigate
+pps: 106 oe
+> serve.ps1 107 }
+<> viewer.html 108 «= 4¥SXy catch {
+ ~S$xus_Architecture_and_Design.docx 109 if ($socket.State -eq "Open
+% HOW-TO.md odie ”
+7 eas sesisdicdl sok bidet a write-Host "The browser was clo:
+@ Nexus_Setup_Guide.doc
+ README-0.4.7.md
+¥ README-0.4.8.md
+% README-0.4.9.md
+% README-0.5.0.md
+@ README.md
+&@ run.cmd
+> run.pst ¥
+& CAUsers\d8zeua\Downloads\nexus-release-0.4.9-jt- 10.4-container_1912\run.ps1
+Outline

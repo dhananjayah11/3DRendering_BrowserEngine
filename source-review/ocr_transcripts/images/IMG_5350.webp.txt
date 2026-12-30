@@ -1,0 +1,40 @@
+J File Edit Selection View Go Run Terminal Help € >  nexus-releas
+6 Explorer +  @ Nexus test harness © har
+nexus-release-0.4.9-jt- 2 run.ps1
+Q v -0.49-jt-10.4-cont... ( Fe C O a
+Y core 85 «try {
+Y crates 86 while ($socket.
+fo Y nexus-app 87 $part = $s
+yowe 88 # Waiting i
+ane 89 while (-not
+@ | “< aces 9 if ($part.R
+as} || bulides 91 $message .Wr
+|| @ Cargo.toml 92 | if (-not $p
+| © nexus-contracts 93 $text = [Te
+| |v sre 94 $message . Se
+ome | | se
+| \'° 97 | —,
+| p nun sruiee 98 if ($target
+Th he. 99 | | | Send "P
+| @ agentes 108 Send "P
+, ||| @ libss 101 ‘el
+Wie aunt a _ | | if — .
+‘© renderer.rs vy sega all ¢nnonod
+CAUsers\d8zeua\Downloads\nexus-release-0.4.9-jt-10.4-container_1912\core\crates\nexus
+4 engine\src\renderer.rs
+Y nexus-jt 108 } catch {
+Y examples 109 if ($socket.Stz
+@ jtdumpss ae 3
+me je 111 wWrite-Host “The bro
+442
+® compress.rs
+@ lib.rs
+® packet.rs
+® pmi.ss
+@ reader.ss
+®@ scene.rs
+® shape.rs
+© tests
+S ® decode.rs
+> Outline
+3 > Timeline

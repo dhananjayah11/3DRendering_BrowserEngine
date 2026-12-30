@@ -1,0 +1,39 @@
+.
+10 tm Steen Vow Gn Homi © > | reese 040361 cri id o-e sOGde -
+o— 5 eames | ena gl OC spem Cnt — put X
+veme8ace ‘core > crmes > oemuek > we > @ packets i
+Q ven Be etsretn@tens deve its, majors us2, outs dav (102) + meet { —
+vo ‘8 FLLN(bits, min, max, out) Ba eas a =
+eee = =
+> on SERS Set tes ects, ses ant at, ptt, sae (02) same ¢ =
+Remon eer ¢ =
+va $8 let mit te alts (i eabigetie..). . 4
+B Bink caeine SECU Nr aero), wert fey m 8p =
+— aie ict petite spe Cat) jet (4 5
+201 Let count bits = ca.ed26))
+202 et value bits = corgi? ald ( 6 ) else ( 7 ));
+ae Saco oa = a
+— es Tee Gan an elk mts = 2A erin * (tl lt + come ts + vlan lt) tense ctutteg, probbltey cmene”)>;
+ped doo Ice at cent ysals ME SEH = (vce cpnstyentries +3), Wet at expcteyenrian), ake =
+oo 106 Let mrt total = eiea; fs =
+vo 2 Speco
+© decoders 108 entries
+sa 109" Af (ctaco(oybol bits)? = 9) = old ( escape «45 ) _—
+tie tonal e- cote itayty =
+veces er SEA gi tren, aa petty cnt
+Oem 33 alopouneteegealen ts)? app tut) a0 32) =
+<a m } =
+145 mend(total > 0, “aad probabiity contest”)?;
+= 336 raskip((etun + 7) >> 90%
+a 227 ‘et ob = if ld I] escape tn uses in ( packet str, meer, depth +3)? ) else (vectima) Jp
+i 338 let aut oob = oob.into_iter();
+“omrmmet ust (mt A, mt Mh mt cde) = (64, een, Sos sfromats.e2(24));
+v= edt 1 OO
+oe = 1c ae Ce “ie 9 tat ares
+2 = cams. entries] partition polnt(Ide e & targets
+© mp = Fe Sm Se (at et em) rhe tla mt) }) an (te
+© capetent 125 hs = Low range * cmfa'¢ 31 / total 47,
+~ ems nentione 126 ow + range * cum{a) / total;
+v= 327 —eed{high > low, “Bod arithmatc packet)?)
+ome 128 low
+ao ve pod Bieik iiss weeenee

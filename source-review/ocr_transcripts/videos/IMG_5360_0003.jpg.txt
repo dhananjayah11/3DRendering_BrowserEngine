@@ -1,0 +1,40 @@
+a
+%@ Fle Edt Selection View Go Run Terminal Help © > | renus-retease-0493t-104-container 1912 eG-e BOOMS - o x
+ch} Explorer w  @Neustesthamess © hamesshtm! —-@ bulldes ‘i Mermaid Diagram ad! Mermaid Diagram == @ shapers. @ renderers _ Eee
+V memuseteane OAS RI0A-comt. CBC GQ core >crates > nenus-opp > © builds a
+Q vcore 2 OUoy 4
+= n_cli_support::sBindgens
+eax 32 -fo_modulles (true) .unerap() «typescript false) «generate (bound) .expect (“bindings”);
+vw 3B Jet glue = fs: 1read_to_string(bound. join(“nexus_engine.js")) .unwrap()3
+> © mains 34 Jet wasm = bases4(@fs: tread(bound. join(“nexus_engine_bg.wasa")).unrap());
+38 | let page = fs::read_to_string(crates.join( "nexus-engine/src/page.js")) .unw-ap()s
+B (© Cargosomi 36 let text = serde_json::to_string(Gglue) .unwrap();
+Le 37 11 *_stte_" is filled in when the program starts. other sites and frases stop at the first Line.
+ee 38 sz twrite(out.join("engine.js"), format |(
+= 2B | “(O => {C\niF (acindow.top I= window || location.origin I== \"_STTE_\") retumn;\n{(glue)\nconst GLUE = {text}; \nconst
+© Cargotom! 4 | // One page that opens 3T files from disk; it needs no server.
+V emoengiunl 42 let viewer = fs::read_to_string(crates. join("nexus-engine/src/viewer.js")) .umerap() 5
+a= 43 | fsttwrite(out.join(“viewer.html"), format! (
+on “<ldoctype html>\ncaeta charset=\"utf-8\">\nctitlenexus 3T viewer</title>\n\
+© agentes 45 <stylerbody{{nargin:0;height:100vh;display: flex; lex-direction:colusn;ont:13px sans-serif} }header{ (display: flexsgap:0pxsalign-
+enn 46 cheader><input type-\"File\” id-\"File\” accept=\".jt\"><button id=\"edges\">édges</button><span id=\"status\">choose a 37 file
+paeies 47 <canwas></canvas>\ncscript>\n(glue}\nconst WASH = \"{wasa)\";\n{viewer}</script>\n")) .urarap()3 “~
+© performancess “a }
+© venderecss, &
+3 heweris =
+© Cargotom!
+v amey
+» examples
+© jRéumps
+me
+© compresses
+© tbs is
+© packets
+© piss
+© readerss
+© noes I
+© tapes
+» tests
+@ © decoders
+> Oxttion
+, Seren = en eee

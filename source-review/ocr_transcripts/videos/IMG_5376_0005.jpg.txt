@@ -1,0 +1,37 @@
+.
+%4 Fae eat Semcon View Goin Tonia Ha © > | iri 049: 104 d SSS Si
+o~ 5 TT Nene eg SMT o me
+vem] CB core Dermtes > nemurjt >e > @ fives
+Qe ach
+= o
+po 48 Alderive(onbug, clone, Partial, £4))
+vom 42 pub struct Toetntry {
+Pred 2 mb soem (os 01,
+often
+Plan S| ie ee oo,
+“ attributes 2,
+8 sammie 2—«|~_(1L Te sequent type 1s stored tn bits 24.01 of the attributes sands
+42 | pub segment a,
+—s =)
+perc, S Maui ce eli, a0
+a
+52 pub struct segnntinto {
+pers 53 pub segnent_id: (us; 16],
+begs se (pub segeent_type: 132,
+Yee 55 |p declared Jength 032,
+© eden Se | fo paylon otter ves,
+(© Cargotom! a | ‘pub payload length: u32, '
+~nemwtnoninte 5S)
+es [deris Clone, Partialéa, &q))
+—— Gi prec aerlle(
+va cz pub headers Jotater,
+Ome © | pub toce veccTocntry>,
+© sweden Pf ,
+© coatant
+{derive(Osbug, Clone, Partialtg, &4))
+—— o co nate
+v- o ‘Truncated(&*static str],
+ens o ‘InvalidByteorder(us),
+RS ” cmepertanersion( sii),
+Popes, 72 tmnllarceome(o),
+venus 7 —- @uhofBounds(A’ static str),

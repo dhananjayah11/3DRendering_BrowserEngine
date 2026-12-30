@@ -1,0 +1,33 @@
+.
+Sell he en errr ove wooge - «
+o=— ~ Shenae tame mappa X Mma Spam — email lgem Chan mmt c
+Ve BCG —ertersion > nenss-pipatina)s > D <tunction» > © validatedterh
+Q vee 2 Ot
+fe PRammoman | SUS iaerenena (
+ mawumesure-— 12 {F Cothinden te mull
+ois & lest tnten intone acs t
+. ry Ceshndlens iri!
+quer = as ee ee ee ae ee
+— *
+Bae 37 $f (woshctndices Ah wesh.Andices. Length m= 0) (
+] = eerie
+———
+Sesemgeae.| | | Smt vertices» ssh-puttion logs / 25
+[occeercan, —21_| | 1 Cltntioes 7 mth-intioes-iegth 1 tortious) 3) tives ous rer("mmite righ)
+324 (lneahpnttonsevery(eaar Svinte) tier es ervor(n fae aah pateen")}
+[0 smnw-enginehat Bb Af (wesh.normals I= null @& (I(wesh.rormals instanceof Flostzaarray) |
+nme-enginep ory ‘mesh,normals.length == mesh.positions.length || Imesh.norwals.every(Mmber.isrinite))) {
+seve thru non evec( alld verter saa’)
+is 2 | | te endtatens ou saa. tnen,oome(inee nde > verten)) tres sor Brean Sar at ot
+(scene pemnter 2 FeRU meh 1
+onan renders * , )¢
+= function validateneshes meshes)
+a 32 “TE lery.tsrroycoeses)[] sess. Lngth mm 0) throw es trror(Decder reared mths”)
+lm ments «33. retarn mats. maven)
+sf |e oman uo)
+i
+. -- function decodetultipart(arrayBuffer, contentType, decodersdapter) {
+. > atom 1 nino) eas er mma le)
+2 nantes fF (IdecoderAdapter || typeof decoderAdapter decode Im “function”)
+Fawr 3 ArGe tow errer("w 3 decoder adapter is installed. ha seguents carat be rendered os geometry")
+. i decodersangs ” 7 en ee en sO ora

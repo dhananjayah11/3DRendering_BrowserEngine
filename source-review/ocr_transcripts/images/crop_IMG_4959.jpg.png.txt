@@ -1,0 +1,42 @@
+Go Run Terminal Help © > __nexus-release-0.4.9-jt-104-container.1912 G-@¢ BOoOMe - o
+
+® Nexus test harness > harness.html till Mermaid Diagram si) Mermaid Diagram ® shape.ts ® lihrs K  ®@ rendererre {
+
+core > crates > nexus-knowledge > src > ® lib.rs
+76 fa : : eee
+= pub De ar a ered ntocPathouf, options: Options) -> ios :Result<self> { —
+78 | fsttcreate_dir_all (Adir)?; ==
+7 | | let mut s = Self { dir, options, files: HashMap: :new(), paths: HashMap: snew() }3 = =
+80 S.read_index(&fs:: read_to_string(s.dir.join(INDEX)). unwrap_or_default()); a
+81 // The folder is the truth: adopt copies the index lost, forget the size of copies that are gone. =
+82 let mut found = HashMap: snew(); =
+83 for e in fs: tread_dir(&s.dir)?.flatten() { ,
+84 | let path = e.path(); —
+3s | let id = path.file_stem().and_then(|n| n.to_str()).and_then(|n| u128::from_str_radix(n, 16) .ok())s —
+86 if let (Some(id), true) = (id, path.extension().is_some_and(|x| x == “mesh")) { found.insert(id, e.metadata()?-len())s } =
+a7 | } See
+ee | for p in s.files.values_mut() { p.saved_bytes = 0; } a
+=| for (id, size) in found { ———
+20 | | | $.files.entry(id).or_insert_with(|| Profile { last_used_ms: now_ms(), ..Profile::default() }).saved_bytes = size; oe =
+2 | | k(s) =
+93 3 ae
+
+a
+94
+95 | ‘fn read_index(&mut self, text: &str) {
+xd | ro ee fy anemic AM ag ye
+te ie some(id) = f.get(1).and_then(|h| u128::from_str_radix(h, 16).0k()) else { continue }3
+= det n = iz usize] f.get(i)-and_then(|x| x.parse().ok()).unwrap_or(0)3 ss
+a | mee ie { self.files.insert(id, Profile { last_used_ms: n(2), uses: n(3), saved_bytes: @, triangles: n(4), decade us: be at
+a | “path” => if let Some(key) = f.get(2) { self.paths.insert(key.to_string(), id); },
+193 bee
+194 3
+105 3
+196 3
+. ‘ormat! ("{id:@32x}.mesh")) }
+x fn mosh_path(Bself, ids ui28) -> Pathouf { self.dir.Join(format! ("{ af
+1f, files. get(&cont
+6 pub fn profile(aself, contents u128) -> Option<dprofile> { se
+444 => Option<model> {
+fp load Smut self, ids u128) -> OP hone
+i 4 OO et tres get(hid)?-saved.bytes == @ { return None) }

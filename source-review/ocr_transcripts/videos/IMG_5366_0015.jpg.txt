@@ -1,0 +1,35 @@
+eB
+Oe ret > a RE TE _ soar
+oO ~ @Nemstesthamess © hamesshimt | al ermal Diagram «| Mermaid Diagram | Cstapens — renders © ts X
+vemm- GC Q core >crates > nenus-engine > sre > @ brs —
+QT 9 mod page {
+Poe ttre SAD gE TE a: wl ee jest | =
+vse ii BCE Sod foers Met sri peeonaiiesothe edt ishit-carry oat (d) ) 4 =
+mp! = i tléesobt elie tt ial fe) fen ertorsnes viewer aay } =
+S = wi | bo APA lib BOA Eg = tt r eta) orked(ms); ‘aa
+enn ia0 fi Hefaiitedt aie dred (Rano 1 it} Beeb hog bib pe FObdueocdaFuubkcitenee: sent ) fo, for files); }
+e 14a Fn Heke Abed pnABRi cF61)n6b:6881){-> boot (self performance. default_viewer_deew( now)
+= 142 pub tetneeetd@epnn gmbh tdAbteayo 168d} Ags e}) = ReRGREE: 3, SabF agent: 33
+vec ua | | Self. performance.nexus_drew(now, Shown { files, triangles, annotations: self.renderer.note_count() }, loading, unreadable) =
+agentss 45 Wh Lines of text, as 3sou, Te - _
+a | | ti fata svn (i era a a =
+wl HOP Thetaane (806) staaratter {siti pndfahmoacebeyrbet ett atdre: ~[[name, % ys selected}]”. * 7
+a ug | mY asiofthbes: fonechetteondfutictablhegniplne’sin the picture: ~[[name, x, ¥» selectedj}”-
+an A ib Fae! a RELLOE!1FS2)r-5F Stripe in pixels.
+<n so || pub et i be
+2 viewers 152 || Let ight : be Oy
+(© Casgotomi 152 JétTootmpagcts read} fandi z frame: only the selected ‘ones.
+v nea jt 153 Uf phacesoteng)reassea n¢lptchighbightedcepntttns¢pce))g gnes.
+v ennyts 153 | Medauigs eae: broil tec ahem aS
+Paacestobakehy (Yas<bf sb, 2680$aF spp snewi() 5
+oa 6 let sut tabeds veve¢tragn()2, £32)> = vectinent),
+ia 158 Hor (4d, labehat=yyeta:phagys {
+© compressss 158 for [4d,napeoutsy) Fingpdackabél (id);
+pees 3 i Paper Sapiro ty £32 + 2.0) * letter / 2.0, letter * 2.4)
+© packetes Létngtals as £32 + 2.0) * letter / 2.0, * 2.4)3
+Onan rr Late dal vehbsghey wp{(aabebdbneDarsuéa2ds<Bve) Andekterofe2adyelettereie. 4),
+Ounce 162 Wis Leobet soba othen),=atakien] teat) vbidd( {e}eCt eothay.obe(povet. abevbal# AB (t.2 ~ y).abs() < height * @.99) { y = othera ~ heig
+162 fakbo path scng (gtthabfy) taken. iter().Find(|t] (t.0 - x).abs() < t.2 + half && (toa. Y).abs() < height * @.99) { y = other.2 ~ heig
+Ommes 168 ahebsppablh($5oy) (abso) ;x, y, highlighted. conteins(id)})) 5
+© shopes 168 }  labels.push(json!([name, x, y, highlighted. contains(id)}));
+oe. 165 $aluas ifrom(labels);to| stFine()

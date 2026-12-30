@@ -1,0 +1,37 @@
+j Ma. HH ————
+=
+14 FE Suncom Vw Go en Tema! Hep > | neue o-e wocce -
+o=— ~ ONearethanes © hamemhenl ees XM Meador Ama gram spe anes
+Vem WCB eerion> content >
+Qa ss 1 >{
+decade adapt ‘carves. addeventListenee(“pointerwp", end)
+© oMnd 331 canvos.eddevetListener("palnteresnel"y end)
+> 332 —_canvasaddeventistener(“elick", e => ("14 (aoved) ( moved = false) estptamadlterropagation()s } Jp ewes
+Sascmecronson, 23 —_—carvas.addeventListener(‘beel”, « => { e.preventDefeultQ)s enstopropagrtn()} Viewonderertomuh-expOMthaa(- $86, Fath, ae
+GR Sammon. cama addeetListerar(-conteninen «= esprovertetelt))
+= 25 | eames events ister, () > vendre. resets
+Snoenomao.
+S ewamESUT. 328 function findviewer() {
+S wmoowsceno. 399 return document. querySelector{VIEWER SELECTOR);
+< enenion et
+Lair +e
+a2 function mount() {
+——= 20 | const viewr = findviewe()s
+|Bemmmecnaiions ua AF (Iver) return false)
+Samedecomys 5
+—— | eee
+(s mmurenjanweck ->47 «AF (canvas GL canvan.isconected) return tres
+3 ae
+|S amerceseetent uo —__caas = docunent.createtLenent("eamvas");
+= memwengon eg Camass id = CAS TDs
+[Becmrenginemmem 351 canvas. dataset renderer = “nenis";
+|p meurjramops —352—canas.datasetnemusversion = VERSION,
+|e mmmcpipamep 353 camersaetatriite-ora- Lal, "hom eparantalrenerag surfaces
+[Fee het s—_// Keay the Default Viewer canvas intouched. hems is First tated in parallel safe.
+|= memeamutipans 255 ‘viewer -appendchild(canvas);
+Snmomnteme Oy
+18 nemwrsomes a8 try (
+ee) ‘Tenderer = ido. nensstenderer crest(camas)}
+es Sco ———sttachcontrola(canvan, rendre)
+Lajas bea resizeobserver = ov Resizedbserver(() => resize())3
+b: 262 ‘resizedbserver observe(viewer) 5

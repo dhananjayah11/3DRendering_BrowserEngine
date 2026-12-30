@@ -1,0 +1,42 @@
+in Terminal Help € > __ nexus-selease-04,9-jt-10.4-container_1912
+«+ @ harness,html ) Mermaid Diagram oo) Mermaid Diagram ®@ shape.rs @ mainss X
+ic) core > crates > nexus-app > src > ® main.s oes
+36 © fn data_folder() -> PathBuf { rapa?
+37 let var = |name| std::env::var_os(name).map(PathBuf: :from) ; Wie
+38 var("LOCALAPPDATA”).or_else(|| var("XDG_DATA_HOME”)).or_else(|| Some(va <275
+Et) -unwrap_or_else(std::env::temp_dir).join(“NexusEngine” ) ge
+40} roa
+a1 Ts
+42 fn start(log: &mut Option<std::fs::File>, data: PathBuf) -> Result<(), Box< ‘pe
+43 let address = start_address(); Chega
+44 let site = origin(&address).ok_or("the start address must begin with ht «=
+45 let events = EventLoopBuilder: :<String>: :with_user_event() .build();
+46 let messages = events.create_proxy();
+47 let window = WindowBuilder: :new().with_title(TITLE) .with_maximized(true
+48 let mut context = WebContext: :new(Some(data.join("web")));
+49 let builder = WebViewBuilder: :new_with_web_context(&mut context)
+ey) -with_url(&address)
+51 -with_devtools(false) I
+52 -with_initialization_script(ENGINE.replacen("_SITE_", &site, 1))
+53 -with_ipc_handler(move |request| {
+54 if origin(&request.uri().to_string()).as_ref() == Some(&site) {
+55 n3
+56 #[cfg(not(target_os = “linux"))]
+57 let view = builder.build(&window)?;
+58 #[cfg(target_os = “linux”)]
+59 let view = {
+60 use tao: :platform: :unix: :windowExtunix;
+61 use wry: :WebViewBuilderExtunix;
+62 builder. build |_gtk(window.default_vbox().ok_or("the window has no co
+63 3
+64 :
+65 let mut log = log.take();
+66 let mut shown = String: :new();
+67 events.run(move jevent, _, flow| {
+68 let _keep = (&view, &context);
+69 *flow = ControlFlow: :wait;
+70 match event {
+71 Event: :WindowEvent { event: WindowEvent: :CloseRequested, .. }=
+72 Event: :UserEvent (text) => {
+73 let message: serde_json::Value = serde_json: :from_str(&text
+] let line = message["problem"].as str().man(In! fcnmati"s,..

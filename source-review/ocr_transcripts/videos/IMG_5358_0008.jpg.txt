@@ -1,0 +1,61 @@
+e
+%@ File Edit Selection View Go Run Terminal Help © > | nenseease-04952104-contaner 1912 ise
+Y neus-release 04S RMAcom.— 6 CO ‘core > crates > nexus-app > src > @ mains ‘
+(OY 87 fn main() { ee et
+Yow or TF yee Sime(Flle) = amit tog ( Let _ = weitelni le, "Nexus Engine {)", env (“cana Ws ¥
+
+Be 92 AF let Enr(error) = start(Qimut: log, data) { E
+
+Y nems-app 93 eprintini (“{TETLE}: {error}");
+
+Y sc 94 | UF jet Sone(File) = dout log { let _ = writeln!(file, “problem: {error}*); } :
+> ttt oeerieec
+
+96 } j
+
+© bultss
+B © Casgotom = } a
+
+Y nenus-contracts 99 wfcfg(test))
+
+es 100 aod tests {
+
+ens 101 use super: :origin;
+
+er ios feet fn origins natch vhat_the_browser_reports() {
+
+Sa 104 assert_eq! (origin(’ Lape 5 si hi
+
+i assert_eq! (origin( “Sir 7 na oe
+
+© agentes ies | ne em Seid cer (Cassert_eql(origin(bad), tone, “bad
+
+ems 107 } j
+
+% pages ead
+
+© pertormancess -
+
+© renderers
+
+5 viewers
+
+© Cangotomt z
+
+v neusjt
+
+Y examples
+
+© jsumpss
+
+» we
+
+© compresses
+
+© packetss
+
+© pmiss
+
+© readerss
+
+© sceness

@@ -1,0 +1,35 @@
+=
+°F ca Sekcton View Go fam Temi Hep | naurealae apm e-e
+o=— © Menmresbueness © hamesshum! al Mermaid Dugram a Mermaid Diagram © shapes OC mmues XO re
+Vem BC cor rem >nens-nework > est) @ maps -
+Ql se 1 eve mes etork (Filey, Hetrortap)s
+cae 2 ee sarde_jont sso, Vales
+> <pmeteertn | 517 tds Se te ace’ fees th #00 crt 1a th rect
+P Pa 3 fm product(id: Astr) -> string { format! (“SRt:W: BOMLine. .2.(4d).CC.PROOUCT.oce.4...") }
+ou © fm process(id: &str) -> String { format! (“sA::n: infgoevroperation. .2.{4d).CC.PROCESS.0ce.4...")
+7 fn ticket(file: Astr) -> string { format! (*()Ti7ksbiRscvolise(file).jt", “abi2”.repeat(16)) }
+B S fo key(filas tr) -> string {format ("Revel¥efFle).$t") }
+Resecr 30 fn Lined: str, parents Astr, name: Astr, revision: Astr) -> value (
+oan a2 | sonl({ uid: { uid: utd, “prope: (
+us 2 ‘Di_parent”: { “dbvalues": [parent], “uivalues*: [°7f"] }y
+2 Sel Dine name": ( “avalues": (oame}, “ulvalues": (name) },
+~ see He) | apts Cat ein, aa ame] 999
+eam
+© Gagotond 46 fn response(Lines: &{Value]) -> value {
+mare ” Jet alls serde_json:shap<_, _> = Lines. {ter().flat_map({1] 1.as_object() umrap() «clone()) .collect()5
+v= 38 | jeonl({ “Servicebata’: ( Tandelobjects": all } })
+=a 2 In lesanrien: attr, tet) Pa
+21 | Uet alls serde_jsonsshapc_, _> = entries.
+Y coms 2 smap(|(uid, £)| ((*uid).to_owned(), json!({ “additionalpropertiestap2": ( “31Filevicket": [ticket(f)} } })))-calllect()s
+v 2B soni ({ “relatedobjectstap": all })
+oe IB reeompes eeu Uusess pushes at, ANIC, cls das)» [wcon 2 (
+tie 6 let id = format! (“fomer){kind)");
+pe 27 [Joonl({ “eventid": format! ("(d)a"), “eventtype": “wodifytelations”, Teventobjectuid": omer, “eventouta”: [velation), “relatatowmnts": [3
+> dog ‘Joon! ({ “eventrd": 4d, “eventtype: kind, "eventobjectuid": uid, “eventData": [] })]
+> dene
+= 3 fn avetevets: Balu 2]))-> va (Seni mvt: wvetsconcatQ) 1) )
+a ny ee
+‘fo cor() > metwortoap
+2 tndcngenges Be api= tearing TaAEO!
+F Conosoct bs | let p= protects
+© Cangotomt ge) | a ee

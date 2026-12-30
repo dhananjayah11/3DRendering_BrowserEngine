@@ -1,0 +1,9 @@
+[package]
+name = "nexus-knowledge"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Remembers decoded JT files so repeated files skip decoding"
+
+[dependencies]
+nexus-jt = { path = "../nexus-jt" }

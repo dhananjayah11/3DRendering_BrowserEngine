@@ -1,0 +1,35 @@
+.
+16m Om eee ee She etal tS eeu oe ao
+o~ 5 Cette © heed ema ogame pk aay x (mado
+QE BRC Oy nsec
+= 2 elebabestoponrerthte/oens-jt-decoder.Js*);
+poz 8 cont { decesey meres fs thes pear ey
+> ag $ const text = puffer. fron(“77 scene graph “srepent soo) + nat.Px))
+a= 3 SScelage tsetfor-fra2n ycaneerpheiceea safer tative sin toezsh(om sinatra ab et ltesmctet, {Seek Pe
+>a enetconstpterel cobalt (obs) fanart i
+a tee 8 assert. depstrictequa (btfer, from J nlatezlinrer Uimaronets are ea ‘aici Te
+Foowens Sut el Ge min nf =
+‘eahstend=nheftadoeh nil Vntskray(ouffer.fromhex-replac(/ fe, °")» hex)
+Reaemannet —— 12 rear = maf} steaer ne Ulntenray wetter fronpencrepiaeey fE, ho RENE
+cope 12 | camafonatumsjorarray.fronjt.packet(e))s
+© cop 15 | aonabevoloteteqotey.fromahayocbtteh bust consum exactly {ts om bytes")s
+~ecearataperen «18-—|onnerbeshtlatgaual(rp, ren “packet mest consume actly 182 ot eeey
+19 jyreturn vale
+SS MB sert.deeystrictrqua (read(“e0eeooes"y 28)5:(})5
+19 ansert.deepstrictequi (read "e0000wSoltbeobbo oseeoen “FFFFFE, 20), (5, -1})s
+ST ARUECTUMEGA. a9, _sesortovetnstrictenl (>to tpoouae00-Onoaeoea>eOoean-faREFERE/ 4th rabiDscodes valos,
+SF memammmon-———a4—_—asaribiptrtt tl (rdoo(ToooabO' f-bibooad adhzine eoscen,*09) [0k 578; 59) B919995
+1 msanemstomo. 1 aasart.tvouaclstemnbboetTetenogn aboboeaner0sfiz0e soosers”, 2), fe. Sees Sr Br Shy
+© soecooen mo. 23 ansert.tvenn(() => reod “65656606 09 et0ae009", 30));/codee 97);
+2 rmamesam 2% assertathrows(() => reod("e2000000 09 ooooeoNy”, 0), /cadee 9/3,
+‘const beader sv => {const b = new UintBArray (200); bse Qufferfcox-version $v) JT paend(@))); return bs
+© mom een. untunennt) © tsoaliatrtallhTTr WOaLa-nek perso wrtion Hh SF “aeakee he feet oH
+> exemen 2 aanert.tiroa() > decodzononstandtay (26073 okserat sayy};
+vo 25 assert. trout ():=>-decode (henaitetc38) 9), /oot a File/)s
+P 29 eneohetiogebeoder‘eentsastea)}.>°))):
+> aage So console log("decoder tests passed");
+Fou .
+> decom tte
+|» aaguammne
+© mented
+meses

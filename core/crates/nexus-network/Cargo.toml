@@ -1,0 +1,9 @@
+[package]
+name = "nexus-network"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "In-memory map of Teamcenter structure lines and the JT files that belong to them"
+
+[dependencies]
+serde_json = "1"

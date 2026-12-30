@@ -1,0 +1,38 @@
+Ee
+2@ Fle Edt Selection View Go Run Terminal Help © > | nexus-release-0A9f-104-container 1912 ove eo a >
+oo © Noustesthamess © hamesshim! el Mermaid iagram sd Mermsid Diagram — @ shapers @ renderers @ Mus X
+
+Vow. 6 CQ core >crates >nemus-engine > sre > © libs = —
+QarTres 9 mod page { . =
+ae sa Sap) Engine ( = ‘ ; ~ =a
+181 carry_out(@mut self, actions: VeccDo>) -> string =
+bd Y nems-app 283 for action in actions { sof oa
+vee ea match action { _ = =  =S=
+2 Omins a9 | | ‘Do: :Draw => draw = true, i : So
+© butts 192 | Dor :SelectRows(r) => rows =r, =
+Be cargosce = \ y il
+ae 195 let mut problem = value: :hull; a
+— 196 if draw { ——
+Ons 197 | let start = now);
+© Cargosoml 198 let drawn = self.agent.drawn(); —
+~ aemn-engine 199 | for key in &drawn {
+ies Ee || pillpenten ty AMIS dacctins (aise 0 contin J, ==
+201 let . se
+ae: 202 | if let Err(e) = self.renderer.upload(key, &model) { problem = json!(e); }
+203 }
+3S pagess 204 | let (placed, highlighted) -[ (self.agent.placed(), self.agent.highlighted());
+pedomancess 205 | | self.renderer.show(placed, highlighted, self. agent .annotations())3 r
+sane 206 | for key in self.renderer.free_above(MEMORY LIMIT) { self.agent. file missing(&key); }
+s stomesy 207 | self.performance.nexus_ worked{now() - start);
+°——- 55 Le ((files, parts, triangles), (loading, unreadable) = (self.renderer.counts(), self agent .waiting())3
+4 210 Jsonl({ “downloads: downloads, “rows”: rows, “paint”: draw, “problea”: problea, "shown": Iself.agent.drawn().ts eapty()»
+> examples 2a “dismissed: solf.agent.dismissed(), "files": files, "parts": parts, “triangles: triangles, “annotations”: self.renderer.nate cour
+© jrtumpss 212 }
+“ec 23 ,
+© compress mm }
+Ons :
+© pects
+© pmiss
+© restore
+© scones
+© tapes

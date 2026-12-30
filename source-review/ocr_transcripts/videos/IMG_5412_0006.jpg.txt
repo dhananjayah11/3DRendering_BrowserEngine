@@ -1,0 +1,38 @@
+20 Fe Om Siecton Wom Go Ren Wemnal te |€ | amnnana OAd A Soloman o-@ woone -
+Co Exptorer © Nenu test harness © harness htm! tf Mermaid Olagrarn 1d Mermaid Dagrm = @ shapers Rang X © entewwnns
+Q vm BSCo Ame
+ge Pig
+lop vee 86 | whtle (Seocket state -q “open") (
+! om > Spare = suockat.naceveayn(Ssegunt, oon) |
+Fore) = #haiting in stops lets Chest stop the seri,
+> je = “hile (rat spartst(see){ ) |
+é - Af (Spart.Result MessageType -eq “Close") { break ) :
+B a ry ‘uessage rite (Sbuffer, 0, $port-Result count)
+Foomans LF Coot Sportsnesltindotmessage) {reine )
+Amategmet OF Stet» (Texts encoding] Ua cetstringmesage-TNeTay())
+| © Cangolock cs $message. Setiength(o)
+Pepin 95 Af (Stext -notlike "*Target attachedrotarget"*") ( continue }
+2) eS
+ba 7 ‘$session = Starget.sessionid
+© soutn 4 Af (Starget.targetinfo.type -q “page”) {
+BS Sd “Page -eable™  Ssession
+‘S amommcnaas. 300 beat “rap-ooeripeorcananaaicaie Sa Sate
+‘Sawmmomnon— 301 )
+Pesce ie 1 (not opened -and Stanget.targetino.type =e "age" (
+eT ‘Send “Page.navigate” ““"url"*:$(quote $url)” $session
+oneranesuu Sil = sore
+© wNDOWS-DERLO_ 106 +
+> atm = lo,
+ioe) eaten
+Po 1 Af (Ssocket.state -eq open") ( throw }
+San pada
+# sowsoms 2k trieeanst “The brewer es closed.”
+Srna
+tiene Se Ste
+(© READMEOA md 7
+© msoueosaind
+© msomasand
+© mvoueasind i
+© mound
+Samond
+angst

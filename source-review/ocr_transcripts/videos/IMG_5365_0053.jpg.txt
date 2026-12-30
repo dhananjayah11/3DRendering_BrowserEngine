@@ -1,0 +1,40 @@
+~« enone hese in Syss_craw_and_hide_without_a_second. download() {
+wan 484 Let mit @ = loaded(); .
+ass assert! (a.drawn().is_empty(), “nothing is drawn before an eye is opened”); ,
+_— 486 for (open, expected) in [(true, vec! {key("piston"), key(*ring")]), (false, vecl{]), (true, wee! (Key(“piston”), key(“ring")})} ¢
+© builds 287 let d= 2. page_report (eyes (&[eye(&product(“engine"), open)]));
+© Cargozom! age assert! (downloads(&d).is_empty());
+ nemus-contracts 489 assert_eq!(visible(@mut a), expected);
+vse a90
+ena asi 11 The other tree shows the same part.
+° as2 -Page_report (Reyes (B[eye(&process(“used"), false)]));
+erie 493 assert_eq! (visible(@mut a), [key(“ring")]);
+Y nesus-engine pony }
+vec ae
+am 496 [test] fn click_acts_at_once_and_the_icon_has_the_last_word() { 1
+Obs 497 let mut a = loaded();
+|ss pages 498 let (engine, ring) = (product(“engine"), product(“ring"));
+le 499 &-page_report(eyes(&{eye(&engine, false), eye(&ring, false)]));
+——— i a.eye_clicked(Reye(Bengine, false));
+(@ santomaces se1 assert_eql(visible(&mut a).len(), 2)5
+3S viewerjs se2 ‘@.page_report (Beyes(&[eye(Rengine, false), eye(&ring, true))));
+© Cargotom! $03 assert_eq! (visible(@mut a).len(), 2, “an icon that is late does not undo the click");
+Y eas jt sea @-page_report (eyes(&[eye(&engine, true), eye(&ring, true)]));
+Vcihes 505 a.eye_clicked(&eye(@ring, true);
+e 506 assert_eq!(visible(&mut a), [key(“piston")]);
+go 507 a.clicks_over();
+or ses assert_eql(visible(@mut a).len(), 2, “the page refused");
+© compress 509 }
+Obs 510 i
+© packets su *#[test] fn half_open_eye_shows_what_is_missing_or_hides_all_at_once(: d{
+© pmiss saz ie Gun hr 4 , (cringe)
+513 let (engine, ring) = (product("engine"), product(“ring"));
+Omnia Pay, let half = jsonl({ “u": engine, "i": “indicatorartiallyshown" })3
+Ome 515 2-page_report(&eyes(&[half.clone(), eye(&ring, true)]));
+© shapess 516 a.eye_clicked(&half);
+© tests 517 assert_eqi(visible(Gmut a).len(), 2, “the piston was missing”);
+© decodes 518 a-page_report(Geyes(&[half.clone(), eye(&ring, true)}));
+> Oxtins 519 a.clicks over();
+520 assert_eqi(visible(&mut a).len(), 2, “a line without a 3T keeps the eye half open);
+i 971 qummmmmmtattitetidaieed (theidieememne
+Anha

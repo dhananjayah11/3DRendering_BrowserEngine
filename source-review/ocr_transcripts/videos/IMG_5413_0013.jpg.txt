@@ -1,0 +1,35 @@
+.
+20 Fe Gm Stkcton View Go fin Temi He <> nemnonen oi o-e wecae -
+o~ = @Nenwtetanees © hamemtin! a Mamata od Mamas Diagn spars dendaamegs XG hems
+Vem CO tes? m secodectence >
+Q) aa 1 const assert = require(“noderassert™); — 7
+Ss 2° const alib = coqure(-noderslib*),
+r= 3 global dndow = (5
+> detag 44 Fequire("-/reference/nems-ft-decoder. 4);
+eo 5 cost (decade terns: J€ ) = ind tomsToecaders
+> ome
+ie 7 const text = puffer. from("3t seane graph “.repeat(se0) + Hath.P)s
+aq == for (const Level of [8, 4, 91) assert.deopstrictequal (afer. fron Jt lnflate2ineu UintaArray(zlth.deflatesyec(tant» ( Ine 390). teh
+measegmap 2 rEodepstrtEqul (outer eit nflatezlios lneatrayslin.deflateye ent, { sree iscomtatec Fe Dh eee
+F conatect 21 const read = (hex, major) => {
+© capatond 32° /"const 7 = new ftsteader (new Uintaneray(BuFFer.from(hex.replace(/ fee **)s “ma)))s
+jouer 4a | Cone vlan Arye pce
+Gam i ng
+= 35 | assert.strictequal(e.p, rend, “packet must consume exactly Sts com bytes");
+16 | return values;
+ercmcnme. yy,
+© mamismommon— 15, —assert.deopstrictequal(red("ooo000e8", 10), (1)5
+© m-sauemstemo. 19 _assert.deepstrictequal (reod("0200000 60 40600000 00000 F#FFFFFF", 10), (5, -11)3
+© m-oxcoomson. ; 2 // 319 fixed-width bit-length pocket: bit widths for nin and max, then the ronge-coded values,
+=e 21 assert. deopstricteqal (read("e7o00000 ot 2200000 adaszb06 eoo00e28", 9), (6, 3, & 5, 5, 8 3103
+i 22 assert. throws(() => read(“FFF4447F 60 40000000, 30))3
+by 23 sasert.throws(Q) > read( "2000000 69 eoG00860", 10), /cadec 2/)3
+ein F
+to 25 const header = v => { const b = now Uintonray(200)s b.tet(OuFfer fron Version ${v} JT spadend(a)))s retire bs Bs
+eS 26 aasert.throm(() => decode(header("8.1")), /3¥ \.3 48 nak supported),
+Beemey 2 aasert.throms(() => decode(ven Uintanrray(200)), /not 8 3 File/)s
+oa 28 assert. throws(() => decode (header(“18.5°)))5
+29 console. log("dacader tests passed");
+>
+——_"
+» | 15 engimasentcie

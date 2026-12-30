@@ -1,0 +1,31 @@
+«+ ® Nexus test harness ® harness.html ® maints X = all Mermaid Diagram of Mermaid Diagram ® shape.
+Pea S Q__ cote D crates > nexus-app > sre > @ mains
+a2 fn start (log mut Optionestd::fsttFiles, data: PathBuf) -> Result<(), Box<dyn Errorss {
+|
+es }
+86
+87 = fn maint) {
+a | 88 = let data = data_folder();
+89 = det _ = stdiifs:create_dir_all(&data);
+92 = Let mut log = std::fs::File::create(data.join( “engine. log") ) .ok()5
+91s Af Let Some(file) = &mut log { let _ = writelni(file, “Nexus Engine {}", env! ("CARGO_PKG_VER
+92 sf let Err(error) = start(&mut log, data) {
+9 | | eprintin! (“{TITLE}: {error}");
+94 | | = if let Some(file) = &mut log { let _ = writelni(file, “problem: {error}“); }
+Ss std: :process: sexit(1);
+6 | }
+7 4} I
+98
+99 6#[cfg(test)]
+100 = mod tests {
+101 use super: origin;
+102
+193 #[test] fn origins_match_what_the_browser_reports() {
+104 assert_eq! (origin(“HTTP://Host:80/ait/b?c").as_deref(), Some(“http://host"));
+105 | assert_eq! (origin(“http://10.0.0.1:3000/#/x").as_deref(), Some(“http://10.0.0.2:3000"))
+106 for bad in ["file:///c:/x", “http://good@evil/*, “http:///x", “http://a\"b/") { assert_eal(
+197 }
+108}
+————— ae
+in
+ee EE oe a

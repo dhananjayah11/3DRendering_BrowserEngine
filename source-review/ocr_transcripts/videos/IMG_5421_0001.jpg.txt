@@ -1,0 +1,32 @@
+a
+rie tot Sehcten Vow Go tn Temi He «> | eatin aT we <ee
+ied 7 @Nemmrentamess © tamsshind aged Xe Mem Daa emul Duguam—@ supers ns
+EBC S amen
+“aa Serves the harness, the extension files ad thts
+“ce : rey Jt samples to this computer only. stop wlth ctriac. =
+Pomme 3 Shes aceyce mesmetiras : : ai
+ven 5 Sserver.Prefixes.Add ‘itp: //localhost:600/")
+PS ascmecrmcan. «© —‘Seerver.Start()
+4S emmmonmon 7 rita “open Sta//Lcatnt annette al
+S m-maswsteno. 5 | eadie (steve) (
+S mommomaon to) Saal = Soerver.cetcantextasme()
+2 prams a while (-not oo) c}
+moowsocno. —-12—«=«s«Srasponse = Sualt-nesult espe
+Re: B ‘$file = [10.Path]::GetrullPath((oin-Path $root Sait Result. Aequest.url.tocalPath.teiastart(*/")))
+el 34 | | Stype = Stypes{ (10. Path} setextenson($le)]
+v— 3 {f (Stype -and $file Startslth(“Sroot\") -and (Test-Path -Literaloath $file -Patinype Leaf) (
+Pe is Shytes = [10.File}ssmeadal.bytes($FiNe)
+ae 2 Srespons.contenttype = Sipe
+rou ” Sresponse-headers.Add("Cache-cotrol’, “to-stre")
+5 decodertste 2» Sresponse.Outputstrean.trite(Shytes, ©, Sbytes.tength)
+= be | |) eloe'{ Sronponse.Statuscode = 208)
+a 21 | | Sresponse.close()
+segs = lly
+comand 2) finaly { Sserver.stop0) >
+2 means
+| ipa
+LF per sap st
+enone
+1 ames
+8 hen ceca —
+wow Tomd

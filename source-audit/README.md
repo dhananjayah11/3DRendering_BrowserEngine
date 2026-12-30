@@ -1,0 +1,1 @@
+See `../docs/VIDEO-SOURCE-AUDIT.md`. `video_manifest.csv` lists all 65 complete recordings recovered from the three uploaded archives, sorted by QuickTime creation timestamp. Fourteen recordings in the truncated Archive 1 upload remain unavailable.

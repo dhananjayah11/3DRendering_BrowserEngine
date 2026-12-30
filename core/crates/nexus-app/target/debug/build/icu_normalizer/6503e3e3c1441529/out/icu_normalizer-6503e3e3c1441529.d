@@ -1,0 +1,8 @@
+/Users/dhananjayahire/Downloads/Nexus-0.5.3-complete-source-review/core/crates/nexus-app/target/debug/build/icu_normalizer/6503e3e3c1441529/out/icu_normalizer-6503e3e3c1441529.d: /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_normalizer-2.4.0/src/lib.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_normalizer-2.4.0/src/properties.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_normalizer-2.4.0/src/provider.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_normalizer-2.4.0/src/uts46.rs
+
+/Users/dhananjayahire/Downloads/Nexus-0.5.3-complete-source-review/core/crates/nexus-app/target/debug/build/icu_normalizer/6503e3e3c1441529/out/libicu_normalizer-6503e3e3c1441529.rmeta: /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_normalizer-2.4.0/src/lib.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_normalizer-2.4.0/src/properties.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_normalizer-2.4.0/src/provider.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_normalizer-2.4.0/src/uts46.rs
+
+/Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_normalizer-2.4.0/src/lib.rs:
+/Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_normalizer-2.4.0/src/properties.rs:
+/Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_normalizer-2.4.0/src/provider.rs:
+/Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_normalizer-2.4.0/src/uts46.rs:

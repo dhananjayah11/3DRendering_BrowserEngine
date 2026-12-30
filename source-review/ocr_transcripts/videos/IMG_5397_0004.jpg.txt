@@ -1,0 +1,30 @@
+8
+pale eee eed No on SEY ove googe
+o~ ~ SMemvethares © hamenund ed Mermaid Dhyana Mamadou © supe hllnghapet X@ wdc
+vem BBCH ore? & bult-enginepst al
+Qs 2 g/tullds Wess Engine on Window with musts GW toolchainy Using only tools tht coue ith fasts .  —
+— F deren ate lla relese-p ems ts enough (after ruin target 2 au? noe),
+Serroractionreference = "stop"
+ac. = aa
+> | © cagotont 6 tyt
+| mee 7 |” 46 ((ruste -w) -mateh “hosts gms") (
+Bo | > aatug 8 $bin = 2oin-Path (ruste --print sysroot) “Lib\rustib\xa6_64-pe-vindows-gnu\bin®
+= ° AF not (Test-Path “Shin\Llve-arexe")) { rustup component ad Live tools)
+os 2» 4 The Gu dlitoo! needs an assembler that fust leaves out, and the Gu Linker alshandles the result.
+3 u Stools = “Senv:LocAPPOATA\nents-bulld™
+| eee 2 ‘New-Item -Itestype Directory -Force "$tools\l1d" | out-twull
+5 COORDRIG B Copy-Ttem “$bin\live-ar.exe” “$tools\dLitool.exe” -Force
+“ Copy-Tten “Sbin\rust-11d.exe” “Stools\ld\ld.exe" Force
+—— = $Senv:PATH = “Stools; Senv:PAm™
+‘o 16 \SeOv:RUSTFLAGS = “-Clink-arg--8$ (Stools -replace "\", */*)/Ild/*
+LF wv |)
+1 Af (Sargs.Count) { cargo @args } else { cargo build --release -p nexus-app } 4
+— 39 (-not Sargs.Count -and SLASTEXITCODE -eq ©) { oul
+~ docs Lo» fete > Gr-ctanes areola cree rite vera | vere Oct Fle ihe “em ae™ | et h S
+. a Copy-Item $viewer.FullName ..\tests\viewer.htal -Force
+Sameommon 2  )
+© saseast 2 exit suasrexrreooe
+1 m-oecooeeson |] 2} Finally { Pop-tocation }
+on
+*
+¥ eaendon

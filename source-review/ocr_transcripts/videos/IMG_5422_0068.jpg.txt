@@ -1,0 +1,26 @@
+“S325 canvas caddeventiiee eee entmenU", event => event. preventtefault());
+3235 canvas oddeventListener(*potnterdown", event => { Canvas. setPointercapture(event.pointertd)s last = events Js
+om poscmaerntony econ er ed 0) i yg a
+canvas addeventListener("pointercancel", () «> = mulls ))5
+an} oe comas-addeventiistener(*pointermove", event => {
+nON 1329 | if (Mast |] engine) return;
+ao 2330 _|_const dix = eventclientx - last.clientx, dy = event.clienty - last.clientys
+SO ESL |_ Sf {Gastebutton = 0 8 tevent.shiftcey) engine orbit(de, dy)) else engine.pan(dk * devicePixelnatio, dy * devicertuattatioys
+Toa MEN Dy { Clienttt event.clientx, elienty: event.clienty, button: last.btton }y
+mo. 3333 | paint();
+au
+3335 canvas adideventListener(“wheel", event => (
+1336 | event.preventDefault();
+1337 if (engine) returns
+soon | const tare © arte * (eet eltwode 9 9 1)
+3539 engine.z00n(Nath .exp(Hath.max(-360, Math.min(360, turned)) * 0.0015);
+: we paint(); i
+aa a pS seorcctoge 1 O = { Sf (engine) { engine.reset_view(); paint(); } })3
+7 2B </script> I
+308
+a
+= :
+a
+ue
+de
+a

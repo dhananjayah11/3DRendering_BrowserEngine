@@ -1,0 +1,40 @@
+7G Fae Ga Selection View Go fun Terminal Help <-> nemurrelane-04Dt104 ona 1912 @-e gocae -
+a= © Nem esthames © hamesaiioml 8 enmtanape Xl Mermaid Dlgram | ol Mermaid Chau — @ shapers vcr
+vem. & GCG — attention > & contents >
+Q vcore 2 WS
+Seva 2 Suse strict";
+Vencoderstipnee 3
+B Comms 2 cont vesza = 1.2.0)
+ps S| const VIEER_SELECTOR = “taxestructureviewer"}
+Samcumcrmas. «© —=—“onstCAMVAS_ID = “nesus-renderer-canvas™s
+Sammmomamon i rentnaabeorver b
+B © et restzeabeerver = ous
+(SF -WAFESTRO. det mutationcbserver = null;
+ wroecoonnon. 10 —t selection = mls
+S mewuncsom. —1_— const. scene = wlndow.NemusScane.create()3
+Semoowscena. «32_—_—<det “Latest 2¢Tranafercapture = null3,
+Bs 23 | const autopodels = new Map()S
+— 1A et autoimer = 03
+CRS // rites to drant whatever clicks have loaded or switched on, until the page object changes.
+0 manitestjson 6 ‘const clicktatch = new Set();
+Smmmwerpiions «17 Det showmteys = new Set()3
+‘= meuedcomye «-18_|// The must engine; “ports” Ss {ts map of the structure, learned from server responses.
+meme egre tom 19 et engine = mull, parts = nulls
+is 2 | cant decoding «tn SO
+semrenjoewt 71 const unreadable = new Set()s
+JO mmmmenginctent 2) Const pentines = new Sets
+8 nen engne B // The user went back to the Default Viewer; only their own action brings wexus back.
+|usemmeenginemem —2t—|_—Det isntssad = falses
+| ame pean 2
+Jee, Be cnet pln = 0) => (46 (rendre A prt) renter setter. LenO9 Ye
+ ceneprmeders = -
+window. addeventtistener(“message", (event) => {
+2 meee ee eee ure Ion wind I Vevrtata || event.dat._OOR prion m= tre If Iprta) retarns
+1 ene readers SF (iperts.read(event.data.body)) returns
+ST RRESIENG fre arcveduaer Line soe oes ot, oc wre soved or cnamad thar
+Oo Hose Joined = pars. Fltesunder(...opetions))-fter(y => Ielieiaatch.ta(ee) 0 enrentale. bates
+8 nem 055 B Af (Jolined.length) show( joined); else applyttidden(’); .
+Ve 7 ‘scheduleeyesymnc()5
+— ir”  _ —
+s tree or table row on the row element,
+37 _J/ Easy Pian keeps the line of each tree or table row on the rk © Ate akan caked; the event

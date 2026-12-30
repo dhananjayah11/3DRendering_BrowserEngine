@@ -1,0 +1,7 @@
+/Users/dhananjayahire/Downloads/Nexus-0.5.3-complete-source-review/core/crates/nexus-app/target/release/build/foreign-types-macros/56202f6a41c8a67f/out/foreign_types_macros-56202f6a41c8a67f.d: /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foreign-types-macros-0.2.4/src/lib.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foreign-types-macros-0.2.4/src/build.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foreign-types-macros-0.2.4/src/parse.rs
+
+/Users/dhananjayahire/Downloads/Nexus-0.5.3-complete-source-review/core/crates/nexus-app/target/release/build/foreign-types-macros/56202f6a41c8a67f/out/libforeign_types_macros-56202f6a41c8a67f.dylib: /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foreign-types-macros-0.2.4/src/lib.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foreign-types-macros-0.2.4/src/build.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foreign-types-macros-0.2.4/src/parse.rs
+
+/Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foreign-types-macros-0.2.4/src/lib.rs:
+/Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foreign-types-macros-0.2.4/src/build.rs:
+/Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foreign-types-macros-0.2.4/src/parse.rs:

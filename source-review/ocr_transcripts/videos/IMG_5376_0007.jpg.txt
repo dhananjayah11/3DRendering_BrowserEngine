@@ -1,0 +1,34 @@
+EE
+Fie ER Selection View Go Rin Termin! Help © > | remurriae-049.10A-coto 1912 re
+De nos En 4 cee
+~—be0e
+2 ven eM fo Berse.besder(oytent &(us]) -> nesulteatiender, sterrer> {
+- = se u ‘flelds.next() I= some(*Version") |} lntches|(flelda.nent(), Soma("s0.4" | "10.5*)) ( _
+Fs
+4 ar Jet byte onder = match bytes(se) (
+> = i Sco mearartatonne,
+Rémpe 19 2 => ayteorder::8igendian,
+| ee | =
+compresses esd on
+a)
+= | fener reson ae
+en | gt en a eat
+= ||
+ate ne let mut 1sg_segnent_id = (ous; 26); is
+ac ie Pit sp ogee gn
+ee 20h
+Cer fe eee
+© Coppeeet let header = parse_header(bytes)?;
+Vamvtnentetge iy Let torgees sae tenth, tx tet) eae ita ro fat)
+= ee
+ea on ee
+‘ 2 | a
+ome Beier peerage
+Sooeead sas, | AF compas bptisclms) { welts evfonmrah masaiesing er estansiopees eke toga any
+|| seceer eeepc seny,
+= eo:
+one tae -| | ioe ee eng a = foes 0s
+ouye 20 ee ee eee
+bs - ne vt + header.byte_order)?;
+ neme-cunime let attributes = u32_at(bytes, p + 28, 7 a ibe
+few, - bres ddbenae paren tat Reya ames yn ec cen on

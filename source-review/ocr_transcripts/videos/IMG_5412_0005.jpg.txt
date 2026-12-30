@@ -1,0 +1,36 @@
+| 20 Fe Eat Seton View Go Ran Tamia Hep & > | poutrnunGA05hbAamaana id ove wogge -
+o Captorer © Nem test harness: ‘© Rarnesstimt sll Mermaid lagen al Mermald Diagram = @ shapers Rng XO certian
+vem BSCQ Ann
+So Naps « araase
+Q vem s we ;
+vom 85 | ste (Saackat. state <q open") (
+> SS Pa Spare = Ssockat.necelvekaync(Ssegeent, $none) .
+| ire) = waiting in steps Lets Crise stop the script.
+ES = = iL ces eeemaioee)  a
+* 4 (Spart.nesule.teseageype “eq “Close
+ee ‘seasage rite (shutter, 0, Spat. Result count)
+B scasans 2 AF (not Spart.Result.Endofmessage) (continue )
+(> build engine pst 2 ‘Stext = [Text. Encoding]: :UTFS.GetString (Smessage.Toarray()) ’
+oy ‘Saessage.SetLength(@)
+soneal s 1 (Stent -notike "*"rarget.attacherorarget**") (contin
+4 SSeS
+Dennen 7 ‘$session = $target sessionId
+oumunt 8 AF (Starget targetinfo.type eq “poge") (
+Commences. | ane Send “roe -nthcriptTonvlunteodinancimert™ “eure: Sng) enon
+* amowomnon 101 >
+‘Send “huntine.runtfuattingForocbuger” ** Session
+Sse as Af (-not Sopened -and Starget.tangetinfo.type -ea “page”) (
+onemomen + ot ‘Send “Page.navigate™ “""url"":$(Quote $url)" $session
+Sxrmamesou 1 Sopaned = Srv
+e wmmowsoo. ine >
+> ato wl ae
+Pi soo | cock. state 0 oper) (thro)
+redpaed Tit tte-ont “the troer a closed."
+s m2
+s
+© moueanind
+ mooueonsind
+1 nous-o4snd
+1 msout-oSond
+Onsonend
+SS nncnd I

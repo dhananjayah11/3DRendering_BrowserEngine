@@ -1,0 +1,41 @@
+s
+20 Em Seecton View Go hin Thminl Hal © > | renu-relese-049;1-104contaner 1912 ee 80006 -
+QO ~~ “© Nous test harness © hamesshiml | Mermaid Bagram el Mermaid Diagram Oepas — Crnduan 8 papa x a
+vem.2&8CoO Sire > erates > nenus-engine > sre > 48 page| >. e a i
+Ql Ss 435 sctRows = wanted => { wear
+van 487 tantermbedliect (roweshi(ng else, so it coly Serves pages whose rows carry no ids. —
+492 ments. length a sk _sdocusent. queryselectorAll (ROW) | soaa(vidot)) elements = collect (row => { a
+. 2
+Rem 433 ooudnétntég creavose bescnlyenaconteptgesianoiaicows carry no ide, —
+> se 458 wanes. -FatocunaRedqubtyselettorAll (Row) .sone(uidoF)) elements = collect (row => { 4g
+mains 453 name = leaves(row) .Find(e => names.has(e.textcontent.trin())); ee
+© buds 456 rename P ¢leneabnt? inane, named: true } nulls > ——
+B © Cantons 487 ment) returns i, 7
+“ 458 emontinendmenté[b}pck: “nearest” Ds .
+omn-convacts 498 iby tretorAsclick on a selected row as the wish to edit the cell, =
+= 460 -derbliIntovten(] btbck#; “nearest” »s —7
+eas (Gi Plahceakescateatollioncdisetdetéd tow as the wish to edit the cell. —
+© Cargotom! 462 slectelitebdasnt)y netapngelable: trac, viens window, clientx: r.left + 2, clienty: F.top + r.height / 2); ae
+© memus-engine 463 rdf biases een fo “pointerup", “mouseup*, “click"}) E
+Vex 464 ited sbabbResentéuey pbb coladdnG ce NtentxenbLeFevsetycolséntyeevtips Psheight / 2 }s =
+465 ediepaecne ceeunterdonn", “sousedow", “pointerup", “aouseip", “elices) |
+<a 466 fy flspetchevent (ome (type.startsiith(*pointer) ? pointerevent : Mouseévent)(type, at)); =
+487 = error =>
+468 worn("[Wexus]”, error.message); . ~
+Petommencess §— 469d ?afertiesopo$ ( ISOH.stringify({ problem: error.message })); —=
+renderers 470 warn("[Wexus]", error.message);
+ss stamarje an ‘Pc? postitessage(380H, stringlfy({ Problem: error.message })); ;
+>{
+‘© Cagotoms a piled = aisit module;
+vomez 474 sdgeg.initsync({ module: compiled }); ‘
+Y examples 475 epiled's*tiait module;
+© jutumpss 476 Spee tettspnct mas omptaeds)pgovser engine offers no webGi2"); =
+~, a7, "content ()xsgen. Engine(g!);
+© augue 478 firow. nei 'ervor(“this computer's browser engine offers no Webst2");
+ens . he RD) oe easira eater eke );
+© pais wt holy Of és #(0)) act (ehginedresponse(body)) 52° vent scoont type, nn, : =
+© seaderss 3 prt Lathan si Sec mr orton roars nn cane =
+© scones 484 ist typeof ["resize", “scroll”, “hashchange")) \window.addeventListener(type, soon, true};
+© shapes 485 val ceoen gcnante without any of the above, such as while » panel slides oven.
+PR 486 -val{soon, 500)3
+@ © decodes 487

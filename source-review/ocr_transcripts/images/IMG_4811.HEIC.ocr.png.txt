@@ -1,0 +1,34 @@
+Run Terminal Help ie a nexus-release-0,4,9-jt-10.4-container_1912
+~~ > hamess.html oil Mermaid Diagram ol Mermaid Diagram
+GQ core D crates > nexus-app > @ builds
+
+1/7 Compiles the engine to WebAssembly and packs
+2
+
+3 use stdrspath::{Path, PathBuf};
+
+4 use std::process: :Command;
+
+5S use stdss{env, fs};
+
+6
+
+7  n base6a(data: &[us]) -> String {
+
+8 const SET: &[u8; 64] = b"ABCDEFGHIIKLMNOPQRS
+9 data.chunks(3).flat_map(|c| {
+
+10 let n = u32::from(c[@]) << 16 | u32::fro
+11 | (0..4) .map(move |i] if i <= c.len() { ch
+12 }).collect()
+
+13°)
+
+14
+
+15 fn main() {
+
+16 let out = PathBuf::from(env: :var_os(“OUT_DIR
+17 let crates = Path: :new(env! ("CARGO _MANIFEST_
+18 for name in ["nexus-engine", "nexus-jt", “ne
+19 println! ("cargo:rerun-if-changed=build.rs") ;

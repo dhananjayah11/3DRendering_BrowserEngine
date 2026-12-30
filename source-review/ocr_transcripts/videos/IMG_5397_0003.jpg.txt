@@ -1,0 +1,31 @@
+. = 7
+0 Fee Gm Setection View Go fun Terminal
+Help Pa ee ys
+o— — © renetettemest © haraahond aes — Gt wocge -
+Dlegam a Mera
+QQ EBSCO >> natngnegn Oleg © spars 2 belibenginaget KG vende a
+ivan 28 elseetares Scones peng ines MEN RUE ESTER Ung Oy LOIS Cat Cone AE musty —
+pt 3 Servoractionoreterence = "stop nt ? MOMS#P” 8 enough (after “rustup target add waeas2-tnknemn- enka). a
+any
+| vee 4 Seqzpai = "Seov:uSeNPROFILE\.cane\bin;tenv:PaTHt
+ee
+. ((ruste -w) -match “host: .*-gnus") (
+8 = : lage) (ruste --print sysroot) “Lib\rustlib\xss.
+Poa | Se Gre sinter) (rca at See)
+tol needs an assexbler ora eae ad
+(0 na jelojpon = ‘Stools = “Senv:LOcALAPPOATA\neus-build™ ‘the GA Liskarulstaniles the results
+Faces a New-Item -ItesType Directory -Force “$tools\lld" | Out-mull
+2 Copy-tten “sbin\llve-ar exe” “$tools\dlltool exe” Force
+cd Copy-Item “$bin\rust-1ld.exe" “$tools\l1d\ld.exe" -Force
+F Cargo tock 1s Senv:PATH = “$tools;$env:PATH”
+lec Seni ig sts rae“)
+©. as)” If (Sargs.count) (cargo @args } else ( cargo build --release -p news-
+a BR hg er *
+ee ‘Sviewer = Get-Childiten target\release\build -Recurse -Filter viewer.htal | where-object *
+ie a Copy-Tten $viewer.Fulllane ..\tests\viewer.htal -Force L Felten -lite “cece” | Stag
+semoommon 2 >)
+on 2D | _ exit suasvexrTooxe
+© poecooes-sonf| 2% >) Finally { Pop-tocation )
+om.
+.
+¥ extention

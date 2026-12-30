@@ -1,0 +1,34 @@
+— CO ’SC'=-—
+ER Seaton View Go Rin amin lp © > pemureae 049.9 104-contina 1952 O-e Boone -
+Be od Se ne 7 ery ia
+vem BSCO ‘© HOw:Tound > ™ 6 Nenu howto bul rn and text. :
+Q| Sas 1 @ tea: he to build, run and tout
+¢ Sie
+ne thhessieg.Taaecentaes. OMEN bce
+P Sas » late the test sindow (nonis-engineee') |
+> = tose to ryton oe tml
+= RSs outdo So St
+Be ST SS oA ate oy mmc ero to rome tt sn st mae he nt te wees
+Bo Soames SSS A 2 me cre ao gre We St Sin ass S&S rst ge in a
+S Ss cue
+Anategees MOD mle
+Come 32 inthe pocket fate fp Perse:
+Ceap 9 so ea core\utts-egin. pet + bate
+© 42 Powershell -ExecutionPolicy Bypass -File core\build-engine.pst test --workspace # bulld
+——_ 42 Powershell -ExecutionPolicy sypass -File core\build. -engine.psi test --workspace # tests
+CMAN 4) The build makes ‘eore\tanget\release\noms-engine exe”.
+ep SENSE terias:
+pace ee ie “eee ee —
+ieemom Rh Seyerae se re i oo ee
+ld weftes te sci to m “egies oe SHS a ist meee
+omen Ine llc artns the Serie my cae awe cn =ooee
+; 2 icant tangle) cRecurse -Filter engine.js | vhere-object Fullliane -1ike “*nemis-spp**
+mene me tintin cannons ere it eet | Soehed AMES UN Saray: | eet
+rf st ateiotere) et | letiarreesrn
+=e fle: la ea eerie era
+Ss $4 {10.File}:striteallText(“Srw\nexus-engine.js", $s,
+Sumsoyoue |
+Seer ee eee ne
+© README-DA9. md [ol erecberrel «bool inndsncolt rt pl moter orem
+Cmmmeas eases nm ele with ¢ rer : a
+Omonns by  cieagapalsleimusermeentenbuntaanhols tneetienele achat Mae L...

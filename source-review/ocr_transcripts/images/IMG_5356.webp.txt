@@ -1,0 +1,42 @@
+e Edit Selection View Go Run Terminal Help © > hexus-release-0.4,9-jt-10.4-container_1912 G-@ bOOD@ - oa
+Explorer +» ® Nexus test harness ® harness.html ® mains % cil Mermaid Diagram ol Mermaid Diagram @ shapers @ renderers
+nenus-release-0.4.9-t-104-cont.. (§ Pa CG G core > crates > nexus-app > ste > @ mainuts
+" = 42 fn wear (log: Amut Optionestdrtfst Files, data: PathBuf) «> Result<(), Box<dyn Errors> { =—
+~“ saesecS
+vane es } iter
+2 aaa e7 fr main() { —
+CS S| lt tate = sate folder()s =
+: = 8 let _ = stdiifstrcreate dir_all(@data); a
+; © builds 90s Let_ mut log = stdstfs:sFiles:create(data.join(“engine.log")) .ok()s ipem---—-
+® Cargo.toml 91 | if Let Some(file) = @mut log { let _ = writelnl (file, “Nexus Engine {}", env! (“CARGO_PKG_VERSION")); } ee
+\ nenus-contracts 92 | if let Err(error) = start(&mut log, data) { peer nT
+vise 93 | | eprintin! (“{TITLE}: {error}");
+® tiss 94 =| | si let Some(file) = &mut log { let _ = writelni(file, “problem: {error}"); }
+Ss | | stds sprocess: sexit(1);
+e a 96 | } r
+\ nexus-engine 7 } I
+v we 08
+® agentrs 99 «6#[cfg(test)]
+® libs 200 = mod tests {
+3S pagejs 201 use super: :origin;
+102 |
+pri 103 #[test] fn origins_match_what_the_browser_reports() {
+CE 10a assert_eq! (origin( “HTTP: //Host :80/ait/b?c").as_deref(), Some(“http://host"));
+cee 205 | assert_eq! (origin(“http://10.0.0.1:3000/#/x").as_deref(), Some(“http://10.0.0.1:3000"))s
+© Cargotoml 106 for bad in [*file:///c:/x", “http://good@evil/", “http:///x", “http://a\"b/") { assert_eql(origin(bad), None, “{bad}");
+ nexusjt 107 }
+examples ws}
+@ jt.dumpss
+Y src
+®@ compressss
+@ libss
+pei
+© pmiss
+®@ readerss
+®@ sceness
+®@ shapess
+™ tests
+e@ ® decodes
+> Outline
+2 Tene Ne
+CEN im kot? Spacess4 UTES LF () Rust B OQ

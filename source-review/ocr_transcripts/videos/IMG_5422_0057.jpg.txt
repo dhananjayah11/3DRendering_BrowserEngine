@@ -1,0 +1,35 @@
+we eS
+Ese A) Function expectedResponsetype( type) {
+
+129
+
+= | return falses
+A-FIRST-PRO_. 1222
+SCODER-ROA = Function initsync(module) {
+ramesom 8 Sf (asm Ime undefined) return wasm;
+powsDEMO. ©
+aa = 4 (module I= undefined) {
+
+Af (Object.getPrototypeof (module) === m
+
+ence up ({module} = module) a —a
+meses 120 } else {
+7 as console.warn(‘using deprecated parameters for “initsync()"; pass a single object instead”)
+dectestcis es pee
+ae i
+— 135 const imports = _wbg get imports(); 7
+coche 1236 if (1(module instanceof WebAssenbly.nodule)) {
+ange 237 ‘module = new WebAssenbly Module(module);
+pasting 1238 }
+
+19 const instance = new WebAssesbly.Instance(module, imports);
+mad = 4 return _wbg finalize init(instance, module);
+rd s202
+zd 2e let __sbg init, promise;
+BRUM 2200 | soyur function pg fat (madlle or_ path) {
+acon «1205 46 (ase t= undefined) return vasa;
+0ms 1206 ‘Sf (_shg init promise <= undefined) {
+: Fed slog, Sokt_gromise = ze it Pap apes’ ~ path);
+facies scatch(() => { _yhg init promise =
+: — ) seg Sait_promise. undefined; })3
+MEOAT end 2250 —

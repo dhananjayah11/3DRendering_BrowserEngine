@@ -1,0 +1,35 @@
+Ss
+fe ER Stein View Gohan Terminal) © > | ors-release-049.j-104-containr 1912 __ ES BOOS 0
+vem.8&CS cre > crates > nenus-engine > sre > 48 page)s >. = oo
+| 2 Fetch = function (..« ——
+| v= a ewer ance, — ae al =
+oe SS D)ccateh(() > 4); =
+’ cemnapp ‘66 return answer; ,
+Sa e , omg
+Oe wann /
+Oran w>>> The Default Viewer: when it draws, and its camera, rts calls are passed on unchanged.
+e 7 tee canes alice 0 efualtvesrcheare «fale, projection = nals sia ot
+‘pes contrcts n fet iene! inet uae yoe a atElenent A TNayer.contains(canvs) M8 IIcanas,closest(VINR) 68 test ——
+™ oy ‘= canvas => canvas x Unavcube|pice/i.test S=———
+‘x 73 st defaultviewercanvas = QO» [.. document queryselectorall("$(VIEWER) canvas*)].find(isdefaultviewer); SE
+ean 74 action deFaultviewertirks(clears) { —
+© Capote 3s ie comarca, clare =
+~, 7% (defaul tviewersince) return;
+per 77 defaultviewersince = perfornance.now(); :
+ase 78 ueuunicrotanstnas frame? but still before the browser shows it, so both pictures turn together : a
+agentrs queueticrotask ae
+Sebns Es Se = Petra na), td = sn - arc, dee eetecneney | —
+asm defaultviewersince = 0; 7
+© performances a defaultviewerclears = false; —
+if return; ==
+—— = poly med Viewer vorked{wortead)) —==
+coast ss Sf Gwoectin ar OS gn aes samy :
+mea 5 SF (ahang) ( conceliadatinerae(fram)y fame « 6 des) |
+oe o } :
+© compress . Ds -
+ous Be mag hands Ats camers'to the graphics card in a block of 144 bytes: projection, view and position.
+© packets 94 st CAMERA SIZE = 144;
+}, name, [target, a, b, start = @, length) {
+pa © £ ierpelotcaren eee Tanen jhufferoata") engine? default viewr_recetved(pertoreanceton())3 retrng } =
+const tuffer = gl,getParaneter(g].UNIFORM_QUFFER_BINDING)
+=e 4 if (came =e “bufferdate”) {

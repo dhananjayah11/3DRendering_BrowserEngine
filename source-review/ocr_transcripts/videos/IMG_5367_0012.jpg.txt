@@ -1,0 +1,39 @@
+s
+QF Edt Selection View Go Run Terminal Help © > | em relesse-0A9-f-104-container 1912 = G@-ve Bi e
+Oo ~ © Mensteshamess © hamesshint sd Memald ogame Memsidiogam — @ spans Orendemen 1 page X
+veem.% & CQ core >crates > nexus-engine > sre > 38 pagejs >... =
+a - .send = function (4
+Q ven ts “emsvoadevendistensr(-loaaeng’s (cs (77-07) =
+ri cS 3s Yo { once: true })3
+Y nemw-app s ama raat A ares)s
+ver a _
+2 é@ane 58 const pageretch = window. fetch;
+eee o const GA, © paren etch. apply(this, args)
+- Hom), answer = pageretch.apply(this, args);
+B a a answer.then(async => {
+© ens contracts @ const body = own(r.url) && isText(r.headers.get(“content-type")) ? avait r.clone().text() + ull
+vec 6 requested(r.url, from, hasTickets(body));
+ase @ || yyreaten) > 0)
+© Cargotom! = he > Os
+ nens-engine =) Maat I
+vax eae
+agentes © | // ---- the Default Viewer: when it draws, and its camera. Its calls are passed on unchanged.
+ems 70 | let defaultviewersince = 0, defaultviewerClears = false, projection = null, view = nulls
+mn const cameras = new WeakSet();
+(© petommancess  72—«=«—Const sDefaultviewer = canvas => canvas instanceof HmLCavastlesent && Ilayer.contains(canvas) ih IIcamvas.closest( WIENER 8 t/mmecubelpichét
+73 | const defaultviewercenvas = () => [...document .querySelectorAll("${VIEMER) canvas )].find(istefaaltviewr)3
+vipers 74 | function defaultviewertiorks(clears) {
+i cad defoultviewerclears ||= clears;
+© Cargotom) 76 if (defaultviewersince) return;
+¥ neaejt 7 defaultviewerSince = performance.now();
+~ examples 78 // After its whole frase, but still before the browser shows it, so both pictures turn together. =
+ftsumpss 7» queventicrotask(() => {
+Ge 20 ‘const now = performance.now(), worked = now - defaultViewersince, drew = defaultviewerclears;
+a a defaultviewersince = 0;
+perma #2 defaultviewerClears = false;
+Ons 3 4 (lengine) returns
+© pacts 4 engine.default_viewer_worked(worked)
+© pmiss 6 4 (\dred) returns
+© stan 26 Sf (engine.default_viewer_drew(now)) showrimes();
+Ones 7 Sf (projection && view && engine.follow(projection, view)) {
+© tapes * 46 sriouse()s | eancathatontbanGeamatGnenets Gnas « Os dest, >

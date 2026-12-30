@@ -1,0 +1,33 @@
+a
+70 EH Senco ew Gon Teint ey > [seurreeg oem OS
+eee eee a er
+vaem.&% & CQ = core crates > nexus-engine > src > ®@ performance.rs a
+QT eS 21 struct Click { &
+va 2» 7/7 Nexus is still waiting for files. ee a
+ge 30 loading: bool, 7
+Y neus-app 31 //1 The user has done something else since, which can make the Default Viewer draw as well.
+ve 32 | over: bool,
+P Cann 3} '
+B = z #[derive(Default)]
+© Cargotom!
+36 pub struct Performanceagent {
+———oe 7 clicks: Vec<click>,
+= 38 ‘shown: Shown,
+Obs 39 /// Files belonging to the open eyes, whether or not Nexus can read them. ;
+© Cargotom! ) requested: usize,
+Y nenss-engine a /// The Default Viewer received shapes that it has not drawn yet.
+fer a2 neu_shapes: bool,
+a /// Work since the last picture of each.
+= a nexus_work: 64,
+libs 4s default_viewer_work: £64,
+s 46 ‘touched: optioncf64>,
+a7 }
+sonderecss cd
+35 showers 49 /// “hours:minutes:seconds:milliseconds” I
+50 pub fn clock(ms: £64) -> String {
+— 1 let ms = ms.max(@.0).round() as u643
+» neni 52 ‘Format | ("{:02}1{:02}:{:02}:{:03}", ms / 3600000, ms / 60_000 X 60, ms / 1000 X 60, us X 1000)
+Y examples 3 }
+es ie yh Chick {
+—_ 4 [27 im org hv Dn on rman ur sl eth cre ie ce
+Cts cd ie let end » if self. loading { f641:0Ax } else { self.nexus.into_iter() .chain(self.default_viewer) folé(eedt.at, ‘fetzman) 2

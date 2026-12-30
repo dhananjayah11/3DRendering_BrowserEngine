@@ -1,0 +1,34 @@
+2
+2 Fae tae Saeco View Go Run Teminal Help © > neurone 048} 04-2 ove we ¢
+o= = Creuatanen ohana — ara KN ge | mage OD a
+vem BCG — eaersion > contents >.
+Q vee 1 >
+fi 22 “fenctlon aunt() {
+~tecteretomes. ara ||| cont fleeput = decent resttlannt ape
+» Vom 2 || flatnpestype « "Pile u
+pve fou | | | tatatnptsaceee = gee, =
+Snowmen) ||| siamessin «ten =
+Samamsmmon.| 2% | | | *tlatpeestd + Samael -ite-tope'y
+B in const nporenaton = dcinetcresteenent(“btton)
+CRMs 75 Amportsutton.type = “button”;
+# OECD. 79 {mportoutton.textcontent = "open sodel in Nexus";
+S mowamesuou. ‘0 || importnittonsd = “nnu-laport-meel"s
+Semcowvoma. Sl erent rer al,» at.
+= const file » flletnput-Fies Oh fiedoptsties[os fAedepat.vaan = “Ys
+au SF (elle) returns,
+0 entanjon “ Pa
+emus scqqsttion 486 const result = await ior errgpeeaaonn
+Caepeas| a {f (qeeltctctloasapes Tl rescicamrsings-logts) alart(‘manm lead s(renit¢Stnas, Sat Sas of SS SSE
+pee = } catch (error)
+5 om enscleserror[Nens) import falled, eror)s
+) pancme t alert("Mexus: $(error.message)”);
+ln amnoengeae ) !
+com a Ds : \
+| nenopaaoe sou_—_—_—|_vver.appedchtd(closenutton
+[samneppeeie as ‘herr. ppendidUmportouton)s ;
+[semepamatrs. SF hawaii
+ed console.Snfo("{lews} mounted; Default Viewr renderer has not been sodified.")s
+(8 mensrondoms = 19) rafreshautchodels())
+‘a aanwscens sag yasenn.clearQs
+1S pens selection js sen schedulezyesync()5
+lea jeer return trues

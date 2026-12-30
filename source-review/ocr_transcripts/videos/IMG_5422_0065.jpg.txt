@@ -1,0 +1,32 @@
+ee = (async () =>
+128 e
+2aee | SF Chany the ans eetContext hatha", entlalias: true, alpha: true })3
+1289 engine = pny bin eae Na a |
+EO. se | const elas o-t 2
+ON azn ‘Sarswith = Nath.round(canvas.clienticidth * devicepixelnatios
+mn) ie ‘canvas height = ‘Math.round(canvas.clientHeight * ‘devicepLenlatae)s
+OA, «1283 engine.resize(canvas.width, canvas.height);
+wu. se engine.paint();
+me
+= Tcejanett * File opened before the First observation is Fitted to the right shape.
+= pope Mstzecbeerver(size).observe(camas);
+3300 realy.catch(error => { status.textcontent « “nous could not start: ~ + error.sessages })3
+2301
+3382 async function open(File) {
+303 | Gf (Ifile) return;
+2 1300 aaait ready;
+3305 status.textContent = “Reading ${File.name}_-; ]
+1306 const bytes = new UintaArray (await file.arrayouffer());
+3387 / Lets the message appear before decoding, which holds up the page.
+" 3308 await new Promise(done => setTimeout(done, 30));
+Be try {
+3310 const shown = 3S0N.parse(engine.open(bytes));
+Bu Status.textcontent = “${file.name}: JT ${shown.version}, ${shom.parts} parts, ‘${shown. triangles.totocalestring()} triangles, ${stme.a
+1312 + (showm.swarnings.length ? ~ — ${shown.warnings.join("; ")}" : “*);
+1313 paiot()s
+HR 21s catch (error) ( .
+mm «08S status textContent = ~${File.nane}: ${error.message || error)”;
+2316}
+wy }
+er
+eT eT ee Re es ee ee cee

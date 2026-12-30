@@ -1,0 +1,39 @@
+: a
+%@ Fle Edt Selection View Go Run Terminal Help © > nenus-release-049-t-104-container 1912 e-~@ 3
+o= 5 me Sheil Mamaia of emaicupan Sagas Smliin | ome x
+vem. && CR core > crates > nexus-engine > sre > @ lib.ss i 7
+QT cS 3 mod page {
+¥ cates ae pat ele ee ery eres yr cep ree {ets sree er snover (sume, Ry 9p) Po
+> [lS 173 | Pub fn hover_over(Gaut self) -> bool { self.renderer.hover(Wone) }
+vee 174
+275 pub fn orbit(@mut self, x: #32, yt £32) { self.renderer.orbit(x, y)s }
+> Pers! 176 pub fn pan(Anut self, x1 #32, ys £22) ( self.rendererspanca, 9); }
+R a v7 | ub fn zoom(Gaut self, factor: £32) { self.nenderer.zoom( factor); )
+© Cagotomt 78 Pub fn reset_view(Qaut self) { self.renderer.reset_view(); }
+© nexus-contracts 179 Pub fn toggle edges(&mut self) -» bool { self.renderer.toggle edges() }
+vec 180
+asi fn carry_out(Gmut self, actions: Vec<Do>) -> string { ;
+azn 1s2 | let (mut downloads, nut rows, mut draw) = (Vect:new(), Value::Mull, false)3
+pe 183 for action in actions {
+——— 184 match action { fi
+ae ass | Dor:Download { key, ticket, wanted } => {
+4 195 // # File already on its way is only moved to the front. j
+7 || | 3et we = saftey. insert (eyclone() eter , :
+recs 188 5 (“fms/fmsdownload/{}?ticket=(}*, ur encode(&file_name(&key)), url_encode(Sticket))); oe
+4 etme 20) | | 4 urt.is, some) vfssiens { doumloads.push(json!({ “key: key, “welt url, “wanted”: wanted }))3 }
+190 }
+— 191 | D0: :Draw => draw = true,
+5 viewers 192 | DorsSelectRows(r) => rows = r,
+© Casgotomi 193 | ' »
+- ost 194
+~ examples 195 | let mut problem = value: :wull;
+5 196 if draw {
+o— 197 Jet start = now(); :
+= 198 let drawn = self.agent.drawn();
+© compresses oS for key in &draun {
+Os 200 Af self.renderer.has(key) { continues } oak Z
+© packers Jet Some(model) = self.nodels.renove(key) else { continue
+Opis = Af let Err(e) = self.renderer.uplosd(key, model) { problen = jsonl(e); }
+© resderes 203 1 idacaat i yilighted) = placed(}, highlighted
+© sapen 296 for key in self.renderer.free_sbove(HEMORY_LIMIT) ( self.agent.file missing(Qkey)s )
+= » tests 207 self.performance.nexus worked(now() . «tart\+

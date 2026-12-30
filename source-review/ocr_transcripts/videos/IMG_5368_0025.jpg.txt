@@ -1,0 +1,36 @@
+ee
+Explorer © Neus testhamess © hamessihum! | tl Mermaid Diagram «Mermaid Diagram (Cioran Cretan | 8 popup X
+vem-B&BCS Soy” TURES P neus-engine > sre > 38 pagejs >. . "
+vee =
+Y cates 202 Towser adds the user's own sign-in,
+¥ eeusapp 203 ond(File) {
+Vee 208
+> mer anit (File.url, .baseunt),
+y PageFetch.call (window, new url, document .|
+© Cargotomt 208 2 throw nex EFrOr(the server anoered S{scaptase seme oT —
+Y nems-contracts 209 wait response. arrayBuffer(); —
+vo 210 wl, from, true); —
+e 211 harCode(...new Uintearray (buffer, 0, Math.min(8, buffer.byteength))).. ‘throw a —
+sae 212° ead ? “unshife + “push"]({ key: File.key, buffer })s ))-startsiith("Version “)) throw new Ervor(“not a 3 file"); =
+vac 215s left out because it carries a ticket. —
+= 216 = C-download: ${error.message}"));
+bs 217 -mg(File.key));
+218 ading--; dowloadiext(); }
+‘performances 22 =
+5 220 20) { while (domloading < 5 88 files.length) download(files.shift())s )
+2a a
+3S viewer js 222 # the Default viewer. nile |
+© Cargotom! aat-createtlement(“div"), canvas = document.createElenent(“canvas” = docunent.create€lement (“div”); —=
+nous jt m e-crasteclenmat opr, times = document .createElenent ("div"), button = docusent.createtlement button’);
+~ examples 225 gine”; i
+jtdump, between of the Defi iit Viewer (1) and its view cube (100).
+$ Fs style, | poeta “sbeclute”, ineets "0", Zindex: "30", display: “none”, pointerEvents: “none” Ys |
+ae 228 --sbfe, { position: “absolute”, inset: “o", width: "100%", height: “1e0k", touchtction: "none", pointerévents: “auto” });
+Compas 29 ey { penitions “deatatar, rheies “Ope, bottoat “ipa, sande: “ie, deplay: “flex”, fletdrectiens “ctl, gipt “ipry Gligenee ae
+Ons ,
+© packets a See ( puctrtesi “mice “1ipx sans-serif", padding: “3px spx" });
+© pmiss 232 tbutton.clonetiode();
+‘S=— 2s Listener(elice, (> { edgesoutton.textcontent = engine.toggle_edges() ? “Edges J" : "Edges"; paint()s })s
+be 225 «suman -createtlement(*select”);
+aren 236 st, sty/le, { potntertventss “auto”, fonts “11px sans-serif" });
+™ tests 200 «= Aalst Sle mn Dn ea

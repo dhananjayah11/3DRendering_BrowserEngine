@@ -1,0 +1,42 @@
+Nm er A “© HeMess Atm S matnrs % all Metmaid Diagram of) Mermaid Diagram
+% & CQ core > crates > nexus-app > ste > @ mains
+1 //\ The window around the engine. It opens Easy Plan in the system's browser engin
+2 //\ Windows, WebKit on Linux and macOS) with the Nexus engine built into the page.
+3 WI [cfg_attr (windows, windows_subsystem = “windows )]
+4
+5 use stdsserrors:error;
+Sh 6 use std:sio::write;
+7 use stdstpath: :PathBuf;
+8
+9 use tao: event: :{Event, WindowEvent};
+1@ suse tao: :event_loop: :{ControlFlow, EventLoopBuilder};
+1i-—suuse tao: :window: :WindowBuilder;
+12 use wry::{WebContext, WebViewBuilder};
+13
+14 const DEFAULT_SITE: &str = “http: //10.22.134.58:3000/";
+15 const TITLE: &str = "Nexus Engine";
+16 const ENGINE: &str = include_str!(concat! (env! (“OUT_DIR") » “/engine.js"));
+17
+18 = /// “http://host:port™ as browsers report it, or “None” for anything but a plain web a
+19 fn origin(url: &str) -> Pption<string> {
+2@ ~~ let (scheme, rest) = url.trim().split_once("://")2?;
+248] let scheme = scheme.to_ascii_lowercase();
+22 let host = rest.split(['/', ‘?', ‘#', "\\"]) -next()?.to_ascii_lowercase();
+23 let default = match scheme.as_str() { "http" => “:80", “https" => "3443", => retu
+24 let host = host.strip_suffix(default).unwrap_or(&host) 3
+25 let plain = |c: char| c.is_ascii_alphanumeric() I] “-.:[]_".contains(e);
+26 (thost.is empty() && host.chars().all(plain)).then(|| format! (“{scheme}://{host}*))
+27 +}
+; /// The first argument, or the first line of ~site.txt” beside the program.
+30 ©= fn. start_address() -> String {
+34 let saved = || std: :fs3sread_to_string(std: renv: :current_exe().ok()?.with_ file name(™
+22 -and_then(|t| t.trim_start_matches('\u{feff}') -Lines() map(stes:teim).find( PRP &2.
+33 stds senvssargs() nth(1).or_else(saved) .unwrap_or_else(|| DEFAULT_SITE. to. owned())
+a}
+~ lder() theuf {
+26 = fn data_fo -> Pa
+27 “pra * |name| stdssenviivar_os(name) map(PathBufs strom); z
+38 var("LOCALAPPDATA"),or_else(|| var("XDG_DATA_HOME")).or_else( hh Some(var¢"HOMe™>2. joing
+39 unwrap _or _else( stds envi itemp_dir) .join("Nexusengine">
+“mo
+Al

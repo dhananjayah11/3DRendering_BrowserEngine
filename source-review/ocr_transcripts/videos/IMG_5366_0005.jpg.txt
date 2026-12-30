@@ -1,0 +1,37 @@
+@
+%@ Fle Edt Selection View Go Run Terminal Help © > | nenus-elease-049,jt-104-container.1912 SS a.
+o- "© Nenstesthamess © hamesshtm! all Mermaid Diagram sd Memaid Dogri — @ shapers @ rendwerrs © es %
+vewm.B OCG core >crates > nemus-engine > sre > © libss iL 7
+Qt ae 2 ieee a
+Y cmmes Sd }
+> [a
+e 52 111 Every wethod that changes something answers with what the page has to do next, as 2s0W.
+= 3 ‘#[wasm_bindgen]
+> = 54 impl Engine { |
+O buts ss ‘#[wasm_bindgen(constructor)}
+:: a 56 pub fn new(gl: web_sys::webGlanenderingcontext) -» Resultcéngine, JeError> {
+ mesus-contracts 7 | let renderer = Renderer: :neu(glow: :context: :from_webgl2_context(gl)).map_err(fe] IsError: :new(Ge))25 _
+vex 38 Ok(Self { agent: agent: :default(), renderer, performance: Performanceagent: :default(), models: Hashttap::new(), busy:
+ens z ,
+‘© Cargotom! 6 1/1 The browser took the graphics card away and gave it back enpty.
+© nemss-engine 62 pub fn restored(&aut self, gl: web_sys: :WebGl2Renderingcontext) -> Result<string, IsError> {
+Ys 6 self renderer. restart(glow: :Context: :from_webgl2_context (gl)) .map_err( fel Is€rror: :new(Se))25
+an 64 let models = &self.models;
+6s let actions = self.agent.fetch_again(|key| Imodels.contains_key(key))
+5 = | | 0k(self.carry_out(actions)) :
+[© pertommancess : 65
+@ renderers oo Pub fn response(&mut self, body: &str) =? String { let d = self.agent.response(body); self.carry_out(d) }
+JS viewerjs 7 | pub fn report(&mut self, reports &str) -> string { let d= Self -agent .page_report (Rserde_json: :from_str(repart) umerap_or-default()}: “
+© Cangotoms nm | pub fn row_clicked (Smut self, row: &str) ee te Self agent.rou_clicked(Sserde_jeon::from_str(ces) .amrap. or. default())s se
+- acm 72 | Pub fn toggle view(@mut self) -> string { let d = Self.agent.toggle_view(); self.carry_out(d) }
+3 pub fn clicked(Gmut self, x: 132, y: i32) -> string {
+a os | let d= match self.renderer.pick(x, y) {
+© indumpss 5 Some(Picked: :annotation(id)) => self.agent.annotation_clicked(&id),
+» a 6 Sone(Picked: :Part(File, place)) => self.agent.part_clicked(soue((&file, place))),
+© compressss 7 None => self.agent.part_clicked(None),
+O tbs 78 b é
+© patetss 9 self.carry_out(d)
+© pmiss 80 t
+© maton z fn decoded(Saut self, kay: &str, meshes: &[us]) -> string {
+© scones om ‘* let Some(model) = Mexus_knowledge: :decode_saved(meshes) else { return self.missine(key) };
+© capes a gel Cities ae

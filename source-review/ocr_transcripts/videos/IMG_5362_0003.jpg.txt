@@ -1,0 +1,43 @@
+s
+70 Fle Eat Seecion View Go Run Teminal Help © > | nevus-release-049;t-104-container 1912 __ BOGD® - 5 x
+a 5 Skewb © heat 8a x “sms |e | Ons as
+VY nemaretease OAS RIOAcom. 1 6 CO Core > crates > nexus-contracts > sre > @ burs
+cog a= 1 lfforbid(unsafe.code)} |
+S 2 A{derive(Oebug, Clone, Partialsa, q)}
+te be 3 cum meaner ( Unalspt(tring), atorae taplenentedstth str), tint 9
+ nemus-app 4
+v= 3 pub tratt Renderer {
+© min 6 fr Anitialize(daut self) -> nesulte(), wexuserrorss
+© atts 7 | Fr hesize(dout self, width: u32, hedghts u32) -> Resulte(), Wexusérror>;
+Bl 2 a fn render(Qmut self) -> Result<(), NexusErrors;
+(Cupotonl 9 | fn shutdown(teut self);
+Y menus-contracts a}
+vas a
+(Sl 32 @[derive(Debug, Clone, Partialeq)}
+© Cargotom! B Se a
+amas aie u pub dd: String,
+z 't Option<string>,
+= is | = comee [F325 26),
+Omen 7 pub visible: bool,
+ens 1 }
+5 pages 19
+8 renderers &
+28 viewers
+© Cangotont
+¥ neasjt
+examples
+© Réumpes
+vac
+© compresses
+ens i
+© packets
+© pms
+© readers
+© scones
+© stapes
+» tan
+eo © decodes
+> Outine
+By rae ae ee ee <
+x @oho —_
+rr

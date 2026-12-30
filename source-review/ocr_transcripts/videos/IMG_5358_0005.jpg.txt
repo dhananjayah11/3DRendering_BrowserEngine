@@ -1,0 +1,37 @@
+a
+Fie Edt Selection View Go Run Terminal Help a 20)
+OQ ~ © Newstestherness © harnesshtmi © maine X | al er ram el Mermaid Diagram — © shape
+V nemus-release-049-O4com.% & CO ‘core > crates > nexus-app > src > ® mains
+Cl) Gaz £2 fn start(loge taut epencncetdisfss File, data: Pathout) -» nesult<(), Soxcdyn Errors { ri
+S| = a7 2gf tindow = Windowouilder: :new().with_title(TETLE).with maxintzed(trve).build(devents)?; :
+Vere 48 let mut context = Webcontext new Some (data. join("web")))3
+a= 49 Jet builder = Webviewsutlder: inew with web_context daut context) ?
+P << > san rrp
+5 su swith_devtools (false)
+& one 52 swith_initialization_script (ENGINE.replacen(*_sITe_“, &site, 1))
+Cargatom! 53 -with_ipc_handler(move |request| { =.
+Y nemus-contracts sa [ Af origin(@request.uri().to_string()).as_ref() == some(Qsite) { let _ = body)
+vec ss 3
+e 56 ‘#[cFg(not(tanget_os = “Linux")))
+= 57 let view = builder.build(&dindow)?s
+SS se #[cfg(target_os = “Linux")]
+‘nemus-engine 59 let view = { -
+vse eo use tao: :platform: :unix: jwindowextunixs
+© agentes a | Use wry: :hebVieweuilderextunix;
+Oms e butlder.butld_gtk(window.default.vbox().ok_or(“the window has no content area”)?)?
+3 pees e h
+e 6
+a 6s let mut log = log.take();
+© sendesecss 6 let mut shown = string: :new();
+5 vieweris 67 —_events.run(sove Jevent, _, flow! {
+‘© Cangotomt cy | let _keep = (&view, &context);
+v ae o “Flow = ControlFlow: :wait;
+a 7 | match event {
+a n Event: sMindowevent ( event: WindowEvent::CloseRequested, .. } => *flow = contrelFlow: bait,
+Ss is z soit Value = serde_json::froa_str(&text) defaukt();
+v let message: serde_json:: . json: : .tuneerap_or-¢
+© compressse g Jet Line = nessage[“problen”}.as_str().aap(|p| format! (*probleat {p)")).orelse<it =
+Cms 2 let Some(line) = Be eet) G2 I> shoam) else reture 3
+© pocketss Af message("status"].is_string(: 7
+© pmiss g window. set_title(Aif Line.is_empty() { TITLE to_ouned() } else { foreatt(*{UTRE) ~ {Line}*) ds q
+= 4 Hh let Some(file) = &mut log { let _ = writelni(file, “fline)"); ) *

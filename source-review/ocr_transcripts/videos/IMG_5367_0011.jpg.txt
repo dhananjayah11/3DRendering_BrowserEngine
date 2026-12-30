@@ -1,0 +1,37 @@
+e
+2@ Fae Ea Selection View Go Run Terminal Help © > | poumedeeoaspiedcminew2 ssi Bi ®-¢
+a emetic aie er
+Vow. 8 CQ core >crates >nexus-engine > sre > #8 pageje >. .
+QO ven ae "amscecdeventtisteneSloadena’s (hiss oat) € a =
+ba ome ss ds { once: true }); =.
+Y neus-app 36 free seis, ae =
+vec 7 3 a
+> aaa! 58 const pageFetch = window. fetch; —
+a = ie et 5 "5
+B ‘© Cargotomt 61 | | answer.then(asyne => { 4 = :
+© seaw-contracts oe const body = own(r.url) @& isText(r.headers.get(“content-type")) ? await r.clone().text() : mulls —
+vec a requested(r.url, from, hasTickets(body)); =
+ens os ere _
+© Cargotom! 6 scatch(() => ())3 =
+Ps 66 return answers I
+a Ip
+agentss 69 | // ---- The Default Viewer: when it draws, and its camera. Tts calls are passed on unchanged. =
+ibs 7° let defaultviewersince = ©, defaultViewerClears = false, projection = null, view = null;
+4 cee ieoereneeaa z instanceof HTMLCanvasElement && Mayer.contains(canvas) && 1 ‘8 L/navcubelpick/ i.
+qudanaaetis 72 | const = canvas => canvas Icanvas.closest(\IEMER)
+B const defaultviewerCanvas = () => [...document .querySelectorAll(*${VIEWER} canvas”)].find(isdefaultviewer); ==
+PE 74 | function defaultviewersiorks(clears) {
+(oduay 5 defaultviewerclears ||= clears; =
+© Cargotom! 6 if (defaultviewersince) return;
+¥ ens jt 7 defaultviewerSince = performance.now(); <
+~ examples cy 1 iter Ss sake Fee een naa
+Reumpes cad queuetticrotask(() =>
+bg 20 const now = performance.now(), worked = now - defaultViewerSince, drew = defaultviewerClears;
+defaultviewersince =
+© compresses A Setenstviauareuaars sland
+ons 3 AF (lengine) returns
+© poten es ‘engine default_viewer_worked(worked) 5
+© pmiss * Af (Sdrew) returns
+© estes 86 Sf (engine.default_viewer_drew(now)) showTimes()s
+Ona 7 Af (projection && view && engine.follow(projection, view) {
+Pesapan sn = ‘passtouse();

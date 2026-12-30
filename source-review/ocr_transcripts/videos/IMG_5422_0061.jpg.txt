@@ -1,0 +1,39 @@
+7 <script
+
+ost S Jet wase_bindgen = (Function(exports) {
+mp ssyme function _wbg_initonce(module_or_path) (
+ecrunEaa_ «1262
+eomanon.. 1263
+resco. Set cost Saperts «oi. get teparta(}y
+7 ae Af (typet meduie_or_path ama ‘string! (typet Request axa ‘funetion® hile. se.
+ESO. iaey | medulé_6F_pati « Fateh (ndile aoa ar ele. or_path tatanceok Maqust) HY (peer te =
+mSDERO 1268 }
+1269
+
+12778 const { instance, module } = await _ dog iead(await madule_or path, iaparts);
+
+ai
+% un ‘Fetuiti _wh_ finalize init(instance, weduie);
+ss 273 }
+
+is coset {ike j, erty
+testis 1275 return 266i gi(_whg_init, Hs Sports) 5
+yess 3276 Ki — phate _: full })5
+
+227
+mp 1278 eéiist HG = [AGE EAA YHA SAAS AAFC / ARO HAE AGE (Sg ad AAC an fd Shana mmc
+
+1273 1/ ‘The stand-alone file viewer. “WASH afd “vasa blidget cose from bulld.rs. '
+= 1280 const cativas = docimeit .queryseléctor(“eativas*), status a mt gtianotea
+cd 1281 const Anpiit = decent .getElenentsyid(“File*), edges « decunent, i*edges*);
+al 32e2 let engine = null, frame = 6, iast = nullj .
+sd 1255 const paint = () => { iF (iframe) frame = Fequesthaiiationérase(() = { frame = 6; eagine.painttdi 3 ja
+i“ 284
+
+st ready = (async () =>
+
+us | mae swasm bindgen({ pA vintaArray.From(ateb(WiSh), © => evchareodent(@)) })4
+Sr. | const Gh = canins.poiccatest(amgie’, ( entiation: ‘true, alphai true })3
+Mhechue— 3288 © $F (4g) throw new Error(“this browser offers fo WebGi2")s
+nd 1299 engine = nes asm bindgen.engine(@l);
+tance 1290 const she (J

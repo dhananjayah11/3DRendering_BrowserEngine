@@ -1,0 +1,35 @@
+.
+— | a ot —
+oe ~ Sreeneteres [Ona ed hemaitoupem at a ae
+ve Baca Dre eee wmaldOogem On Cites
+= Peo
+re = | mentee fens arc ag) m
+a s22(tect by sages, 35
+ORtmen Pet a2(Qeut , 6/30, (Su jeADER_LON + 4) a8 22)5
+vm = | Sarat sega cop fronslcaatas bey
+i ——
+292 | afeest] fn parses. header (ins r cue
+wane oS ie et a la Sree naa sortie °
+= ejects truncated inpt() {suet parse fea(ocy 30) te are) ‘
+= = tet] fo rejects sepnnt ype nisatc) (
+panne 198 || et = parse $e(Rb).urarap()s
+co put saa(dest by Ftoc[O}.offeet as usize + 26, 73
+va a) ‘ssert_eql(f-sepment_info(W, Wf.toc(0]), ter(2terrort:sepuenteadernsmtch))s
+© cantons m | >
+© capatomt Bz ftom eect rated seme) (
+fee anes
+laa 2 9000s
+SS 205 assert(watches!(parse_jt(Q), tre(2terrors:outof¥eunds(_))))3
+aed S| amet to ejecta bal pte) {et mt = elas Mi) = 2 seer pre per, ‘er(terrerctmalisoyscrer 903)
+= Fond tenet] fm occurs. 3¢ 70.4 pander) {
+anodes Tet mit'b = sople()s
+oan ze Wf -20)-£11100);
+emwmmet Bt Sanco fom se" Wrsin 1.495
+—_ ZB cert iverson. farts ot rsen 38.0)
+blend m |}
+ood 25 | Meme) xfer porta cna ero)
+omen 26 ry
+ze 5h -cpy. frm set rsan9.3°3 ie
+ae assert! (matches! (parse peader(Wb), Err2trvorsstnaupportedersion())
+= mm |)
+oa 2

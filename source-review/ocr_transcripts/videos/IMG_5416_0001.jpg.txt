@@ -1,0 +1,36 @@
+.
+bela Renter eel Monon) SO Ize
+o= = © Moms tethamess © hamesthimt ol Mermaid Diagram td Mermaid Oegram =O shapes anges
+Q vem BBCSO wes > enginatengs >_ = =
+ver kat
+3 (erecta ene. sersion, epecce.vrsin
+p vege oT expected. foréach((mesh, 1) => {
+> data » assert .equal (meshes[i}i4¢, mesh.id))
+> release 20 | | for (const part of ( "positions"; ‘normals, ‘indces', “transforw’}) me
+2 see Bs, MTReesh(part]-Length mee meshes(t](pere] length A mesh(partevery(Gvs t) => Objct.tstes
+onan z |» =
+ee © | Sis tiealiy ~amatinaracoa eae aiemeee ee ays
+siciomeen | See mrt
+F Cangotock, 26 header..set (Buffer. from( "Version 8.1 3T" .padend(#e)));
+© ceed a” ‘assert. throws(() => Wenustngine.unpack(engine.decode(header.buffer)), /3T #\-i/)5
+é »
+Samm | 1130 my eth tin sue Sons 'ics ams se el eed
+S 3 const { map } = engines 5
+= 2 | cnet cet = CARY repent 3
+ARONTECTIMEDA. 32, assert equal wap. read(25an.stringity(( Ee
+Smmoaomamon 33, servicebata: { modelobjects! ( Line: (props: { bL_line.name: (ulvalues: (“Bolt \soeo‘] ), parents ( ivmtanas
+© esmesmstoo. D4 elateoectans Line: sitonteropert leit { selects [eat] )) "
+© occoomnoa : > —-)))» trve)s gies
+36 assert. deepequal (map-bytane( ‘Bolt \u00e9"), (°2ine"));
+Secon, 27 assert. depequa (ap. Linsof "evelXscbalt. $e", {'le'D 3
+oummsosen 38 assert .deepéqual (map.setvisible({"Line'}, false), [‘Xsevol&5cbolt.jt*]);. i]
+> extension » assert .deepequal (map .hiddenFiles(), [*XScvolXscbolt. jt"});
+tats 40 | assert.equal (map.read( ‘not json"), False); 1
+> mbes 41 conole.og( ‘engine tests passed");
+onli 42 ))()ucateh(error => { console.error(error)s process.exit(2)s ))s f
+Fang
+1 decoder testgs
+q
+© est
+7 meshes
+1s eipaesasese

@@ -1,0 +1,36 @@
+.— -ce © > nemae-release 049-11 02 Ove wocce —
+cote ~ © Mens tettamen © hares — 8 ema Xf Mma aman
+Vem. & CQ — wtrension > coment > . s
+Q vee Ee =
+fo cette | 1 elected 6)
+= = MAL fctlon sect ine (uid (
+Selectedines » vids)
+ amcoamecrune-oa_ 143 const ys = non Set(perts 7 parts fllesinder(ulds) | ()))
+‘Semumenmnon 4 ‘Tenderer slectany(Sheanmeshen wah it nest (mesh => mesh, |
+en 2 boa] ae filter a a TE sourcekey)) ap (eesh ©» woshs4d))5
+| -DECODER-ROA_ “ y
+= srrwame sa
+148 | // One watching row from each tree or table that Lists the Line,
+¥ const rae = (4 q
+ts | | const eyes « {sssdoeumer map(eye = eye
+ee ie | | (fm at ue en niles stale oe eet ee
+|smmegampl| 2 Const inTable = rows, filter(({ elesent, rect )) +> element elosest('{rales*raw'}) tr, ul-grid-rav!)
+is I] yes: sameeye = ee ea A ete «rec eft hp ¢ rat tnt 8 ean > rec tap
+ce) const wonted = List => list,fiter(raw => names:has(row, element, textcontent,trim())))
+femmes se | | cost tates er ac ; ae
+(ms memwengnewect 157 const holdshis = nade => node, queryselectorAl1(E¥E_SELEETEN)
+|o memsenginatant 158, I eta. quepniocmrsli(irelesrer), Ca gpa ormlty flan a u
+emma 1 | | tube tte nearest ancestor tht lds sort rot,
+pens engine an q :
+boos tet ville Cable A llstns(tabe)) table table garment
+‘ae + table
+[sacri 93 if (Itables;has(table)) tales, set(table, elewent))
+eerree Ses deturn tabtenstzeP (svtabesivalues)) 1 wanted) see, 8).ap(ra +> rovemet)
+Bacncmntoms =
+poems Jes | // the name cell of the first row in each tree OF table that shows one oF the Lines,
+‘s mcuwadecions §— soy function exaethows(uids) (
+e 1 it ‘sles new Hap)
+vt i ons .
+> imnce C of document (000)
+2 maosesss i" ' regeerons ann ain
+1 manos A + tluids, includes (uld) || Powsgettoundingéhienthect().helght) continuep

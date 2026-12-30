@@ -1,0 +1,39 @@
+kee _———
+@
+*@ Fle Em Selection View Go Run Terminal Help © > | nens-release-0A9--104-contsiner.1912 Ove :
+tb ~ Creel 2 Reainasmdctan | «aml | Ottapers — O renterrs—O ts X
+vem.B&C SO Core > crates > nexus-engine > src > @ lib.rs
+Q Vor 2 ihe oa,
+Y cams = ——— a r
+® we 33 euery inethod that changes something answers with whet the page has to do next as Ison.
+oe 53. ssm_bindgen) i.
+> © mains: = Umit
+O builds 55 #[wasm_bindgen(constructor))
+®@ sas 35 pub fn new(gl: web_sys: :hebGlaRenderingcontext) -> Result<Engine, JsError> a #
+. 7 let renderer = Renderer: : Context: from _webgl2_context(gl)).map_err(Je] IsError::new(e))?5 ,
+v= a 58 | ok(self { agent: pombe, co caer, petareees Performancengent: :default(), andels: Hashttap::neu(), busy:
+ems a
+‘© Cargotomi 61 1/1 The browser took the graphics card away and gave it back enpty.
+© nemis-engine €,_ Pub {a restored(Gaut self, gl: web_sys: :MebGl2Renderingcontext) ~> Result<string, 3srror> {
+vse 6 self.renderer.restart(glow: Context: *from_webgl2_context(gl)).map_err(Je] 3sError: :new(e))?;
+agents 64 let models = &self.models;
+6s let actions = self.agent.fetch_again( |key| Imodels .contains_key(key));
+a 66 Ok(self.carry_out(actions)) 4
+pagejs lo } I
+(© performances £7
+renderers 69 pub fn response(&mut self, body: &str) ~> String { let d = self.agent.response(body); self.carry_out(d) }
+3S viewerjs 70 rf let rar ig Ce atte eee fn spat me sec
+© congosond 71 pub fn row clicked(Smut self, row: &str) “Tet d= setfcagen. ops resto ict serde_ jon: strom steen)- cmap oe defasltOy sale ary
+- mens jt 72 pub fn toggle view(&mut self) -> String { let d= self.agent.toggle view(); self.carry_out(d) }
+z 73 pub fn clicked(Saut self, x: 132, y: 132) -> string {
+ox 7 oo
+RAuumpss Some(Picked: : => self .agent.annotation_clicked(&id),
+‘or x ‘Some(Picked: sPart(¢tle, pla Place)) => self.agent.part_clicked(Some((&file, place))),
+© compressss ad Mone => self agent .part_clicked(None),
+Ons 78 hb 4
+© packetss 79 self.carry_out(d)
+© pass qlee
+© metas a fo decoded(teut self, key: str, meshes: &[us]) -> string {
+e2 ” * Re
+© scones 3 Jet Some(model) = nexus_ knowledge: :decode_saved(aeshes) else { return self.missing(key) };
+© shopess a [eit

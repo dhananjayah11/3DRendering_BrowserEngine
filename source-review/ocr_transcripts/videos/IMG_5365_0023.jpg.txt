@@ -1,0 +1,35 @@
+_
+148 inp] Characteristic { J :
+= 19 x fn is(Gself, uid: Astr) -> bool { self. ids. iter() any(|id| uid.contains(id.as_str())) } -
+= -
+ars 152 imp] Agent { .
+- 1s3 11/ ‘he graphics card was emptied: fetch what the picture needs, forget what “lost” names. a,
+ear sa | pub sonra nape imp] rene, > py he Vec<Do> {
+ass *«files.retain( state] “state I= File::Ready || Ilost(key))s ar
+comma ass | | self .show(self.batch.clone()) 2
+7 138 Pub fn response(&mut self, body: &str) -> veceDo> { 7 ae
+».toml 159 const MARKS: [&str; 8] = [“PMI_UUID Key", “.jt", “.3T*, “childreninfo", “additionalPropertiesmap2”, “s veevents ", “Bll pare mw
+engine 168 if IMARKS. iter().chain(&["X2ejt", “aubeParent™, “fndeRelativetransform"]).any( {ml body.contains(m)) { retur veci{is )
+161 let Ok(v) = serde_json::from_str::<Value>(body) else { return veci[] }5 I
+; 162 let mut found = Vec: :new();
+ee 163 tickets_in(&v, &mut found); “
+4 164 let mut out = vec: :new(); e
+as 165 for (key, ticket) in found { =
+ormancess 166 self.tickets.insert(key.clone(), ticket.clone()); 4
+i 167 if self.files.contains_key(@key) { continue; } —
+168 let wanted = self.batch.contains(&key); h
+ze 169 self.files.insert(key.clone(), File: :Loading); .
+= ve | out.push(00: :Download { key, ticket, wanted }); 7
+ples Sy a gut characteristics = ica
+characteristics _in(&v, &mut characteristics); 2 -
+a ia if characteristics To welf -charactaraetits { self.characteristics = characteristics; out.push(Do::Drau); }
+7 if self.map.learn(&v) { -
+: 176 | self.names = Wone; as
+a7. Tapes ancl open. is
+Vec<String> = self.open_lines.. -cloned(). A s
+jexss 180 out.extend(self.show(joined)); a
+ess 181 out.extend(self.sync_eyes()); a
+a 182 3
+183 out =
+188 3
+odes aS

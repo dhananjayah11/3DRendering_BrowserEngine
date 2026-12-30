@@ -1,0 +1,40 @@
+~ ———— Ee
+20 em Senet Vw Go Reel © > | mrt 95:0 Ove 4 i=
+a= 5 CNet hein tema gan suelo Onin Cmts © pn
+vem 8ace ‘core > erates > nema > we > @ packets
+a ve Eh Greet at Ags n> ¢ =
+p v= ze Joy Sein Mocks maddeao} as 032, (3) a8 122, wf2} a 122)5 ) a
+voz ns 2c st x His watzel restaget(t) .map_or(e, Je] v es u22))
+_—v Be malate), sta), ele) ay
+Pena Sy
+B Pi m een) fo Neon ech M2], snk 2) >a {Str Aaa of neem tts wp
+comme
+a= BE 2s or pct tn pres the iat sack Jes th lava of “far he gts
+26 berate) fo hashte(e: W122], sends 32) > tT
+= 2
+: Beet pales far Lal Be este
+2 det s = lis usizel wpot(k) map or(@, [ul v as 32 & oxttFes
+ae coed \, Seis ee
+sheen a
+Yoo ae Ne etna stam sec,
+= ~sacae,
+copa as Shee ete ee 9, nr a
+~ ms Jet tail = rest.get(6).map_or(o, vas exh ef)
+=a = 2) aren tah
+s Me setpirrst, itr 2) and «<n
+ommen a
+‘= ze
+eae 0 efecest))
+a Bi Sites t
+© corgatont = ee ewer
+—— fad Pocket_bytes(m: 132, codec wt, words: &{u32}) -> veceut> {
+-_ bcd r let mut b = n.to le bytes().to_vec();,
+ome ze Spahcnta)s
+_—_ b-extend((words.len() 25 132 * 32).to le bytes());
+ones = for w in sors { uextend(uste leper )
+= >
+comet
+¥ a5 of
+“=a test} fo wove. o front rene recent, vlon(
+me 2 flenat] fs eove. fm front, remes, recent, salen
+| a

@@ -1,0 +1,45 @@
+aw es —
+
+Selection View Go Run Terminal [Comerery ee ws _ _
+
+SN  ———————— —
+
+< _ © hamessitm! all Mermaid Diagram «| Mermaid Diagram one
+
+Rece core > erates > nenut-engine > ste > 8 pages >. * pase x
+
+a Prototype.send = function (...args) { ‘
+
+Listener(“loadend", >{ “i
+
+: a (Wthts.respnsetype [| thssresponsetype aos “tag i istext(this.getn Ce
+is = ee from, hasTickets (body)); : fie Oe a
+ainss S& rer) { failed(error); }
+ads SS ue 3
+go.tom! = Pply(this, args);
+ae 38 = = window.fetch;
+
+39 function (...args) {
+rs oo Performance.now(), answer = pageFetch.apply(this, args);
+gotom! 1 smcr => { ,
+pengfan 2 = am(r.url) a isText(r.headers. get (“content-type")) ? await r.clone().text() + nulls
+
+© .url, from, hasTickets(body)); : d
+
+as
+an eS >is
+= oe 5 3
+= «
+formance ss. oe ]
+stoma re ault viewer: when it draws, and its camera. Its calls are passed on unchanged. a
+marie 79 erSince = ©, defaultviewerClears = false, projection = null, view = null; = -
+ae cercamnes nt) Camas instanceof HiPucanvasclesent &A llayer.contains{canvas) Wh Ilcanvas.closest{VIBMR) 8 > ==
+a 5 Srnnanas ~ © => [---document.querySelectorAll("${VIEMER} canvas” )}.find(isDefaultViewer); =
+nplles 74 tWiewertiorks(clears) { ;
+dumps. 75 Clears {j= clears; —
+
+76 ewerSince) return; =
+is Af shake frame, bot sill tafore the Wrswer chee Ses) sth igre Gre ta ==
+eo % pe eA =
+ad 21 exSince = 0; EZ
+dexss 82 esClears = falses =

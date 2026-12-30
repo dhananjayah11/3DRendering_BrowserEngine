@@ -1,0 +1,31 @@
+eS Se © > emma A 8104 con 2 ove neo
+r > SNeeetheree © hamentint a erat gem ema a a acl
+BSCE doe? ¥ mrwaMEsTUSmd > = 051 ppeine sng s is ‘— —_
+2 37 pipeline status =
+= 3 Siete of pocpat iiey aa eatarcangreae
+: er-part headers and
+7 - asic mesh payload validation.
+ae 8 - Symthetic miltipart parser test.
+°
+9 20 0 not amplenented yet
+= 21 = Live Default Viewer response capture/ integration.
+; 22-31 segnent interpretation or 3T decoding.
+; 13 - Geonetry/asseably transform extraction.
+= 14 - @u upload of decoded meshes.
+ae 35 = multi-part scene graph and production renderer integration.
+coginepet 16
+eck 17 aw Ady a veal decoder 40 st111 required
+son ne rnasery, esponse As a transport envelope. Its parts are byte ranges, not necessarily independently decadshle 3t files. A éecaier emt
+ae Jonaas reese cat 27 version, Segment Inyout, compression, and any vendor-specific transfer conventions. bo not concatenate er eelntanea
+payload bytes as vertex arrays.
+vend 7
+20 90 safe next capture
+ERREA. 21 tn DevTools Network, select “multijtsmiltisegeents/" and record:
+MENIATON-.. 22 - Response “Content-Type” including the boundary paraneter.
+fmsr-eno_ 23. - fesponse “Content-Length”, if present.
+Denon. «24 -—- Per-part "Content-Type" and “content Range’ headers, if DevTools exposes thes.
+—— * edact cookies, authorization, file tickets, signed URLS, and binary model data. Do not share production credentials or protected wade payloate.
+"5-00
+2 I
+4
+Pm,

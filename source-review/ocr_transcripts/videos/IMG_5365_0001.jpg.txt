@@ -1,0 +1,39 @@
+J Fie EGR Selection View Go Run Terminal Help > nenaewe Aspirin I
+C= Semen hittin dsm Sn is Cage
+Q ‘Y nemus-release- 049-3 bert OE
+- V/1 Decides what to dowmload, draw and
+oe 2 //\ page and clicks. Tt has no window or graphics code; the caller carries out 5
+e \—_—_, s use std::collections::{HashMap, Hashset);
+vec
+od © mains 6 use nemus_network: :{File_key, wetworktap}s
+O butts 7 use serde_json::{json, value}; 7
+BO capeent : ‘*{derive(debug, Clone, Partialeq)}
+‘Y nemus-contracts, 10 pub enum 00 { -d r
+Soe un /// “wanted” is false for files fetched ahead, before anyone has asked to see them.
+Ons 2 Download { key: String, ticket: String, wanted: bool },
+© Cagotomt B /// The files to draw, or which of them are hidden or highlighted, have changed.
+‘Y nemus-engine u Oraw,
+vec pty /// Click these lines in the page’s trees: “({"u": uid, “n": name}]". I
+, 16 SelectRows(Value),
+ms
+bs 1
+pagess 19 /// & File at one of its places in the product.
+perioomancess 20 -«-@[derive(Debug, Clone, Partialeq)]
+antl 21 ~— pub struct Placed {
+a | pb places sie,
+2B usize, *
+i a“ /1/ Column-major, in millimetres. ;
+- seus 2 | mb ats [F325 28), U
+~ examples 26 pub hidden: bool, : i
+© ptumps 27 ~——soptt highlighted: bool,
+oad wm} ‘
+© compresses of '
+‘#{derive(oebug, Clone, Copy, Partialeq, &q)) 2
+oe x cmm File { tooding, Ready, Unreadsble }
+e i
+onan FS sfderive(oebug, Clone, Default)}
+© seoderss 2, Struct eye { ulds Optioncstring>, texts: veccstring>, table: uss, Seon: string } :
+© sconess » file.
+II) Mat the server says about one annotation of a IT file.
+oa 3 Aberkveosing, clone, default, Partialéa)} ‘
+. ‘ tests ‘as struct Cherecteriotic { m.

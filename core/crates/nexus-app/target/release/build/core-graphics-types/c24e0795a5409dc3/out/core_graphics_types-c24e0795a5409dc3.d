@@ -1,0 +1,9 @@
+/Users/dhananjayahire/Downloads/Nexus-0.5.3-complete-source-review/core/crates/nexus-app/target/release/build/core-graphics-types/c24e0795a5409dc3/out/core_graphics_types-c24e0795a5409dc3.d: /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/core-graphics-types-0.2.0/src/lib.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/core-graphics-types-0.2.0/src/base.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/core-graphics-types-0.2.0/src/geometry.rs
+
+/Users/dhananjayahire/Downloads/Nexus-0.5.3-complete-source-review/core/crates/nexus-app/target/release/build/core-graphics-types/c24e0795a5409dc3/out/libcore_graphics_types-c24e0795a5409dc3.rlib: /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/core-graphics-types-0.2.0/src/lib.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/core-graphics-types-0.2.0/src/base.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/core-graphics-types-0.2.0/src/geometry.rs
+
+/Users/dhananjayahire/Downloads/Nexus-0.5.3-complete-source-review/core/crates/nexus-app/target/release/build/core-graphics-types/c24e0795a5409dc3/out/libcore_graphics_types-c24e0795a5409dc3.rmeta: /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/core-graphics-types-0.2.0/src/lib.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/core-graphics-types-0.2.0/src/base.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/core-graphics-types-0.2.0/src/geometry.rs
+
+/Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/core-graphics-types-0.2.0/src/lib.rs:
+/Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/core-graphics-types-0.2.0/src/base.rs:
+/Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/core-graphics-types-0.2.0/src/geometry.rs:

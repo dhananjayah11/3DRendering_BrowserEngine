@@ -1,0 +1,35 @@
+in Pw sh response(@mut self, body: &str) -> Veceoo> { .
+“@pP a2 Jet mut characteristics = self .characteristics.clone();
+pe choracteristics_in(@v, aut characteristics); i
+ns > 1 sclframpriencray pnfocharcteristics ( self.charecteristics » characteristics; ot.push(porsormys }
+= 6 prep
+= am 1Z,Parts that have just arrived, or were moved or consumed, under a Line whose eye {6 open. 4
+— | Pen: VeceString> = self.open_lines.iter() .cloned().collect()3 J
+7” Jet joined: veccstring> = self.map.files_under(Gopen).into_iter(). filter(kf lec
+. ed out.extend(self.show(joined)) 5 va
+tom! 121 out .extend(self.sync_eyes());
+™ }
+engine = Ln
+18a } I
+= uss
+J 186 fn names(@mut self) -> &uames { =
+es 187 self.names.get_or_insert_with(|| {
+jormance.rs 188 let mt n= Names: :default(); 7
+129 for (uid, name) in self.map.names() {
+299 | n.by_uid. insert (uid.to_owned(), name.to_owned());
+= 11 n.by_name.entry(name.to_owned()) .or_default() .push(uid.to_ouned())3 ’ a,
+192 3 E
+a 193 . =
+ples 196 | v 7
+~~ | ee 4
+fa self, uid: &option<string>) -> option<string> { ’
+2 a perpen iy Hig self.names().by_uid.contains_key(u))
+: . a,
+ts pie |
+ss 21 fn mamed(femst self, texts: &[String]) -> option<(string, Vec<String>)> { ;
+let names = self.names(); : F
+=a fa | texts.iter().find_map(|t| names.by_name.get(t).map(|uids| (t.clone(), uids.clone())))
+oil Sec 3
+205 ;
+1) The ’s report: which object it shows and every eye icon on screen,
+nas = ‘ob te Hon cesotGion alt, Soiates Malas Feast

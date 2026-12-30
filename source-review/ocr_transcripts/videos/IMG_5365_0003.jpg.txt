@@ -1,0 +1,34 @@
+_ File Edit Selection View Go Run Terminal Help © > | nenus-release-04.9+-104-container 1912 - — Ove
+‘VY nemus-releast-QAS jr. core > crates > nexus-engine > sre > @ agent.rs
+. 8 false for files fetched ahead, before has asked to see then,
+:| 2 Dowload { key: String, ticket: string, wanted: bool },
+= a 1/1 he filles to drow, or which of then are hidden or highlighted, have changed,
+¢ a as 1/1 Click these Lines in the page's trees: “[(*u": uid, *n*+ name))"«
+= 16 | Selecthows (Value),
+B © Cargotomt ee , z
+z= 19 /// & file at one of its places in the product, :
+20 #[derive(Debug, Clone, Portialeq)} =a
+one 21 pub struct Placed {
+‘© Cupenent 2 pub file: String,
+Y nemus-engine 2 pub place: usize,
+vs 2 /// Column-najor, in millimetres, : i,
+2 pub ats (£325 16), %
+26 pub hidden: bool,
+= 2 pub highlighted: bool, 7
+pagess 2
+‘performances 2» ch,
+sendererss 30 —#[derive(Oebug, Clone, Copy, Partialéq, £q))
+viewer js 31 enum File { Loading, Ready, Unreadable } l
+be 33 afderive(oebug, Clone, Default) -.
+Sen Fo ncert eve { idt OptioncString>, texts: Veccstring>, table: uss, 1eont string } 4
+© jRaumps 6 1/1 What the server says about one annotation of a 37 file. i
+came Soc aun (ee ' .,
+struct 7
+saa 3 U1 the name of gach characteristic, such as “PCis6".
+— a M11 the names of the characteristics and of their parts. :
+ome a labels: Hashset<string>, } =
+Omtas “a /// 3d that the page's own objects for the carry. =
+© scones “ ids Hashset<string>, F =
+© supes “oy :
+Sa 2 )
+QG Ctentes 47 Mderive(Default)) umapcstring, Vecestring>>, by.uid: HashHapcstring, String> )

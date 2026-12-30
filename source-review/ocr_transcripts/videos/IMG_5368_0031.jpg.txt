@@ -1,0 +1,40 @@
+s
+© Edt Selection View Go Run Terminal Help © > | nenus-release-049jt-10-4-container 1912 G-@e BOGODe - o *
+Explorer = © Nenus test hamess ‘© bamess.htmi fl Mermaid Diagram fl Mermaid Diagram @ shapers @ renderers  pagejs X as
+veem.B SCO core > crates > menus-engine > sre > 48 pagejs >.
+¥ core 32217 ---- Picture, over the Default Viewer,
+S 223° const layer = document createElement(*div"), canvas « document.createElenent(“canvas"), bar = document. create€lenent ("div");
+Roa 224 const text = document .createElenent("span*), tines « document.createElenent(“div"), button = docuent .create€lement (“button”);
+o> 225 _layer.id = “nexus-engine";
+= 26 Orectanestentiey ect” the canvas of the Default Viewer (1) and te view ce (19) fl
+© mains 227 Object .assign(layer.style, { position: “ghsolute”, inset: *e", zindex: “30", display: “none”, pointertvents: “none” })s
+© bultes 228 Object .assign(canvas.style, { position: Sabsolute", inset: "o", width: "100k", height: “1ogk", touchactions “none”, pointertvents: “auto” }};
+© Cargotont sro Chdect-assign(bar.style, { position: “absolute”, right: “epx", bottom: "6px", zindex: “1o1", display: “flex, flexolnections "column", gap: “3px”
+S oak 230 button.type = “button;
+v= 21 Object .assign(button.style, { pointerevents: “auto”, font: “1px sans-serif", padding: “3px Spx" });
+232 const ‘edgesButton = button.cloneNiode();
+ens 233 edgessutton.textcontent = "Edges";
+(© Cargotom! 234 edgesButton.addeventListener(*click", () => { edgessutton.textcontent = engine.toggle edges() ? “Edges v™ + “Edges”; paint(); });
+Y nemss-engine 235 const modeList = document.createtlenerE (“select”);
+vse ZS Obect-assign(modetist.style, { pointerévents: “auto”, font: “11px sans-serif Ds
+le scas 257 modeList.title = “which viewer draws. The page is reloaded.*; ’
+ze For Const [value, name] of Object.entries(MODES)) modeList..add(new cption("“Rendering: $(nane}", value, false, value == mode);
+ro xzo | Nadelist-addeventListener(“change", () => { localStorage.set Itea(Mave KEY, modeList.value); location.reload(); })3
+a 20 const words = cecum crestetlenet( a7) ul
+Pefomencess 241 | words.style.display = mode == “default” ?<* + 5)
+renderers button.style.display = edgessutton.style.display = “none”;
+See ae Object. assign(words.style, { textAlign: “right”, background: “Maffrfrfte", Padding: “1px 4px", bordertadius: “3px” });
+© Caspotoad 244 Object -assign(tines.style, { whitespace: “pre-line", fontvarianthumeric: “tabular tas Ds .
+245 wonds.append(text, times);
+toae 246 bar.append(words, button, —- =
+¥ examples const labels = document. create£lement("¢ 3 55
+© it dumpss as Object.assign(labels.style, { position: “absolute”, inset: "@", overflow: “hidden” });
+Y sc 209 layer .append(canvas, epee
+frame = ©, showing = %
+sa a i ry ye tw eo et ao ah
+252 const passtiouse = () => { canvas.style.pointerEvents = engine.follows() 2 3
+© pocketss 4 eet ate Cys 7 spires getcontext("webgl2", { antialias: true, alpha: true, poverPreference: “high-performance });
+© pmiss = fonction aaaty {1  (iframe) frame = requestanimationtrane(() => { frame = 0; Sf (engine M8 canvas.tscennected) dree()s D3 }s
+© reatecss function draw) {
+© sconess pol const start = performance.now();s —
+os sac pte para DS) en ee eee

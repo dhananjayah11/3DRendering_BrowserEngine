@@ -1,0 +1,39 @@
+Or Es
+" V emmeue SAS ‘core > crates > nemus-engine > sre > ® agents
+oh. | UE aag tests { om
+633 ‘e@[test) fn default_viewer_stays_until_the_user_acts
+ge — 6s ‘&.page_report (eyes (&[eye(&product (“engine”), true)]))s
+vow. 636 a. toggle_view();
+vse e7 ‘a.response(&structune(&{(product(“bolt"), &product(“engine"), “Bolt", some(*bolt"))}))s
+> © mins es eo ae
+OS tuts 639 a. toggle. 3
+640 assert! (la.drawn().is_empty())s
+B © cargorom! beg capt
+Y nexus-contracts a2
+Me 643 [test] fn failed download_is_tried_again() {
+enn br! tie tut a= loaded()s
+‘© Cargotom! 64s a.file_missing(&key(“ring"));
+ nemp-engine 646 let d = a.page_report (Reyes(@[eye(Sproduct (“ring”), true)]));
+vee oa7 assert_eai(aomloeds(Ad), [(key(“ring").as_str(), true)]);
+=m “ ) I
+— 650 [test] fn tickets_are_found_inside_text() {
+8 pagejs = Vec: :new();
+Opts) os Hachete RC A Jsonl({ “b": ticket(“x") }).to_string(), “ce: “not-a-ticket.jt" }), @aut found);
+rendererss 653 assert_eql (found, [(key("x"), ticket("x"))})s
+3 viewer js sa 6}
+© Caosom! =
+Y nexus jt
+Y examples
+© jpdumpss
+- sc
+© compressss
+ems a
+© packetss
+© pmiss
+© veaderss
+© sconess
+© shapers
+» toms
+@ © decodes
+> Outing
+B > Timeline

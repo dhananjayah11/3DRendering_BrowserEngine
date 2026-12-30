@@ -1,0 +1,38 @@
+i
+%@ Fle Edit Selection View Go Run Terminal Help ‘© > __nexus-release-049-jt-104-container.1912 7 G-@ BOgge - o
+Co Explorer ~~ @Nenstesthamness © hamesshtmi © maine X ‘d Mermaid Diagram al Mermaid Diagram == @ shapers @ rendererss # oO
+Y neus-releseO49OAcom. — & CO core > crates > nexus-app > sre > @ mains
+Qa & fn start(log: aut optioncstd::fs::File>, data: Pathouf) -> result<(), Box<dyn Errors> {
+cea o7 events.run(move jevent, _, flow) {
+1S 70 match event {
+ee nm Event: :Userevent (text) => {
+> src @ ] | Shomme=shigetirey:= enue log'{ let _ = writelni(file, “{1ine}“); }
+_ <a 5 | > Shown = tines
+© builds & 3 >it 7
+8) ‘easman BAP Lae ;
+- }
+———— & } } 5
+vec 8 )
+‘© Cangotomt 8 fh a= a_folder();
+~ nenus-engine 88 et datastdants: tonaabeydir all (Adata) ;
+= H 6 ABLE dea sealdeeEstaP ble senate. oin( “engine. 10g")).ot();
+es tee dvs ledsletecane Halt idna:iee>p tac 07, envi ("cane pre VERsI@N"))s }
+aoa Es ifdet E jfOtrsdaalitetnt (Fite, “nexus Engine {)*, envl(“canco exe. veRsEaEr)), }
+on 8 Sf 3 data) jfin( "engine. log™)) .ok();
+% pageis 4 é i let urriwmitelal (files. <caroblems {¢rror}")3-baco pes VERSION’
+© performances a ie ogee, deta. '=\writeln!(file, “problem: ferror}"); } i
+© renderers 98 D shai eprocessttexit(ajgrroc)”);
+sags Cos let Some(File) = Sout log { let _ = writelni(file, “probles: {error}");
+8 4 td: :process::exit(1);
+‘© Cargotoms SI cfg(test)]
+Pes 8
+ris ‘98 wpeegttbses)
+od 406 aod HesegUger: origin;
+© jt. dumpss Hct aH 5
+pepe 4 Cltesth fs origins natch what_the_browser_reports() { ae —,
+Oanuna 4 oftebtyerh- 6h pai ACRE Te dees matetieaes ,0.1:3000"));
+= 405 ———»| veh cor AB REEBEY 70, BSREA Nam} ERE YS /80 5 ! (origin(bad), None, “(bad)");
+‘3 466 ) forcbadean  (r'falet //7ee/x yo™nteps Apgoadbav) Sor eth dpa ‘assert_eql(origin(bad), Mone, “{bad}");
+© pmiss 4 =} y assert_oq! (origin(*http://10.0.0.1:3000787x").a3_dere?C), Sone (*htepe 20.0.0. 1:3000")
+© seaderss 108 4 bad “fille: ///ei/x", “http://goodgevil/", “http:///x", “http://a\"b/") | assert eql(origin(ba (bed)
+© scenes

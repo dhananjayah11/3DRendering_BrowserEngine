@@ -1,0 +1,43 @@
+a
+Selection View Go Run Terminal Help © > | neus-reiease-64957-104-container 1912 rea
+See Tao SRST +p 0
+
+Recs Sore > crates > nenus-engine > sre > 38 pagel >. -
+
+St RAunEtpRequest.prototype.send = Function (sssargs) {
+. sey sadeventListener("oadand", () => {" x :
+~us-app = cise if ((\this.responserype || this.cesponsetype === ext! ta tsrext (this, his getnesponseHeader(“content-type"))) thisen
+
+- Fequested(this.responseuRl, from, hastickets(body)); body « this responsatext
+a 3 received body);
+
+ad } catch (error) { failed(error); )
+uid rs ss }s { once: true });
+argo.tom! = A return send.apply(this, args);
+paus-contracts, is
+i 38 const pageFetch = window.fetchs
+me 7° window. fetch = function (+ .args) { he
+
+6 ‘const from = performance.now(), answer = pageFetch.apply(this, args); ‘
+mepesoed a answer.then(async r => {
+mus-engine e cease tody = cun(raurl) Q& isText(E.headers.get(*content-type")) ? avait raclone().text() + nulls i
+< | requested(r.url, from, hasTickets(body));
+agents 6 Teceived(body);
+libas 6 }scatch(() => {))5 p
+|) >.
+rendenecss = } Defaul 4 Its calls are passed on unchanged. |
+
+= Viewer: when it draws, and its camera. Its calls are on le
+viewers 5 ioc dubuanmaratane =, oauibthanmnthons': caer amusaae ete he
+me = const Ssmuralesiaae ppl) canvas instanceof HTMLCanvasElenent && !ayer.contains(canvas) && | Icanvas.closest(WIEMER) && =
+— 7. Saas defaultviewerCanvas = () s [...document.querySelectorAll("${VIEWER) canvas")).find(isbefaultviewer); —s
+pape 74 function defaultvieweriorks(clears) { :
+kamps: cal defaultviewerClears ||= clears; =
+rc 76 if (defaultviewersince) return; aor =
+defaultViewersince = 2 —
+
+ae ” 17 attr Ses ole frame, bat sill btore the browser shows St, 40 both plcturs turn topthr, —
+packets de | (eensceas's parhcoabieaseiak), maladl> ean TaMMaEICaretaaal pias © Granteseerclens eee
+ane defaultviewersince = 0;
+a 2 dofaultviewerclears = folses =
+scenes 8 4f Cengine) returns

@@ -1,0 +1,36 @@
+.
+72 Fe Eat Section View Terminal
+L Tal Hep © > remarreiese-049-0-104-contsine 1912 O-~e @ocae - «
+o~ > SNmmetaen © hameetenl a Memald lgam sd Memald grim — © stupas eatengy X © sandces t
+vem OSCQ ums mutotestcfs >
+Q vem a alas
+~ & “yy
+po © aszere.eepstrictequel (network(), (2),
+debug S__ Sanat Sty = data => Listeners.nessage(( sources ulndany date ))s
+> wetease a say({ _NES_3T_READY_: true });
+Pm assert deepstrictequal Getwork(), [‘early'})s
+oe © aeait answer( Later’);
+Bo ecommmns SS —_—ertadepstretequl(netor(), [ealy,“ter)}
+ri bad ‘say({ _MEWS_IT_REAOY_: true });
+Tempun | sesertipblishdssLice().everytestage © anaage. ter, “a viewer that has just started gets the contents");
+© cargos © | 1A Fite the viewer has let go of cones beck from sonny,
+~ decoderadapterer. 78 const before = domloads().lengths
+71 | say(( noms IT wort: true, keys: (\wolt\\Air\ part. $t°) Ps
+Bogie 72° | sauert(publishedset(-i).nae —- "part Je> A published 2) Seer)
+es bs assert. strictéqual (downloads().length, before);
+Smemamemmone—— 75 | // rage-load files carry no click; files named after a click carry it, including foru-flelé tictats,
+# s-amasmsromo. 76 _assertpubished.every(acssage => lnssage click),
+© occoomson. _-77—dsteners.pointerdomt{ tetrusted: trae 3);
+© owamesan.. 78 const fora = nov Forwsta(
+ore | ate nam, thane tthe, (ate “ar, tty fens
+> sendin ait ettlet)s
+via Fi rls mie > message.nane mm “partjt" Wh sessageelick om 1))3
+ess conecle. owload tests passed");
+zz Be NO LANeS (mmc SOE ieee aN
+[Fou a
+| decoders
+1 decomp
+ engoaseicp
+© ames
+1s mace
+| nero 25

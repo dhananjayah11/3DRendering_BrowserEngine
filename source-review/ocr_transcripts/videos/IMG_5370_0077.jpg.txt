@@ -1,0 +1,35 @@
+. |
+30m om shee ee | lS epee : ove wooge - a x
+a= 5 CNT Ment em agama ga rem Smt xO pts
+ee a as
+Cy 186 iapl Renderer {
+cam By amples sy et te) > (a a ¢
+Pe Be
+& Sane So || ei at
+onan 3
+Be cae 344 | 1/1 The part or annotation at this position.
+vamvomen 38 | pb i plchtnnt, my fa) Seinen (
+oa sa6 i eee 2 l
+= = Git sfro Le byes, bby) chacad b)25
+oan cod Jet mut targets = self.visible().flat_map(I(p, £1 -stdrrlter:ronce(Plcked: sPart(p.file.clone(), p.place)).chain(self.motes(f).mep( inf ice
+comm = targets. nthe 2s tse).
+veo | |
+a By
+=
+cz 3 atefecort) |
+me ma tte f
+Pend 35 |e empersity
+ped
+7 37 const PART: (VB, VB) = ([0.8, 0.0, 0.0], [181.0, 231.0, 36.0]);
+— Se | Gut neers ts mane 7 eet
+Se ee
+—s sen _the_outline_and_the_folds(),(
+veo ta | [Metts heen en th elie 16 20, a0 am 28 aan
+Ppa seers = fey tes 0,25 3h
+v= se oer pal etira spite Rapa) St 6° 9 “ee age 9 et ate
+ae Ic fold = Hats
+oat xe feléesi3) «1.0, F
+“7 assert_eq! (feature _edges(Bfolded, Ssquare).len{), 5 * 2);
+‘—_ ae
+ryan in
+omen 5m fm camera) -> Camera (

@@ -1,0 +1,41 @@
+~~) 9 eeeeeeeessvee ne
+s
+0m tm ten er (6 ie lal INS eemmespaemaeae ove sooce - ;
+o=— 5 TE Stet cneen omega SMES LEGS omer x
+vee Race Soom rene h Da @ seman
+Q vee 20 use craetsrender (Fail, need, Becadatror, ld, Reader, nes),
+p= ML ws crateishapet (decode sap, ret)
+cs 2 cam fo gies 2, we ct, us)
+“ (a, by ¢) = (acta_le_byten(), bito_Le bytes(), e.to_le_bytes())s :
+& Bd ma (alel, {21s ai, a8], Oe, bia} ele) ela}, dey aly sa}, a3), a), (81, ate}, x71)
+B ‘compress ta st fm Femtly(ar 122) -> ould ( gutd(e, ence, eaiéh, (080, Ox, ere, ext, nx7, tb, e9, €971) )
+oma ”
+39 const 0: ould « (oxff; 16);
+beorr! 7 ‘const PARTETION @ild = faully(eciedée3e);
+baer" 71 const GROUP: Guld = family(exeddienb) ;
+a 22 const STANCE: Guid = fanlly(ocbadinza);
+23 Const (oor ead = fonliy(ontsenaney
+rs 24 const RDE_LO! ald = FanliyentoaOt);
+pore 25 const SMTOK auld » faally(ecieatier);
+oaukel 26 const PAR: auld = guld(oceb7244, 08f, exits, (08, 8, ee, ex, O87, td, enc, ext]);
+27 const ETA: ould = guid(oncens7a4s, ea, esas, (as, exe, ere, tee, G7, et, ct; eetS
+'o—_ 28 const TRI_STRIP_MOOE: Guid = family(exieddie7y);
+STS et romana ad« fatioamiey
+~ exons 30 const MATENAL: ald» fatiy(ecostins),
+© may Soak rr ad = fala
+‘const STRING: ld» fanliy(oaeattose);
+a 3 Got te laos alas lemme, eh edt, ead, a, a, en, t,t em, es
+= 34 pub(crate) const TRI_STRIP_LOD: Guid = family(@cieddioad);
+bec! 35 pub(crate) const POLYGON_LOD: Guid = family(exeddie9F); _—
+© capes Z
+¥ seme 37 const encurs: (auld; 7] = [PARTETION, GROUP, LCO, RAVGE_LOO, SMETEH, PART, HETAYS =
+v= De const tse Seow: = 35,
+eps! {canst See Sees Fd sptRagenlotvci> = 6.
+ae 421 const wc oimes usize = 20)
+$: 42 const MMXVISTTS: usize = 5.000 000;
+oo ‘43 const MDEMTETY: [F645 16} = [2+ Ory Ory Oop Ory Bey ey Ory Ory Ory Bey Oey Ory Ory Ory Ae]
+amen
+vee 10s places shape. Reposted shapes point st the sane mesh.
+oo  Mawteing co, Petai}
+rect
+6 = eT eice beh oath wach as Aaa

@@ -1,0 +1,35 @@
+B 4 | File Edit Selection View Go Run Terminal Help {7
+2 ee core i <> harness.html of) Mermaic
+| — Seca ta 0.4.9-jt-10.4-container_1... core > crates > nexus-engine > oh |
+Hey | 1 //\ The engine insid
+| 6 reeks 2 //\ them to the page
+| fo | v nexus-app 4 pub mod agent;
+Y sic | 5 pub mod performance;
+oP ® main.s iL 6 pub mod renderer;
+7
+| RE Bae 8 #[cfg(target_arch =
+Y nexus-contracts ee. owe f
+10 use std::collect
+eas 11
+® lib.rs 12 use nexus_jt::Mo
+% Cargo.toml 13 use serde_json::
+V nexus-engine 14 use wasm_bindgen
+oe 15
+16 use crate: agent
+i ea 17 use crate: :perfo
+18 use crate: :rende
+| JS pagejs 19
+| | ® performance.rs 20 /// Meshes kept |
+me Cargotoml Ls een
+> paroles ze | #[wasm_bindg
+| 27 }
+® compress.rs 28
+® lib.rs 29 /// Used on back
+— ai ® packet.rs 30 #[wasm_bindgen]
+OS 34 pub fn decode(by
+a . 32 | | ter woucl =
+® scene.rs =: _ Ok(nexus_kno
+® shape.rs i } |
+A sided 36 #[wasm_bindgen]
+-knowledge 38 agent: Agent
+cn, > Outline nd renderer: Re

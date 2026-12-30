@@ -1,0 +1,53 @@
+So an pate Two Leatedtpleed ri engine, also consumed by an operation; both files have arrived.
+iis 473 Jet (top, op) = (product “engine, Process(*op")) s
+© Cargotom! 474 Jet mut a = Agent: tdefault(); sep,
+
+V nems-contracts ays, let d= dit Ceeneecastructure(Al (top.clone(), **, “engine", None), (product ("piston"), “Piston”, Soma(“piston"y),
+ve 47% det aed ran), Atop, "Ring", Sone*ring’)}, (oneelosete eS, “FHE", We), (process(“used"), hop, "Phston"s horey])y5
+ean a7 mut d = downloads(8d)3 d.sort();
+© Cargotom! ave qaserteal(d, [(key(*piston*).as_str(), False), (key(*ring").as_str(), false)});
+
+3 479 for # in ["piston", “ning"] { a-file_ready(akey(f), false); }
+
+‘Rexus-engine 430 a
+Y sre Pr, }
+agentrs 482 it
+Sb: 483 *[test] fn ®yes_draw_and_hide_without_a_second_download() {
+ee mS peer “nothing is drawn before is opened");
+48s assert! (a.. ais is an eye Hi
+
+fe 486 for (open, expected) in [¢érue, vec! [key(“piston"), key(*ring")]), (false, veci(]), (true, vec! [key(“piston"), key("ring"y})) {
+—— 487 Her 4.7 2-Page_report (Beyes(8[eye( product (“engine”), open)}))s
+[3S wiewerjs 488 assert | (downloads (8d). is_empty());
+
+© Cargotom! 489 assert_eql (visible(@mut a), expected);
+
+/ nemus-jt 490 }
+
+examples 491 // The other tree are the same rea false)}));
+
+492 a. page_report (&eyes| eye(&process: .
+
+ble 493 assert_eql (visible(daut a), [key(*ring")]);
+© compresses a y
+ems 496 #[test] fn click_acts_at_once_and_the_{con_has_the_last_word() {
+© packets 7 let mut a = loaded();
+© pmiss pe let (engine, ring) = (product("engine"), product(“ring"));
+
+499 2-page_report (&eyes(&[eye(&engine, false), eye(@ring, false)}));
+© mtan oe clitadiaatnn false));
+—— fee sonark al (hsthiccaaee a). 1en(), an ya
+shapes pase Peport (eyes &Leye(Gengine, false), eye(@ring, true)}));
+
+Shes 2 sosart pal vistbiochar ene 2, “an icon that is late does not undo the click");
+
+© decodes 504 a.page meus aoe » true), eye(@ring, true)]));
+eye _clicked(Beye(&ring, 3
+
+= ses sosert_oal(vlsithetant 4), [key("piston")});
+
+= 507 es _
+
+0
+
+Ce

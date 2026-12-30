@@ -1,0 +1,34 @@
+. —_
+=e 3 eee — —
+a = @reneeate © hein lagu ad ema
+S aece mp rma. oo a B-
+“See B require("../extension/nenis-jt-auto.js"); :
+, <n 24 com settie = ()=> er Priaeresieg = strimet (reste, 93)
+> eetense 26 (async () => {
+| Seal 2 meait window. Fetch tp: / mens. test/tickets");
+Damme 3 Sat ones wy sat anand
+}  Foommmns | Seetpstrictenal (ction (ei eff fcr eat mene)
+aemiemese | a | corescicmmmarie’, Of
+tome 32 | SSeertssricteual(nollshajo) ee, part. 3
+(© Cargotomt =
+s % | 1th sae fe sshd for again 1 sam fron mmry, stint second daa,
+cen 35 ait window. fetch “hetp://ooass.test/tickets");
+Oommen 6 amaait settle();
+cm 3 | cour. cticttpaCnstona) tng, 3)
+Ccmmmeres. 2 | moot sricapsipalions sagt ht
+® naemecanon—_ 2» assert(12SOM.stringlfy(window. NEWS 3T_ATO__.status()).includes(*abi2"), ‘status must not expose tickets");
+See || 17 task cies ore ease, onl coh ses wr ori Cs coin om camer
+be tsiperrsspicie a for (const signature of [*cd3a", ‘efs6"}) {
+© sowase-somu “a const encoded = ~${signature.repeat (16) }T17+6X3a00+FMS_SHAZS6_ SIGUATUREX3dS/ signature EBbMScvoltRScencaded. jt";
+Swmoowsomo. 2. served Tenenial
+pes SS | | Mitr edndos fetch netp//noms.testeikets")s
+toss 7 await settle();
+ed os Z cericrapelainieeid Length, 2);
+eT  eertdomlonds (ft). tartan apne. tet fessional chet);
+F aug 50 assert. strictequal (published{published. length = 3].nane, “encoded. Jt);
+|sdumtammage =
+a amma «5 | //skrcture renpemnes wait forthe vit, then Saigo 8.
+| 1s angianamee 55 | Ghose network = () => published. fllter(nessage => message. MDL, fTAON_).sap(meesage => 200m, parse(anconge tee). Sh:
+is S podconsaly: phot Oe
+ae ppm
+|= mashanstee 5 structure = { 14, sovecvents: [] i)

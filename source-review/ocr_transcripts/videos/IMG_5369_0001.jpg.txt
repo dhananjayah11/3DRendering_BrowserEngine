@@ -1,0 +1,37 @@
+a
+*@ Fae Gm Seection View Go Run Terminal Help © > | menus-release-049f-104-container 1912 27 |
+vee. BS CQ core D crates > nexus-engine > src > @ performances i
+q|-= 2
+» ie 2 11 of the Default Viewer.
+ea 3M"
+Vv emmapp 4 1/1 Rendering is the time spent handing shapes to the graphics card and drawing, taken in the same
+a way
+> = 5/11 for both. Neither includes downloading or unpacking files: the Default Viewer does both in threads
+Oman 6 //\ of its own, which a page cannot tell apart. Times are in milliseconds on the page's clock.
+8 bulds 7
+B © cnet & use serde_json::{json, Value};
+°
+——e 2@ //1 A viewer that has drawn nothing new for this long is finished. i
+as 21 const QUIET: f64 = 5000.0;
+ens 32 /// For this long after the pointer moved over the viewer or something was clicked, the Default Viewer
+© Casgotoml 13 /// draws and creates shapes only to highlight.
+Y scms-engjae 14 const HIGHLIGHTING: f64 = 1590.0;
+- s “a
+rE. 36 /// What Wexus has in its picture.
+me 17 #{derive(Debug, Clone, Copy, Default, Partialeq)]
+ibs 18 pub struct Shown { pub files: usize, pub triangles: usize, pub annotations: usize }
+pages 29 ‘
+20 #[derive(Debug, Clone, Default)] in
+aia 21 struct Click { BE.
+2 at: £64, I
+viewers
+2B mexus: Option<f64>,
+© Conpetont 2 default_viewer: option<fé4>,
+- amp 2 mexus_rendering: £64, ee
+Veungis default_viewer_rendering:
+exe 7% if siven each request began and ended, and vhether it was for 3T files: their tickets or the files. :
+“sx 2B requests: Vec<(f64, £64, bool)>, 3
+e 29 JI eons is still waiting for files.
+er: bool,
+Ons = ete oor has’ done soaathing else since, which can make the Default Viewer draw as well.
+CO odes Aas oie hace

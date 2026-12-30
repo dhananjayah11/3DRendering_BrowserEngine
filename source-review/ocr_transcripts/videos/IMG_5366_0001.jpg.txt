@@ -1,0 +1,38 @@
+7 FER Sencin View Goin mini Heh [neurien ddd OA omahe. 0H SN
+o= = Sheena Chinen! Memaliougam eld Digam pes Candas Oh
+Vem. 63 CQ core >crates >nenus-engine > sre > @ libre 7
+Q een 2 //\ The engine inside the page. [agent*] decides, [“renderer"] draws, and *page.js” only connects
+veal 2 (11 them to the page. Tt is one WebAssenbly file, used by the page and by its decoding threads. Uy
+3
+Pv emmae 2 wba) %
+vac pub mod performance; 7
+> © mian 6 pub mod renderers :
+© tulas ¥
+& ease 8 elcfg(target_arch = “wasm32")]
+5 9 mod page {
+a 20 use std::collections:: (HashMap, Hashset};
+v 7 ,
+Obs 2 use nexus_jt::Model;
+© Cargotom! B use serde_json::{json, Value};
+Y nexus-engine “ use wasm_bindgen: :prelude: :*;
+a 1s bs
+a 16 use crate: tagent:: {File_name,uri_encode, ‘Agent, Do, Placed}; a
+a 7 use crates :performance: : {Performanceagent, Shown};
+18 use crate: :renderer::{Picked, Renderer}; 4
+‘pagejs
+Performances ~ /// Meshes kept on the graphics card, and decoded meshes waiting to be shown, each.
+confess 2 const MEMORY_LIMIT: usize = 1_@00_000_000; 7
+viewers z=
+2 ut 1
+— | 2 oe
+vamsZ 2 | #[wasm_bindgen(js_namespace = performance)]
+~ examples 26 fn now() -> £643
+(© j.dumpss a 3
+& 5 1] sed on background threads. the result is a compact copy of the meshes for ["Engine: decoded”).
+’ 20 ‘#{wasm_bindgen} _
+0 ibs m pub fn decode(bytes: &[us]) -> Result<Veccus>, IsError> {
+© pacetss 2 Jet model = nexus_jt::decode_with threads (bytes, 2).map_err(le] IsError::new(Se.to_string()))23
+© pmiss 23 (k(pexus_knowledge: :encode_saved(&model))
+® seaderss 36 ip
+© scones »
+ee ee oe a

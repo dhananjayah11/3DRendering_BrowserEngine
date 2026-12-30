@@ -1,0 +1,39 @@
+= ie ES —<_5_ll
+© \ memuerebense- dor. core > crates > nemus-engine > sre > ® agents a
+SQ eS ssa ‘en _goes_both ways() { :
+$ S54 Rjsonl(( “a: process(“wsed”) }))3
+¥ nes 355 ghlightea(), [ey(“pister”)]-iene();
+> 536 electRows{reus)) = a.part_clicked|‘Soma((Bkey("piston”), ©)))-pap() else ( panicl("reus are selected") Js r
+ume SS? Weck_> = rems_as_array().unerap().iter().map(|e] r{"w"].25_str() .umap().to omed())calllect()3
+Stuns
+Be ageaes 559°, [product("pisten”), process(“used”)])3
+\ nexus-contracts, ‘560 (one);
+se S61 ighted().is empty())s
+ore =
+‘© Cargotom! 564 at _severall_pllaces_is_shown hidden and selected one by one() {
+ mous-engine 365 tact(Cuding”);
+var 566 jentzsdeFault();
+aps) 567 racture(@{ (tap-clone{), ““, “ing”, None), (product{(“left"), Stop, “Belt, some(“bolt)), (product(“right"), Step, “Balt”, som(balt-}Iys
+bs 368 key(“balt"), false); I 4
+ls 569 di str, tz str] (product{id), jsonl({ “props”: { “fndonelativetransfons": { “dbvalues": [t] } } }))s
+~—_ 570 ende_json::Mapc_, _> = [place{“left", “3 1 © ©"), place(“right", “12 20@@ 10 © © 1 1 © G*)}.into iter()-collect(}s
+(© performances 571 onl({ “Servicepata": { “modelobjects”: abjects.} }).to string());
+renderers 572 mut Agent] a.placed().iter().filter(|p] tp.hidden) map(ip} p-at[22]) .collect::<vece_>>()3
+3S viewers 373
+‘© Cangotom! 574 Beye(@product(“left™), false);
+vate 575 aut a), [2000.0], “the other bolt uas not asked for);
+~ 576 Beye(Sproduct (“right”), false));
+ou 577 Raut a), (2000.0, 2000.0]);
+haape 578 dacea()[2]-at{..12], [0., ©., 2., @., 1, @., ©, @., ., 1., @., @.], “turned as the rous say”);
+5 -
+© compressss 580 Reye(Sproduct(“left"), true);
+ems 581 Raut a), [2000.0]); -
+© pockets 582 @lectRows(rows)) = a.part_clicked(some((&key(“bolt™), 1)))-pop() else { panic!(“rous are selected”) };
+Onan 583 wS-a5_array()-umarap().len(), Srows[@}[“u"]), (2, &json! (product(“right™))));
+A 584 daced{).iter().map({p] p-highlighted).collect::<vec<_>>(), [False, true]);
+— %
+© shopess 587  ‘eristics_and_their_annotations_select_each_other() {
+» tests 588 eded()5
+@ © decodes 599 ond) = ("11919111-saas", “22222222-bbbb"); 7
+5 590 abels Bffctr], ids Str) joonl({ “label”: label, “ids”: (format! ("{id)-base/{id}-item")) })3
+a = 591 sonse(B§soni({ “relatedobjectsMap”: { “Line”: { “additionalPropertiesmap2": {

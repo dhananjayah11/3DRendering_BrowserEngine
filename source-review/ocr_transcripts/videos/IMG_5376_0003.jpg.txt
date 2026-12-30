@@ -1,0 +1,34 @@
+.
+<9 ee
+= ~ OC remmtettnes 6 hana tema ame
+Q 8800 mem mtr one neon uemasioes Citra Sin Ome x
+ve ee
+Pane 38 const NO. TOCEATEES ustze = om, ‘
+ve 20 dertve(outug, clone, copy,
+BP eran em cir | Lite wile)
+B empress | 3 sfdirissuiiog, clon, partici, mp}
+3 pb struct Jokader
+3 pub verstons string,
+a 36 |b byte orders tyttonder,
+a ad | ‘pub toe_offeet: uss,
+aren | nt Neem 0s 2,
+a *
+ES:  sfderive(Oebe, Clone, Partiatea, 9)
+2 2 pub strat toctnty {
+a 2 lo segment it [os 26],
+© capatond eb ortets es,
+Yemenite 5 | fb Jeng 2,
+ope ae | fa oetrtiaten: w2,
+ome © | 111 the segnnt type Ss stored in bts 26.21 of the attri werd.
+a | pb angmnt pet,
+one 2)
+oa 51 efderive(ostug, Clone, Partialéa, &9)}
+© coptont So pub strat segue (
+vnemvacmet 53 sept it [es 36),
+vo Sb segment. types 22,
+= = | pence obs
+‘a 3p poplond pffets wt,
+57 pond length 12,
+© mp a
+© coposont 4
+Se

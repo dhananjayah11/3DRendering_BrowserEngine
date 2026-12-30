@@ -1,0 +1,33 @@
+.
+20 Fee me Secon View Go Rin Termin dp <> | i GAS On 2 e-e gocge -
+oo © Meuse hames © hansthani ef Meal aga Merl Dagrn—@ sapas 1 tae X © mnt
+VeRO weds ersten ge?
+Q vee 7 global window + global;
+ae 8 Global docation © (origins 2
+r 3 9 Global. document = { baseutts devant tstonrd) () 94
+— 20 global smunttpnoquest = class on
+| 11 ndowposthessage = message => published. psh(eetsoge)s
+> oe 12 cont Listeners = (Qs
+0 scinojon 13 dndow.addeventListener = (type, Listener) => { Lstenerstype] = Listeners i
+B cccmans “ wl
+Teasengapet «35st Uicket » “abi2"sropeat(u4) + *Ta7000000\ wals\\ie\ parts ft
+= i Setuereds (ticket, ececieutse Tact
+srr 17 windowsfetch » async vel => (
+Scopes. ig | rnautan\ tnt) ct mt ents {att , be
+- 2 wel) y " vo . ‘ 5 “ppllcationloctet trea
+© mound BL AS ee i tetlanctgtisringor) contro’) Fete (eta! Sree Chats tees ta
+tos ah
+momenscon 2 .
+3 require('s:/extenston/nenss-ft-avto.Js")s
+S mencmomon— 3) Sat aiiine hss tn Momnenin =) stance, $91
+erm.
+© woecoOR I — 5 anync () > ( .
+servos. malt inn etch eth)
+aac it settle
+“f 3 Const dunloes = () => roqunstdsfier(v => vlnehaen”/fanexdoood/")y -
+oar 20 assert.deopstrictequal (downloods(), eta oman, tf oeloed/per. tet eeteemnesete) De
+eS 22 sasertcatrictequal (pblished(0].nam, ‘partJ"))
+Ore I
+= Bee we wes eee ere ome
+1» decotetmny 25 alt sade etch “netpt/ Coane, toutes)
+stm «| (CCl emtettiy

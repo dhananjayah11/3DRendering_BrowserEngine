@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "Nexus Universal Rendering Prototype",
+  "version": "0.5.2",
+  "description": "Nexus authorised Siemens JT transfer response capture and JT acquisition prototype.",
+  "host_permissions": [
+    "http://10.22.134.58:3000/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "http://10.22.134.58:3000/*"
+      ],
+      "js": [
+        "nexus-jt-transfer-bridge.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "http://10.22.134.58:3000/*"
+      ],
+      "js": [
+        "viewer.js",
+        "engine.js",
+        "nexus-renderer.js",
+        "nexus-multipart.js",
+        "nexus-jt-pipeline.js",
+        "nexus-discovery.js",
+        "nexus-acquisition.js",
+        "nexus-scene.js",
+        "nexus-selection.js",
+        "nexus-engine-frame.js",
+        "nexus-engine.js",
+        "nexus-jt-auto.js",
+        "content.js"
+      ],
+      "css": [
+        "nexus.css"
+      ],
+      "run_at": "document_idle",
+      "world": "ISOLATED"
+    }
+  ]
+}

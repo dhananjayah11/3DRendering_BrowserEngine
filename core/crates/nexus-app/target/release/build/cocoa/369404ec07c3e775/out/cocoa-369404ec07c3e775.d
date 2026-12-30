@@ -1,0 +1,10 @@
+/Users/dhananjayahire/Downloads/Nexus-0.5.3-complete-source-review/core/crates/nexus-app/target/release/build/cocoa/369404ec07c3e775/out/cocoa-369404ec07c3e775.d: /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-0.26.1/src/lib.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-0.26.1/src/appkit.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-0.26.1/src/quartzcore.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-0.26.1/src/macros.rs
+
+/Users/dhananjayahire/Downloads/Nexus-0.5.3-complete-source-review/core/crates/nexus-app/target/release/build/cocoa/369404ec07c3e775/out/libcocoa-369404ec07c3e775.rlib: /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-0.26.1/src/lib.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-0.26.1/src/appkit.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-0.26.1/src/quartzcore.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-0.26.1/src/macros.rs
+
+/Users/dhananjayahire/Downloads/Nexus-0.5.3-complete-source-review/core/crates/nexus-app/target/release/build/cocoa/369404ec07c3e775/out/libcocoa-369404ec07c3e775.rmeta: /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-0.26.1/src/lib.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-0.26.1/src/appkit.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-0.26.1/src/quartzcore.rs /Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-0.26.1/src/macros.rs
+
+/Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-0.26.1/src/lib.rs:
+/Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-0.26.1/src/appkit.rs:
+/Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-0.26.1/src/quartzcore.rs:
+/Users/dhananjayahire/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cocoa-0.26.1/src/macros.rs:

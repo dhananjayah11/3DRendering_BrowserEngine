@@ -1,0 +1,32 @@
+.
+20 ee See ee Se eet ep © > nem etese 0495104-conter_1912 e-e wocoe
+oe Coed — © em teat harness (© Ramenintent al Mermaid Otagram all Mermaid Diagram © shapers % bulidenginaget K © vencterer se
+vee BBCQ we 2 tettengnep
+Qs 2 @ bullds temas Engine on iindows with fust's GW toolchain, using only tools that come with fust.
+eas 2 5 Elsmere, “carge bulld --release -p nenst-op" is enough (after “rustup target odd tsa) )-
+‘Serroractionereference + “Stop”
+a es 4 SemrsPAM = “Sens USERPROFTLE .corgo\binj$env:PAM
+—— 5 Pesh-tocation Sesscriptioot
+> ve 6 ty{
+a 7 $F ((ruste -w) -match “host: .*-gnss") (
+B fis 2 ‘Sin = 3ola-Path (ruste --print sysroot) “LiD\rustLiB\ss664-pc-xindos-gu\ba”
+bee ° Sf (-not (Test-Path “Soin\Llve-er.exe")) { rustup component add Live-toals )
+—— » '# The Gw diitool needs an assembler that Rust leaves out, and the GW) linker mishandles the result.
+> eg rs ‘Stools = “$env:LOcALAPPOATA\nesss-bulld™
+> oe 2 ‘Mew-Item -Itentype Directory -Force “$tools\lid" | Out-Hull
+>a 2 (copy-Ttem “Sbin\Llve-ar exe “$t00ls\dlltool exe” -Force
+wacsage 9 ‘copy-Tten “$bin\rust-Lld.exe” “$tools\Lld\ld.exe” “Force
+s ‘Senv:9AIH = “$tools;$env:PAn
+a 7 SemrcRUSTFLAGS = “-Clink-arg--B$ (Stools -replace "\\', */*)/1ld/*
+Da uy
+res s eee come cae iris) lie ate ei rele 9 e-re
+© Carpet 39 5 (-aot Sargs.Count -and $LASTEXITOOE -29 ©)
+~ me ‘Sviewer = Get-childrten target\release\build -Recurse -Filter viewer.htal | where-object Fullitone -Like “‘nemss-agg** | Somt-chiject ta
+Cumann 2 ait
+2
+oe B exit SLASTEXITCODE
+4 24 J Finally { Pop-tocation }
+2 meseonenon.
+.
+© moxcooe an
+Pappttassa on

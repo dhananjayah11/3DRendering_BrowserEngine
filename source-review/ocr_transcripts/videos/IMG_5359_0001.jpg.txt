@@ -1,0 +1,41 @@
+s
+File Edit Selection
+View Go Run Terminal Help © > | nenus-release-0493t-104-container_1912 eve mwoome - o x
+J) een w~ @ Nenustestharness © hamesshtm! —@ maura Xl Mermaid Diagram sl Mermaid Diagram @ shapers © vendererss o- ~
+‘Y nems-relense-049-p-104-com. 1% fC Q ‘core > crates > nexus-app > src > @ mainrs
+. Y core Suse stdi terror: érrors ce —
+Yeas © use stds itor write,
+veunee 7. se stat ipathi spathouts
+: oS 9 use taotrevents i{event, windowevent);
+CS — 10 se taossevent_100p1 {control# ow, tventLoopbutlder)
+© but 11 use taot swindows twindoweul der; -
+3 © cargosomt 12 use wrysi{webcontext, Webviewdullder); =—
+Se. rT)
+pee 14 const DEFAULT_SITE! Mtr = “httpi//10,22,134,5013000/")
+15 const TITLE: Gstr = "Nexus Engine”; -
+one 16 const ENGINE Astr = include_stri(concat! (env! (*OUT_DIR"), “/engine.js"))s
+© Cangotom! ”
+ nems-engine 18 —/// “http: //hostiport” as browsers report it, or “Wone’ for anything but a plain web address.
+vse 19 fn origin(urli str) -> optionestring> {
+© agerass 2 Jet (scheme, rest) = url.trili().split_once(*1//*)?
+2 let scheme = scheme.to_ascii_lowercase()s —_——s
+— 2 Lot host = rest.eplit(('/', ‘?', ‘#', ‘\\")).noxt()?.to_asctt lowercase()s * =
+s— 2 lot default = match scheme.as_str() { “http => "180", "https" => "1443", _ => return Mone )) =
+© pertormancess um let host = host.strip_suffix(default) .umirap_or(ahost) 5
+8 renderers 5 et plain = [cr char| €+4s_ascii_alphanuseric() || *-.t{].*scontaine(e)s .
+BS ewer 5 26 (thost.4s_empty() && host.chars(),0l1(plain)),then(|| format! ("{schome)1//{host)*))
+© Cangosom gar
+Me 29 /// the first argument, or the first Line of “site.txt’ beside the program.
+Y examples 30 fn start_address() -> String { r =
+‘Rdumpss saved = 151 1read_to_string(stds 1envs :current_oxe().ok()? with file_name(’ ‘site.txt")).ok()
+Z 2 mer nadl th tatein stare. antchen(“\u(feFf)*).Linen()smp(strtsteda) find [1] 1hsts_capty()) .aap(strerto_owed))s
+cape 3 ‘stds 1envi 1orgs() «nth(4) .or_else(saved) .unwirap_onelse(|| OBFAULT_SITE.to_owned())
+e As
+Ooms mod
+(=a 36 fn data_folder() -> Pathouf {
+var = ‘stds 1envi 1var_os(name) .mop(PathOuf from) 5 : a b.
+pee 7 yar mulopoatis),orcalse(|| vor(04ATA HOME") or else(|| Sonevar("VEN)?, Jotn(* Local/share"))
+© scorers »” sunarop_or else(std1 venvt itemp_dir).Join(*Nexustngine*)
+© shapes wo)
+ee 4D fn otort(logs faut optioncetds ifs iFiler, data: Pathouf) -> Result<(), Boxcdyn Errors? {
+os) * were a lyre addrees » start AOreON)) any start address aust begin with httpi// or Wetpsi//*)ty

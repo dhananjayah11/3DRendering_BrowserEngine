@@ -1,0 +1,36 @@
+s
+10% om sect vow 6s he mia lp NSS | cena areamea” ove
+o— 5 eae (emt) denser en SRE o meen
+vem BECO ‘core > erates > nenut-engine Dare > @ renderer
+Qlices ‘Se pa ect haere “
+es 363 | shownt veceplaced>, ~~ " ” — — -—
+» “aa ase | 1/7 tonateations.
+165 —_lghllghteds nashsetestring>,
+> = 166 hovered: Option<Picked>,
+Parts a 111 Aaootatsons that aay be show,
+Be capatcnt =| seecee i
+venice 20 .
+S im | Sime bat,
+enn 22
+© Cangosomt 174 fn dramable(m: Snexus_jttshesh) -> Fr
+yes vertices = apositions.len() 73
+= in| worlen acai) Fa 2 ol intent) anni) 29 0
+a, 1 (axrormas.is_eapty() [| s-roreia.ten() = be )
+me me pop renioeicr gl aeons em pany oe indices. Ster().all( {At (4 os usize) < vertices)
+= : fu} {
+performances a (data: &[T)) -> af
+aie eres td oe,
+ewes 183 wasafe ( stdrislicer ifromran_parts(data.as_ptr().cast(), stds men: isize of val(data)) )
+© cated my
+— aa mpl Renderer {
+~ examen Sor | peo to meihs Glanscontet) ->neettcelt, string {
+ensms ian unsafe {
+ae “et progran» glacresteprogren()?s
+pee {or (an oars) In ferrnTOL SOE, VRTEX, (lt sweRR, rem) {
+ct let shader = glacreate_shaer (ind)?
+om ma thease ste sar
+eaten compass shader)
+Cpt ra Fr iota peter ctl sata (shader) ( retara ‘rr(gl.get_shader_info_log(shader))3 )
+© mata 5 Battach shader Grogres, shaders
+Osmen ioe y
+© shapers 97 (Gi. Mak_program(program); - 7 -

@@ -1,0 +1,38 @@
+set Linesfverdridaca etd? MEARE eu uWeUy, = :
+|
+262 ‘
+‘ = | pasties aap 200 OME aks changed yo mane te vf ha ee, irk
+| clicks over(&muit self) => vecepo>
+om 2a self.clicked.clear(); :
+tracts 2s et mut out = self.sync_eyes();
+266 for line in Std: mem: :take(@mut self.half_open) {
+267 Tee halt a gstilt shows sonething below this 1ine, but Nexus nothing a
+268 let half = Self.eyes.iter().any( Je @.uid.as_ref() == Some(@&line) && e.icon == n*)
+om! x
+re, 269 if half ag 'self.map.states_under(&line) .1 4 Out .extend(self.set_lines(vec!{1ine], ‘true)); } '
+278 ?
+m out: I
+zm } ;
+bay
+; m 1 ayne Cage's om eye icons are the source of truth; act on those that changed. m:
+27s fn b_eyes(&mut self) -> vec<do> {
+ee 276 Br, mut order = Vec::new();
+— a Jet mut found: HashMap<string, (String, ‘Vec<String>)> = HashMap: tnew(); :
+is 278 for eye in self.eyes.clone() { oe
+na 279 | let (id, uids) = if let ‘Some(line) = self. known(&eye.uid) { , fa
+289 | self.exact = true; aiken :
+. 2a (line.clone(), vec! )
+else if self.exact && -uid.is some() { 7 ‘ 7
+<- = | fl 11 ard of yt," art reoved. Sng by nat cold resch the sta prt inthe otter ten af
+continue; q
+— a } else if let Some((name, uids)) = self.named(&eye.texts) { E
+235 | (Format !("{} {name}", eye.table), uids) :
+"i jad hes 4) LE isoad. cosentas eu { order.push(id.clone()); } else if eye.icon l= “indicatorshown" { continue; }
+; 289 | | found. insert(id, (eye.icon, uids)); . 7
+aa | ae mut changes = Vec::new(); i)
+j 292 for id in order { F
+(icon, uids) = found. remove(&id).unurap_or_default();
+= #5 iF mbt icliced gta Some(&icon) { continues }
+295 Self clicked ,remove(Bid) ; ee 7
+46 antl i ee ee,
+296

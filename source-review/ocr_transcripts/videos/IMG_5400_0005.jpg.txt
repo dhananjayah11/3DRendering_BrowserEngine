@@ -1,0 +1,37 @@
+.
+
+» Om Scheer eS aed i CIS | aeeee eT o-e moode -
+— > Smneheme Shaman! ean mage Shae © amcmcnmaded x @madia a
+em] CO a> ¥ ancnTecrune oti > «New O4—ecqulion rachis
+= 1 ims 0.4 ~ equiattion-first architecture
+=a 19 00 3T decoder contract
+
+7 aeratand te coeerat,in_tiThipel in. decolltipat(araytfer, cotintype, adapter’ where the spre “ncn
+= ‘understands the exact 37 segaent/container version. E
+
+2
+© Copetcnt es Topnanorenesmrefect does not include a 31 decoder. 2t 4s 2 complex, versioned format; a production decoder mest coe fren » vabSdstad
+cod ace) oe nyeith compatible Licensing (for example, an appropriately Licensed 37 Opn Tolkit integration or smother tndopaeny valuta
+> eng decoder). Do not treat multipart bytes as weshes.
+> ease 2s
+as 36” know renderer Limitations
+
+”
+0 nase elojon
+
+a sei reearit runderer accepts triangle positions and optional indices. xt does not yet implement 27 ascenbly hierarchy, per-pert transfores,
+[a orals, materials, PMI, LOO, tessellation, or progressive segaent streaning. These require decoder output extensions and scene graph wart.
+> tld gine pt »
+F capotoct 20 a0 validation
+> Cargason! a
+decoderadepteree. 42 Run
+— 45 «node tests/multipart.test.cjs.
+EE, Spe ay 1
+IMPLEMENTATION... 47 node --check extension/content..
+sroecooe-noa. 49 node check extension/nexus-dlscovery.:
+
+~-check extension/nemss-acquisition.s
+
+wmoowsooo. 3%
+senion
+RRR
